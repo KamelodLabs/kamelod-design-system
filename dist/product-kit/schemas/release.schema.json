@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/release.schema.json",
+  "title": "KDL release development schema",
+  "type": "object",
+  "required": [
+    "schema-version",
+    "release"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema-version": {
+      "const": "1.0"
+    },
+    "release": {
+      "type": "object",
+      "required": [
+        "system",
+        "version",
+        "target",
+        "distribution",
+        "maturity",
+        "channel",
+        "quality",
+        "limitations"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "system": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "distribution": {
+          "enum": [
+            "full",
+            "product-kit",
+            "agent-context"
+          ]
+        },
+        "maturity": {
+          "type": "string"
+        },
+        "channel": {
+          "type": "string"
+        },
+        "quality": {
+          "type": "object",
+          "required": [
+            "profile",
+            "status",
+            "publication-authorized"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "profile": {
+              "enum": [
+                "QP1",
+                "QP2",
+                "QP3"
+              ]
+            },
+            "status": {
+              "type": "string"
+            },
+            "publication-authorized": {
+              "type": "boolean"
+            },
+            "gates": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "integrity": {
+                  "enum": [
+                    "passed",
+                    "unverified",
+                    "blocked",
+                    "passed-with-findings"
+                  ]
+                },
+                "experience": {
+                  "enum": [
+                    "passed",
+                    "unverified",
+                    "blocked",
+                    "passed-with-findings"
+                  ]
+                },
+                "identity": {
+                  "enum": [
+                    "passed",
+                    "unverified",
+                    "blocked",
+                    "passed-with-findings"
+                  ]
+                },
+                "craft": {
+                  "enum": [
+                    "passed",
+                    "unverified",
+                    "blocked",
+                    "passed-with-findings"
+                  ]
+                }
+              }
+            },
+            "evidence": {
+              "type": "string"
+            }
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "integrity": {
+          "type": "object",
+          "required": [
+            "algorithm",
+            "manifest"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "algorithm": {
+              "const": "sha256"
+            },
+            "manifest": {
+              "type": "string"
+            }
+          }
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  }
+}

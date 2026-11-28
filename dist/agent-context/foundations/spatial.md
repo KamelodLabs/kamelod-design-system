@@ -1,0 +1,3 @@
+# Spatial Intentionality
+
+4 px unit, 8 px rhythm, 2 px micro, optical 1/subpixel if justified. Inset, Stack, Inline, Group, Section, Gutter, Margin, Clearance. Compact/Standard/Comfortable independent of Size XS–XL. V0 <360, V1 360–639, V2 640–1023, V3 1024–1439, V4 1440–1919, V5 ≥1920 CSS px. Columns/margin/gutter: 4/12/8, 4/16/12, 8/24/16, 12/32/24, 12–16/40/24, 12–24/48–64/24–32. Content widths 480/720/960/1280/1440/1600/fluid. Container-first components, viewport-aware shells. Header 56–64, sidebar 260 collapsed 64, optional context panel 320. Touch 48 logical units preferred; actual target independent of visual control. Respect safe areas, reflow, multimodal input and user preferences.

@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "blueprint",
+    "product-intent",
+    "experience-structure",
+    "spatial-composition",
+    "core-patterns",
+    "extensions",
+    "identity-configuration"
+  ],
+  "properties": {
+    "blueprint": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^B[0-9]{2}$"
+        },
+        "name": {}
+      }
+    },
+    "core-patterns": {
+      "type": "array"
+    },
+    "extensions": {
+      "type": "array"
+    },
+    "spatial-composition": {
+      "type": "array"
+    },
+    "schema-version": {},
+    "product-intent": {},
+    "experience-structure": {},
+    "identity-configuration": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/blueprint.schema.json",
+  "title": "KDL blueprint development schema"
+}

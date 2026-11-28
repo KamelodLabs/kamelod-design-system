@@ -1,0 +1,149 @@
+# Declarative distribution policy.
+#
+# `include` patterns are relative to the repository root. `overrides` and `unique`
+# keys are paths relative to each distribution output directory; their values are
+# repository-root-relative source files. Temporary staging lives in dist/.build
+# and is never part of a distribution.
+schema-version: '1.0'
+description: Declarative selection, overrides, unique files and reference closure for generated distributions.
+distributions:
+- id: product-kit
+  output: dist/product-kit
+  manifest: kit-manifest.yaml
+  reference-closure: false
+  include:
+  - AGENTS.md
+  - DESIGN.md
+  - LICENSE.md
+  - README.md
+  - THIRD_PARTY_NOTICES.md
+  - VERSION
+  - llms.txt
+  - accessibility/**
+  - ai/standard.md
+  - ai/task-template.yaml
+  - architecture/**
+  - assets/**
+  - blueprints/examples/productivity-workspace.html
+  - blueprints/specifications/b02.yaml
+  - components/**
+  - constitution/**
+  - content/**
+  - dist/css/native.css
+  - examples/**
+  - experience/**
+  - foundations/**
+  - governance/standard.md
+  - identity/**
+  - internationalization/**
+  - patterns/**
+  - registries/assets.yaml
+  - registries/blueprints.yaml
+  - registries/components.yaml
+  - registries/dependencies.yaml
+  - registries/fonts.yaml
+  - registries/icons.yaml
+  - registries/patterns.yaml
+  - registries/signatures.yaml
+  - registries/themes.yaml
+  - registries/tokens.yaml
+  - registries/validation.yaml
+  - release.yaml
+  - resolvers/**
+  - schemas/**
+  - templates/**
+  - themes/**
+  - tokens/**
+  - validation/REPORT.md
+  - validation/contexts.yaml
+  - validation/profiles.yaml
+  - validation/quality-gates.yaml
+  overrides:
+    README.md: dist/overrides/product-kit/README.md
+    AGENTS.md: dist/overrides/product-kit/AGENTS.md
+    llms.txt: dist/overrides/product-kit/llms.txt
+    release.yaml: dist/overrides/product-kit/release.yaml
+    validation/REPORT.md: dist/overrides/product-kit/validation/REPORT.md
+    examples/index.html: dist/overrides/product-kit/examples/index.html
+    registries/blueprints.yaml: dist/overrides/product-kit/registries/blueprints.yaml
+    ai/standard.md: dist/overrides/product-kit/ai/standard.md
+    ai/task-template.yaml: dist/overrides/product-kit/ai/task-template.yaml
+  unique:
+    kamelod.product.yaml: templates/product/kamelod.product.yaml
+  metadata:
+    distribution: product-kit
+    source: ../../
+    configuration:
+      affinity: A0
+      blueprint: B02
+      extensions: []
+    selection: generated from dist/build.yaml; curated Native/B02 snapshot
+    usage: product starter; KDL maintenance and the full agent protocol run in the canonical repository
+    availability: available
+    maturity: candidate
+- id: agent-context
+  output: dist/agent-context
+  manifest: context-manifest.yaml
+  reference-closure: true
+  include:
+  - AGENTS.md
+  - DESIGN.md
+  - LICENSE.md
+  - README.md
+  - THIRD_PARTY_NOTICES.md
+  - VERSION
+  - llms.txt
+  - accessibility/standard.md
+  - ai/standard.md
+  - ai/task-template.yaml
+  - architecture/federation.md
+  - assets/**
+  - components/README.md
+  - constitution/**
+  - content/voice.md
+  - examples/index.html
+  - examples/shared/**
+  - experience/architecture.md
+  - foundations/**
+  - governance/standard.md
+  - identity/**
+  - internationalization/standard.md
+  - patterns/README.md
+  - patterns/examples/**
+  - registries/assets.yaml
+  - registries/components.yaml
+  - registries/dependencies.yaml
+  - registries/fonts.yaml
+  - registries/icons.yaml
+  - registries/patterns.yaml
+  - registries/signatures.yaml
+  - registries/themes.yaml
+  - registries/tokens.yaml
+  - registries/validation.yaml
+  - schemas/**
+  - templates/product/kamelod.product.yaml
+  - themes/**
+  - tokens/**
+  - validation/contexts.yaml
+  - validation/profiles.yaml
+  - validation/quality-gates.yaml
+  overrides:
+    AGENTS.md: dist/overrides/agent-context/AGENTS.md
+    DESIGN.md: dist/overrides/agent-context/DESIGN.md
+    README.md: dist/overrides/agent-context/README.md
+    llms.txt: dist/overrides/agent-context/llms.txt
+    ai/standard.md: dist/overrides/agent-context/ai/standard.md
+    ai/task-template.yaml: dist/overrides/agent-context/ai/task-template.yaml
+    examples/index.html: dist/overrides/agent-context/examples/index.html
+  unique: {}
+  metadata:
+    distribution: agent-context
+    source: ../../
+    context: CT1
+    registry-path-base: distribution root
+    selection: portable implementation context; reference closure included
+    usage: read-only agent context; KDL maintenance and the full agent protocol run in the canonical repository
+    CT2: manual selection from full repository
+    CT3: manual selection from full repository
+    availability: available
+    maturity: candidate

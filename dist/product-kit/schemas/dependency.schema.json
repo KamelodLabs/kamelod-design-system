@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "license",
+    "availability"
+  ],
+  "properties": {
+    "type": {
+      "enum": [
+        "DEP0",
+        "DEP1",
+        "DEP2",
+        "DEP3",
+        "DEP4"
+      ]
+    },
+    "license": {
+      "type": "string"
+    },
+    "id": {},
+    "availability": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/dependency.schema.json",
+  "title": "KDL dependency development schema"
+}

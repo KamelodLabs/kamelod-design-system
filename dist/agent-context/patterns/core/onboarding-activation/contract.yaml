@@ -1,0 +1,43 @@
+schema-version: '1.0'
+pattern:
+  id: KP-002
+  semantic-id: core.pattern.onboarding-activation
+  name: Onboarding & Activation
+  hierarchy: PT2
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Reach first useful result
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: orient
+  stages:
+  - orient
+  - configure
+  - first-action
+  - verify
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.workspace.application-shell
+- core.content.content-header
+- core.actions.button
+- core.feedback.progress-bar
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Skip optional steps; resume progress.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

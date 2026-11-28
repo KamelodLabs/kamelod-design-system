@@ -1,0 +1,19 @@
+# Kamelod Design Language — Agent Context (CT1)
+
+> Portable implementation context generated from `dist/build.yaml` with registry, task-template and local HTML reference closure.
+
+## Start here
+
+- [README](README.md)
+- [Design entry](DESIGN.md)
+- [Agent instructions](AGENTS.md)
+- [Task template](ai/task-template.yaml)
+- [Component registry](registries/components.yaml)
+- [Pattern registry](registries/patterns.yaml)
+- [Gallery](examples/index.html)
+
+## Limits
+
+- Read-only context package; no maintenance commands.
+- No release acceptance, accessibility certification or production conformance.
+- The canonical full repository is authoritative for tooling, evidence and the full agent protocol.

@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/product.schema.json",
+  "title": "KDL product development schema",
+  "type": "object",
+  "required": [
+    "schema-version",
+    "product",
+    "kdl",
+    "experience",
+    "quality"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema-version": {
+      "const": "1.0"
+    },
+    "product": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "kdl": {
+      "type": "object",
+      "required": [
+        "version",
+        "affinity"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "affinity": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "brand-theme": {
+          "type": "string"
+        }
+      }
+    },
+    "experience": {
+      "type": "object",
+      "required": [
+        "appearance",
+        "density"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "appearance": {
+          "enum": [
+            "system",
+            "light",
+            "dark",
+            "amoled"
+          ]
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "standard",
+            "comfortable"
+          ]
+        },
+        "expression": {
+          "type": "string"
+        },
+        "platforms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preferences": {
+          "type": "object"
+        }
+      }
+    },
+    "architecture": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "blueprints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "localization": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "default-locale": {
+          "type": "string"
+        },
+        "supported-locales": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "resources": {
+      "type": "object"
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "profile"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profile": {
+          "enum": [
+            "QP1",
+            "QP2",
+            "QP3"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Kamelod Design Language — Product Kit
+
+> Curated Native/B02 starter generated from `dist/build.yaml`. Embedded reference, not a production framework and not the canonical repository.
+
+## Start here
+
+- [README](README.md)
+- [Design entry](DESIGN.md)
+- [Agent instructions](AGENTS.md)
+- [Product manifest](kamelod.product.yaml)
+- [Component registry](registries/components.yaml)
+- [Pattern registry](registries/patterns.yaml)
+- [Gallery](examples/index.html)
+
+## Limits
+
+- Curated snapshot; no release acceptance, accessibility certification or production conformance.
+- Maintenance commands and the full agent protocol live in the canonical full repository.

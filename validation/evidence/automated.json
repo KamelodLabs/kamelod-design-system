@@ -1,52 +1,149 @@
 {
   "checks": [
     {
-      "id": "source-structure",
+      "id": "preview.source-structure",
       "result": "passed",
-      "method": "automated",
-      "scope": "153 JSON/YAML source files parsed",
+      "method": "static",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "154 JSON/YAML source files parsed; dist/ and evidence/ excluded",
       "errors": []
     },
     {
-      "id": "contract-schema",
+      "id": "preview.registry-references",
       "result": "passed",
-      "method": "automated",
-      "scope": "253 record/document checks and 19 schema meta-validations; preliminary constraints only",
+      "method": "static",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "48 component contracts match release.yaml counts; core pattern, blueprint and specimen references checked",
       "errors": []
     },
     {
-      "id": "registry-references",
+      "id": "preview.token-resolution",
       "result": "passed",
       "method": "automated",
-      "scope": "Core component, pattern and blueprint reference subset",
-      "errors": []
-    },
-    {
-      "id": "html-markers",
-      "result": "passed",
-      "method": "automated",
-      "scope": "55 paired component specimens across 22 sheets",
-      "errors": []
-    },
-    {
-      "id": "token-resolution",
-      "result": "passed",
-      "method": "automated",
+      "gate": "integrity",
+      "mandatory": true,
       "scope": "9 Native appearance/density contexts; 220 tokens each; no full DTCG conformance claimed",
       "errors": []
     },
     {
-      "id": "theme-contrast",
+      "id": "preview.theme-contrast",
       "result": "passed",
       "method": "automated",
+      "gate": "integrity",
+      "mandatory": true,
       "scope": "45 opaque sRGB pairs; no rendering or perceptual claim",
       "errors": []
     },
     {
-      "id": "svg-structure",
+      "id": "preview.contract-schema",
       "result": "passed",
       "method": "automated",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "240 record/document checks and 18 schema meta-validations; preliminary constraints only",
+      "errors": []
+    },
+    {
+      "id": "preview.html-markers",
+      "result": "passed",
+      "method": "static",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "55 paired component specimens across 22 sheets",
+      "errors": []
+    },
+    {
+      "id": "preview.svg-structure",
+      "result": "passed",
+      "method": "static",
+      "gate": "integrity",
+      "mandatory": true,
       "scope": "10 original SVG reference files; restricted structural scan, not comprehensive sanitization",
+      "errors": []
+    },
+    {
+      "id": "preview.accessibility-manual",
+      "result": "not-run",
+      "method": "assistive",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "Requires assistive technology, keyboard and screen-reader testing of rendered specimens; not executed.",
+      "errors": []
+    },
+    {
+      "id": "preview.dependency-artifacts",
+      "result": "passed",
+      "method": "static",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "Dependency target layout: 72/72 icon SVGs present (0 missing, 0 invalid); 3/3 font binaries present (0 missing, 0 invalid); 4/4 license files present (0 missing, 0 invalid); 0 availability or verification mismatch(es). External acquisition and pinned license verification are NOT performed.",
+      "errors": []
+    },
+    {
+      "id": "preview.distribution-integrity",
+      "result": "passed",
+      "method": "automated",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "3 checksum manifests (root, product-kit, agent-context): 1436 listed entries; 0 mismatched, 0 missing, 0 unlisted.",
+      "errors": []
+    },
+    {
+      "id": "preview.evidence-integrity",
+      "result": "passed",
+      "method": "automated",
+      "gate": "integrity",
+      "mandatory": true,
+      "scope": "2 evidence records schema-validated and verified against checksums.sha256; truthfulness attestation remains a manual review step",
+      "errors": []
+    },
+    {
+      "id": "preview.reference-behavior",
+      "result": "passed",
+      "method": "automated",
+      "gate": "experience",
+      "mandatory": true,
+      "scope": "36 canonical root HTML pages (dist excluded); local href/src and fragments checked; duplicate IDs checked; JavaScript syntax checked with node --check",
+      "errors": []
+    },
+    {
+      "id": "preview.signature-recognition",
+      "result": "not-run",
+      "method": "user-research",
+      "gate": "identity",
+      "mandatory": false,
+      "scope": "Requires participant recognition research on rendered signature studies; not executed.",
+      "errors": []
+    },
+    {
+      "id": "preview.visual-review",
+      "result": "not-run",
+      "method": "visual",
+      "gate": "craft",
+      "mandatory": true,
+      "scope": "Requires rendered visual, reflow, platform and performance inspection; not executed.",
+      "errors": []
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "system.version-consistency",
+      "result": "passed",
+      "method": "automated",
+      "gate": "integrity",
+      "mandatory": false,
+      "scope": "VERSION 2.0.0-dev.1 compared with 7 declared version fields; all match",
+      "errors": []
+    },
+    {
+      "id": "system.native-css-drift",
+      "result": "passed",
+      "method": "automated",
+      "gate": "integrity",
+      "mandatory": false,
+      "scope": "generated CSS equals dist/css/native.css bytes (sha256 0e8bb8c2c785989f8079033cef59e802196e2b06181995306e9b45520cb2d206)",
       "errors": []
     }
   ],
@@ -412,6 +509,16 @@
       "passed": true
     }
   ],
+  "summary": {
+    "registry-total": 14,
+    "passed": 11,
+    "failed": 0,
+    "blocked": 0,
+    "not-run": 3,
+    "supplemental-passed": 2,
+    "supplemental-failed": 0
+  },
   "gate-status": "unverified",
-  "release-accepted": false
+  "release-accepted": false,
+  "generated-by": "tools/kdl.py validate --write-evidence"
 }

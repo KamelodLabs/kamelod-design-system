@@ -1,0 +1,44 @@
+schema-version: '1.0'
+pattern:
+  id: KP-006
+  semantic-id: core.pattern.form-submission
+  name: Form Submission
+  hierarchy: PT1
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Submit information
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: complete
+  stages:
+  - complete
+  - validate
+  - review
+  - submit
+  - verify
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.inputs.field-group
+- core.inputs.text-field
+- core.actions.button
+- core.feedback.alert
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Correct without losing data.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

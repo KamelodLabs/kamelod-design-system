@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "class",
+    "maturity",
+    "availability",
+    "asset"
+  ],
+  "properties": {
+    "class": {
+      "enum": [
+        "primary",
+        "supporting",
+        "experimental"
+      ]
+    },
+    "asset": {
+      "type": "string"
+    },
+    "id": {},
+    "name": {},
+    "maturity": {},
+    "availability": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/signature.schema.json",
+  "title": "KDL signature development schema"
+}

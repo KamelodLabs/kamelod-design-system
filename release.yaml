@@ -17,9 +17,11 @@ release:
       craft: unverified
     evidence: validation/REPORT.md
   limitations:
-  - Original HTML absent; card-interactive-2 unresolved.
-  - Lucide files, pinned licenses and font binaries not acquired; 72 icon entries
-    unavailable.
+  - Agent protocol and intents exist; manual, visual and assistive evidence remain
+    not run.
+  - Third-party icons and fonts are included with pinned versions and license files;
+    exact rendering, glyph coverage and trademark status are not claimed.
+  - No canonical public domain is configured; no ARD discovery manifest is published.
   - Dark feedback values and some typography details provisional; full decision reconciliation
     pending.
   - Reference resolver supports only Native A0 appearance and density; not full authorized
@@ -30,6 +32,8 @@ release:
   - No comprehensive assistive technology, recognition, perceptual palette or production
     testing.
   - Release target not accepted; development preview only.
+  - Distributions are generated from dist/build.yaml; selection is curated in the
+    policy.
   integrity:
     algorithm: sha256
     manifest: checksums.sha256
@@ -37,12 +41,14 @@ release:
     component-contracts: 48
     component-html: 22
     candidate-icon-mappings: 72
-    local-lucide-assets: 0
+    local-lucide-assets: 72
+    local-font-binaries: 3
+    third-party-license-files: 4
     signature-studies: 10
     core-patterns: 12
     blueprints: 12
     blueprint-html: 4
     extensions: 2
     specialized-patterns: 24
-    schemas: 19
-    registries: 14
+    schemas: 18
+    registries: 13

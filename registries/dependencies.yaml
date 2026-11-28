@@ -4,26 +4,26 @@ dependencies:
   version: 1.82.0
   source: https://github.com/lucide-icons/lucide
   license: ISC; applicable MIT notices
-  availability: unavailable
-  artifact-verification: blocked
+  availability: available
+  artifact-verification: passed
 - id: space-grotesk
   type: DEP1
   source: https://github.com/floriankarsten/space-grotesk
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
 - id: instrument-sans
   type: DEP1
   source: https://github.com/Instrument/instrument-sans
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
 - id: source-code-pro
   type: DEP1
   source: https://github.com/adobe-fonts/source-code-pro
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
 - id: pyyaml
   type: DEP2
   version: 6.0.3

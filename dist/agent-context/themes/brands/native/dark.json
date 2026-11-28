@@ -1,0 +1,120 @@
+{
+  "semantic": {
+    "color": {
+      "surface": {
+        "canvas": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.900}"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.800}"
+        },
+        "raised": {
+          "$type": "color",
+          "$value": "{primitive.color.auxiliary.dark-raised}"
+        },
+        "inset": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.950}"
+        },
+        "context": {
+          "$type": "color",
+          "$value": "{primitive.color.glacial.800}"
+        }
+      },
+      "content": {
+        "primary": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.100}"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.300}"
+        },
+        "on-context": {
+          "$type": "color",
+          "$value": "{primitive.color.glacial.100}"
+        }
+      },
+      "action": {
+        "primary": {
+          "background": {
+            "rest": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.400}"
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.300}"
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.200}"
+            }
+          },
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.racing.900}"
+          }
+        }
+      },
+      "border": {
+        "interactive": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.400}"
+        },
+        "decorative": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.700}"
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{primitive.color.glacial.300}"
+      },
+      "feedback": {
+        "success": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-success}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-success-subtle}"
+          }
+        },
+        "warning": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-warning}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-warning-subtle}"
+          }
+        },
+        "danger": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-danger}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.dark-danger-subtle}"
+          }
+        },
+        "info": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.glacial.100}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.glacial.800}"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+* text=auto eol=lf
+
+# Binary evidence and assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+
+# Generated but intentionally versioned release snapshots and integrity records.
+# GitHub marks these as generated; they remain in the repository so a clone can
+# verify integrity without rebuilding first.
+dist/product-kit/** linguist-generated=true
+dist/agent-context/** linguist-generated=true
+dist/css/native.css linguist-generated=true
+dist/manifests/** linguist-generated=true
+validation/evidence/automated.json linguist-generated=true
+checksums.sha256 linguist-generated=true
+dist/product-kit/checksums.sha256 linguist-generated=true
+dist/agent-context/checksums.sha256 linguist-generated=true
+
+# Preserve exact third-party license text and generated reports.
+assets/fonts/*.LICENSE.txt whitespace=-trailing-space
+dist/product-kit/assets/fonts/*.LICENSE.txt whitespace=-trailing-space
+dist/agent-context/assets/fonts/*.LICENSE.txt whitespace=-trailing-space
+validation/evidence/browser/**/report.html whitespace=-trailing-space

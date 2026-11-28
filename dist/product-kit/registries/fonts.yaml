@@ -3,20 +3,26 @@ fonts:
   family: Space Grotesk
   source: https://github.com/floriankarsten/space-grotesk
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
   fallback: system-ui
+  file: assets/fonts/space-grotesk.woff2
+  license-file: assets/fonts/space-grotesk.LICENSE.txt
 - id: instrument-sans
   family: Instrument Sans
   source: https://github.com/Instrument/instrument-sans
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
   fallback: system-ui
+  file: assets/fonts/instrument-sans.woff2
+  license-file: assets/fonts/instrument-sans.LICENSE.txt
 - id: source-code-pro
   family: Source Code Pro
   source: https://github.com/adobe-fonts/source-code-pro
   license: OFL-1.1
-  availability: external
-  artifact-verification: not-run
+  availability: local
+  artifact-verification: passed
   fallback: monospace
+  file: assets/fonts/source-code-pro.woff2
+  license-file: assets/fonts/source-code-pro.LICENSE.txt

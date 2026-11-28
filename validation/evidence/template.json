@@ -1,0 +1,29 @@
+{
+  "id": "<check-id>",
+  "check": "<human-readable check name>",
+  "result": "Not Run",
+  "method": "<automated | automated-browser | manual-assistive | human-review>",
+  "tool": {
+    "name": "<tool name>",
+    "version": "<tool version>"
+  },
+  "environment": {
+    "os": "<operating system and version>",
+    "browser": "<browser name and version, or null>",
+    "viewport": "<width x height, or null>",
+    "appearance": "<light | dark | amoled, or null>",
+    "density": "<compact | standard | comfortable, or null>"
+  },
+  "target": "<URL, file path or component id inspected>",
+  "command": "<command executed, or null>",
+  "artifacts": [
+    "<relative path to screenshot, log or recording>"
+  ],
+  "findings": [
+    "<observed result>"
+  ],
+  "limitations": [
+    "<what this evidence does not prove>"
+  ],
+  "timestamp": "<ISO 8601 UTC>"
+}

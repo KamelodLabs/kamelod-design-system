@@ -1,0 +1,7 @@
+blueprints:
+- id: B02
+  name: Productivity Workspace
+  contract: blueprints/specifications/b02.yaml
+  availability: available
+  maturity: candidate
+  specimen: blueprints/examples/productivity-workspace.html

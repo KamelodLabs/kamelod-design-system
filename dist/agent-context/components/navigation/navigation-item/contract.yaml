@@ -1,0 +1,75 @@
+schema-version: '1.0'
+component:
+  id: core.navigation.navigation-item
+  name: Navigation Item
+  family: navigation
+  scope: core
+  hierarchy: CP1
+  priority: P0
+  construction-group: P0-B
+  maturity: candidate
+intent: Identify a navigation destination
+anatomy:
+- root
+- leading
+- label
+- indicator
+slots:
+  leading:
+    required: false
+  label:
+    required: true
+  indicator:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states:
+  availability:
+  - enabled
+  - disabled
+  interaction:
+  - rest
+  - hover
+  - focused
+  - focus-visible
+  - pressed
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Use link and aria-current for current page where appropriate.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/navigation.html
+  marker: navigation-item
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

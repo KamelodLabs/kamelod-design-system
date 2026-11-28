@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "required": [],
+  "properties": {
+    "mapping-status": {
+      "type": "string"
+    },
+    "contextual-tokens": {
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/registry.schema.json",
+  "title": "KDL registry development schema",
+  "minProperties": 1,
+  "additionalProperties": {
+    "type": [
+      "array",
+      "object"
+    ]
+  }
+}

@@ -4,7 +4,23 @@ task:
   mode: initialize
   delegation: DL1
   human-review: HR1
+  intent-id: inspect
   intent: Describe the intended outcome
+  context:
+    ct1:
+    - AGENTS.md
+    - ai/standard.md
+    - ai/agent-protocol.md
+    - ai/intents.yaml
+    ct2:
+    - DESIGN.md
+    - registries/components.yaml
+    ct3:
+    - validation/REPORT.md
+    - release.yaml
+  capabilities:
+  - read
+  - shell
   scope:
   - local project
   constraints:
@@ -12,5 +28,13 @@ task:
   - no external actions without authorization
   deliverables:
   - design specification
+  acceptance:
+  - Acceptance criteria are stated before work starts.
+  evidence:
+  - Record commands, exit codes and artifacts.
+  stop-conditions:
+  - Required capability is unavailable.
+  - External action is not authorized.
+  handoff: ai/handoff-template.md
   validation:
   - report evidence and limitations

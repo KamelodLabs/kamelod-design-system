@@ -1,0 +1,82 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "pattern",
+    "intent",
+    "context",
+    "actors",
+    "preconditions",
+    "flow",
+    "composition",
+    "states",
+    "adaptation",
+    "risk",
+    "recovery",
+    "outcome",
+    "validation"
+  ],
+  "properties": {
+    "pattern": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "hierarchy",
+        "scope",
+        "maturity"
+      ],
+      "properties": {
+        "hierarchy": {
+          "enum": [
+            "PT0",
+            "PT1",
+            "PT2",
+            "PT3",
+            "PT4"
+          ]
+        },
+        "id": {},
+        "name": {},
+        "scope": {},
+        "maturity": {}
+      }
+    },
+    "flow": {
+      "type": "object",
+      "required": [
+        "entry",
+        "stages"
+      ],
+      "properties": {
+        "entry": {
+          "type": "string"
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "composition": {
+      "type": "array"
+    },
+    "schema-version": {},
+    "intent": {},
+    "context": {},
+    "actors": {},
+    "preconditions": {},
+    "states": {},
+    "adaptation": {},
+    "risk": {},
+    "recovery": {},
+    "outcome": {},
+    "validation": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/pattern.schema.json",
+  "title": "KDL pattern development schema"
+}

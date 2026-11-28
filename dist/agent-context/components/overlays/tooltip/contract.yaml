@@ -1,0 +1,78 @@
+schema-version: '1.0'
+component:
+  id: core.overlays.tooltip
+  name: Tooltip
+  family: overlays
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-C
+  maturity: candidate
+intent: Provide brief supplementary text
+anatomy:
+- root
+- control
+- content
+slots:
+  control:
+    required: true
+  content:
+    required: true
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states:
+  availability:
+  - enabled
+  - disabled
+  interaction:
+  - rest
+  - hover
+  - focused
+  - focus-visible
+  - pressed
+  disclosure:
+  - collapsed
+  - expanded
+  - opening
+  - closing
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - No interactive content; available on focus and hover; Escape dismisses; not sole
+    label.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/tooltip.html
+  marker: tooltip
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

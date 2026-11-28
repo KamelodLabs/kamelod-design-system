@@ -1,0 +1,69 @@
+schema-version: '1.0'
+component:
+  id: core.feedback.empty-state
+  name: Empty State
+  family: feedback
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-C
+  maturity: candidate
+intent: Explain absence and next action
+anatomy:
+- root
+- indicator
+- label
+- content
+- actions
+slots:
+  indicator:
+    required: false
+  label:
+    required: true
+  content:
+    required: true
+  actions:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states: {}
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Differentiate empty from no results or errors.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/feedback.html
+  marker: empty-state
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "affinity"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "affinity": {
+      "enum": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/brand.schema.json",
+  "title": "KDL brand development schema"
+}

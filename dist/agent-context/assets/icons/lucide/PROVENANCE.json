@@ -1,0 +1,14 @@
+{
+  "provider": "lucide",
+  "package": "lucide-static",
+  "version": "1.82.0",
+  "repository": "https://github.com/lucide-icons/lucide",
+  "source": "https://registry.npmjs.org/lucide-static/-/lucide-static-1.82.0.tgz",
+  "license": "ISC",
+  "license-file": "LICENSE",
+  "npm-shasum": "faed25d9d4b98191ffae60293bf66a7206f5b10c",
+  "npm-integrity": "sha512-Xzzpfkx06hHXjXoLWOk1RWg52OhfaRcIOIK72hCbRty8Jq29WQUV4J4Z9GvjAKDoPxGf7tlcqBbJX4qrr1U8+w==",
+  "retrieved": "2026-11-28",
+  "file-count": 72,
+  "verification": "Every resource in registries/icons.yaml was found in the pinned package, byte-copied as assets/icons/lucide/<resource>.svg, and parsed as an SVG document. The package LICENSE is stored beside the assets."
+}

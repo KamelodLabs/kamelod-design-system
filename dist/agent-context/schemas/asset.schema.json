@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "file",
+    "maturity",
+    "provenance",
+    "availability"
+  ],
+  "properties": {
+    "file": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "string"
+    },
+    "id": {},
+    "maturity": {},
+    "availability": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/asset.schema.json",
+  "title": "KDL asset development schema"
+}

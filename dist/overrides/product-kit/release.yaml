@@ -1,0 +1,31 @@
+schema-version: '1.0'
+release:
+  system: Kamelod Design Language
+  version: 2.0.0-dev.1
+  target: 2.0.0-rc.1
+  distribution: product-kit
+  maturity: candidate
+  channel: preview
+  quality:
+    profile: QP1
+    status: unverified
+    publication-authorized: false
+  limitations:
+  - Manual, visual and assistive evidence remains not run.
+  - Third-party icons and fonts are included with pinned versions and license files;
+    exact rendering, glyph coverage and trademark status are not claimed.
+  - Dark feedback values and some typography details provisional; full decision reconciliation
+    pending.
+  - Reference resolver supports only Native A0 appearance and density; not full authorized
+    multidimensional composition.
+  - Schemas and contracts preliminary, not exhaustive DTCG or behavioral conformance.
+  - Component specimens baseline; complete variant/state matrices and specialized
+    component implementations pending.
+  - No comprehensive assistive technology, recognition, perceptual palette or production
+    testing.
+  - Release target not accepted; development preview only.
+  - Generated from dist/build.yaml as a fixed Native/B02 starter; not a general kit
+    generator.
+  integrity:
+    algorithm: sha256
+    manifest: checksums.sha256

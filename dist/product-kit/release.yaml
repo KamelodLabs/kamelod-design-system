@@ -11,9 +11,9 @@ release:
     status: unverified
     publication-authorized: false
   limitations:
-  - Original HTML absent; card-interactive-2 unresolved.
-  - Lucide files, pinned licenses and font binaries not acquired; 72 icon entries
-    unavailable.
+  - Manual, visual and assistive evidence remains not run.
+  - Third-party icons and fonts are included with pinned versions and license files;
+    exact rendering, glyph coverage and trademark status are not claimed.
   - Dark feedback values and some typography details provisional; full decision reconciliation
     pending.
   - Reference resolver supports only Native A0 appearance and density; not full authorized
@@ -24,7 +24,8 @@ release:
   - No comprehensive assistive technology, recognition, perceptual palette or production
     testing.
   - Release target not accepted; development preview only.
-  - Fixed derived Native starter snapshot, not a general kit generator.
+  - Generated from dist/build.yaml as a fixed Native/B02 starter; not a general kit
+    generator.
   integrity:
     algorithm: sha256
     manifest: checksums.sha256

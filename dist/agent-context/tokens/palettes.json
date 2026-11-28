@@ -1,0 +1,66 @@
+{
+  "$extensions": {
+    "com.kamelod.kdl": {
+      "maturity": "candidate",
+      "sequential": [
+        "#E3F3FF",
+        "#C3E8FF",
+        "#9CC6E0",
+        "#528CA9",
+        "#1F4B61",
+        "#001E2C"
+      ],
+      "diverging": [
+        "#9F001E",
+        "#E4002B",
+        "#FFB3BA",
+        "#F1F3F4",
+        "#9CC6E0",
+        "#528CA9",
+        "#1F4B61"
+      ],
+      "categorical": [
+        "#528CA9",
+        "#E4002B",
+        "#238568",
+        "#B87820",
+        "#5F62B5",
+        "#17858D",
+        "#975584",
+        "#64748B"
+      ],
+      "gradients": {
+        "glacial-flow": [
+          "#E3F3FF",
+          "#9CC6E0",
+          "#1F4B61"
+        ],
+        "carbon-depth": [
+          "#000000",
+          "#191C1D",
+          "#444748"
+        ],
+        "racing-energy": [
+          "#780016",
+          "#E4002B",
+          "#FF7186"
+        ],
+        "polar-light": [
+          "#FFFFFF",
+          "#F1F3F4",
+          "#C4C7C8"
+        ],
+        "glacial-horizon": [
+          "#001E2C",
+          "#528CA9",
+          "#E3F3FF"
+        ],
+        "precision-alloy": [
+          "#747879",
+          "#F1F3F4",
+          "#C4C7C8"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdl-reference-tools"
+version = "2.0.0.dev1"
+description = "Offline reference tooling for the Kamelod Design Language development preview."
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML==6.0.3",
+  "jsonschema==4.26.0"
+]
+
+[project.scripts]
+kdl = "tools.kdl:cli"
+
+[tool.setuptools]
+packages = ["tools"]

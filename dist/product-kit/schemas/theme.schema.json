@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "affinity",
+    "appearances",
+    "status"
+  ],
+  "properties": {
+    "appearances": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "light",
+          "dark",
+          "amoled"
+        ]
+      }
+    },
+    "id": {},
+    "affinity": {},
+    "status": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/theme.schema.json",
+  "title": "KDL theme development schema"
+}

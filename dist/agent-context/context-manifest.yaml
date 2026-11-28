@@ -1,9 +1,13 @@
 distribution: agent-context
-version: 2.0.0-dev.1
 source: ../../
 context: CT1
-registry-path-base: full repository root
-CT2: manual selection
-CT3: manual selection
+registry-path-base: distribution root
+selection: portable implementation context; reference closure included
+usage: read-only agent context; KDL maintenance and the full agent protocol run in the canonical repository
+CT2: manual selection from full repository
+CT3: manual selection from full repository
 availability: available
 maturity: candidate
+version: 2.0.0-dev.1
+generated-by: tools/kdl.py dist-build
+selection-policy: dist/build.yaml

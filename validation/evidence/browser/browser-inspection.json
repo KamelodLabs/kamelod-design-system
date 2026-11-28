@@ -1,0 +1,47 @@
+{
+  "id": "browser.reference-gallery",
+  "check": "Reference gallery automated browser inspection",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools MCP / HeadlessChrome",
+    "version": "158.0.0.0"
+  },
+  "environment": {
+    "os": "Windows",
+    "browser": "HeadlessChrome/158.0.0.0",
+    "viewport": "1440x900, 768x900, 360x800",
+    "appearance": "light",
+    "density": "standard"
+  },
+  "target": "file:///C:/code/kamelod-design-system-2.0.0-dev.1/kamelod-design-system/examples/index.html",
+  "command": "chrome-devtools: navigate_page; resize_page; take_screenshot; lighthouse_audit --mode snapshot --device desktop|mobile; emulate prefers-reduced-motion/forced-colors; press_key Tab",
+  "artifacts": [
+    "validation/evidence/browser/index-1440.png",
+    "validation/evidence/browser/index-768.png",
+    "validation/evidence/browser/index-360.png",
+    "validation/evidence/browser/index-reduced-motion.png",
+    "validation/evidence/browser/index-forced-colors.png",
+    "validation/evidence/browser/lighthouse-desktop/report.json",
+    "validation/evidence/browser/lighthouse-desktop/report.html",
+    "validation/evidence/browser/lighthouse-mobile/report.json",
+    "validation/evidence/browser/lighthouse-mobile/report.html"
+  ],
+  "findings": [
+    "Document title resolved to 'Reference gallery · KDL 2.0' with document.readyState = complete.",
+    "No browser console messages were recorded.",
+    "Lighthouse desktop snapshot: accessibility 100, best practices 100, SEO 67, agentic browsing 33; 23 audits passed, 4 failed.",
+    "Lighthouse mobile snapshot: accessibility 100, best practices 100, SEO 67, agentic browsing 33; 23 audits passed, 4 failed.",
+    "Lighthouse failed audits were meta-description, robots.txt, llms.txt and ARD manifest. These are local-file/deployment metadata findings, not component rendering failures.",
+    "Reduced-motion emulation matched prefers-reduced-motion: reduce and produced a full-page screenshot.",
+    "Forced-colors emulation matched forced-colors: active and produced a full-page screenshot.",
+    "The first two Tab stops were the 'Skip to content' link targeting #main and the 'Gallery' link. Tab order was sampled, not exhaustively walked."
+  ],
+  "limitations": [
+    "Automated browser and Lighthouse snapshot evidence only; this is not assistive-technology testing.",
+    "This is not human visual approval, perceptual evaluation, signature recognition or production conformance.",
+    "The target was a local file URL audited in snapshot mode. robots.txt, llms.txt and ARD findings reflect the local gallery context and are not a production deployment audit.",
+    "Keyboard sampling covered the first focus targets, not every interactive state or component."
+  ],
+  "timestamp": "2026-11-28T22:30:39Z"
+}

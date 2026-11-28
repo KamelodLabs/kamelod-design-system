@@ -17,4 +17,4 @@ Read [KUES](accessibility/standard.md), [experience](experience/architecture.md)
 ## 8. Implementation protocol
 Locate → Read Contract → Inspect Specimen → Resolve → Adapt → Implement → Verify. See [AGENTS.md](AGENTS.md). Preserve existing architecture; avoid unsupported dependencies.
 ## 9. Canonical references
-Use `registries/`, `tokens/`, `themes/`, and `governance/`. Check [validation evidence](validation/REPORT.md) and [release manifest](release.yaml). Do not infer missing legacy behavior.
+Use `registries/`, `tokens/`, `themes/`, and `governance/`. Check [validation evidence](validation/REPORT.md) and [release manifest](release.yaml). Do not infer unspecified behavior.

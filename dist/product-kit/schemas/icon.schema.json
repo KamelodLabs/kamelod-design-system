@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "provider",
+    "resource",
+    "version",
+    "directionality",
+    "maturity",
+    "availability"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^icon\\."
+    },
+    "directionality": {
+      "enum": [
+        "mirror",
+        "preserve",
+        "contextual"
+      ]
+    },
+    "provider": {},
+    "resource": {},
+    "version": {},
+    "maturity": {},
+    "availability": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/icon.schema.json",
+  "title": "KDL icon development schema"
+}

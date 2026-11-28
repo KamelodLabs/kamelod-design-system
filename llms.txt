@@ -1,0 +1,33 @@
+# Kamelod Design Language (KDL) 2.0
+
+> Development preview 2.0.0-dev.1 of a federated, framework-independent design language. The repository is operable by declared intents and is not an accepted release candidate.
+
+## Start here
+
+- [Agent protocol](ai/agent-protocol.md): operating contract, capabilities, stop conditions and universal prompt template.
+- [Intents](ai/intents.yaml): machine-readable intents and context.
+- [Handoff template](ai/handoff-template.md): required return format.
+- [Design entry](DESIGN.md): identity, foundations, components, patterns and implementation protocol.
+- [Repository overview](README.md): commands, distribution policy and evolution loop.
+- [Validation report](validation/REPORT.md): actual scoped evidence and unverified gates.
+
+## Canonical context
+
+- [Component registry](registries/components.yaml)
+- [Pattern registry](registries/patterns.yaml)
+- [Foundations](foundations/)
+- [Tokens](tokens/)
+- [Themes](themes/)
+- [Distribution build policy](dist/build.yaml)
+
+## Operational entry points
+
+- `python tools/kdl.py brief --intent inspect --format markdown`
+- `python tools/kdl.py doctor`
+- `python ci/check.py`
+
+## Limits
+
+- Development preview; no release acceptance, accessibility certification or production conformance.
+- Manual, visual and assistive evidence remains not run.
+- No canonical public domain is configured, so no ARD discovery manifest is published.

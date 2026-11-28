@@ -2,14 +2,12 @@ decisions:
 - id: R01
   status: accepted
   subject: Display Typeface
-  decision: Space Grotesk Brand/Display; Instrument Sans Interface/Reading; Source
-    Code Pro Technical.
+  decision: Space Grotesk Brand/Display; Instrument Sans Interface/Reading; Source Code Pro Technical.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R02
   status: accepted
   subject: Chromatic Precision
-  decision: Preserve anchors, thirteen tonal positions, three appearances, independent
-    product action and AI colors.
+  decision: Preserve anchors, thirteen tonal positions, three appearances, independent product action and AI colors.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R03
   status: accepted
@@ -19,17 +17,15 @@ decisions:
 - id: R04
   status: accepted
   subject: Token Normalization
-  decision: TK0–TK4; DTCG 2025.10; YAML contracts; auxiliary colors and font-size
-    250.
+  decision: TK0–TK4; DTCG 2025.10; YAML contracts; auxiliary colors and font-size 250.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R05
   status: accepted
   subject: Iconography & Dependencies
-  decision: Lucide 1.82.0 candidate; 72 semantic icons; exact dependency verification
-    required.
+  decision: Lucide 1.82.0 candidate; 72 semantic icons; exact dependency verification required.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R06
-  status: accepted
+  status: superseded
   subject: Original Component Migration
   decision: Preserve four routes and twelve historical IDs; unresolved card-interactive-2.
   source: Conversation approval; summary, not full verbatim transcript
@@ -41,17 +37,20 @@ decisions:
 - id: R08
   status: accepted
   subject: Patterns & Extensions
-  decision: 12 core patterns, 12 blueprints, 4 HTML blueprints, 2 extensions, 24 specialized
-    patterns.
+  decision: 12 core patterns, 12 blueprints, 4 HTML blueprints, 2 extensions, 24 specialized patterns.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R09
   status: accepted
   subject: Resolution & Validation
-  decision: Nine-stage resolver; 19 schemas; 14 registries; 12 modules; KMS canonical
-    scale; four gates.
+  decision: Nine-stage resolver; 19 schemas; 14 registries; 12 modules; KMS canonical scale; four gates.
   source: Conversation approval; summary, not full verbatim transcript
 - id: R10
   status: accepted
   subject: Master Distribution
   decision: Full, Product Kit, Agent Context; D1–D4; F01–F05; RC only after acceptance.
   source: Conversation approval; summary, not full verbatim transcript
+- id: R11
+  status: accepted
+  subject: Legacy Surface Removal
+  decision: Retired the legacy source, historical HTML comparison, migration registry and migration schema. Current canonical surface is 18 schemas and 13 registries. Evidence integrity is automated; manual assistive, visual and recognition evidence remain required.
+  source: Maintainer authorization; 2026-11-28

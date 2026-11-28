@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "method",
+    "mandatory",
+    "gate"
+  ],
+  "properties": {
+    "method": {
+      "enum": [
+        "static",
+        "automated",
+        "visual",
+        "manual",
+        "assistive",
+        "user-research",
+        "specialist-review"
+      ]
+    },
+    "mandatory": {
+      "type": "boolean"
+    },
+    "gate": {
+      "enum": [
+        "integrity",
+        "experience",
+        "identity",
+        "craft"
+      ]
+    },
+    "id": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/validation.schema.json",
+  "title": "KDL validation development schema"
+}

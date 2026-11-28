@@ -1,12 +1,3 @@
-historical-families:
-- KTV-01–12
-- KVT-01–12
-- KUT-01–12
-- KCT-01–12
-- KPT-01–12
-- KAT-01–12
-- KDR-01–12
-mapping-status: partial; exact historical definitions require full transcript reconciliation
 checks:
 - id: preview.source-structure
   method: static
@@ -44,16 +35,12 @@ checks:
   method: static
   mandatory: true
   gate: integrity
-- id: preview.legacy-integrity
-  method: automated
-  mandatory: true
-  gate: integrity
 - id: preview.distribution-integrity
   method: automated
   mandatory: true
   gate: integrity
 - id: preview.evidence-integrity
-  method: manual
+  method: automated
   mandatory: true
   gate: integrity
 - id: preview.reference-behavior

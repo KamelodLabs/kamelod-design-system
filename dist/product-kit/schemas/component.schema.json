@@ -1,0 +1,91 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "component",
+    "intent",
+    "anatomy",
+    "slots",
+    "variants",
+    "states",
+    "properties",
+    "events",
+    "behavior",
+    "accessibility",
+    "adaptation",
+    "tokens",
+    "dependencies",
+    "specimens",
+    "validation"
+  ],
+  "properties": {
+    "component": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "family",
+        "scope",
+        "hierarchy",
+        "priority",
+        "maturity"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^core\\.[a-z-]+\\.[a-z-]+$"
+        },
+        "hierarchy": {
+          "enum": [
+            "CP0",
+            "CP1",
+            "CP2",
+            "CP3",
+            "CP4"
+          ]
+        },
+        "priority": {
+          "enum": [
+            "P0",
+            "P1",
+            "P2"
+          ]
+        },
+        "name": {},
+        "family": {},
+        "scope": {},
+        "maturity": {}
+      }
+    },
+    "anatomy": {
+      "type": "array"
+    },
+    "slots": {
+      "type": "object"
+    },
+    "specimens": {
+      "type": "array"
+    },
+    "tokens": {
+      "type": "object"
+    },
+    "dependencies": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object"
+    },
+    "schema-version": {},
+    "intent": {},
+    "variants": {},
+    "states": {},
+    "properties": {},
+    "events": {},
+    "behavior": {},
+    "accessibility": {},
+    "adaptation": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/component.schema.json",
+  "title": "KDL component development schema"
+}

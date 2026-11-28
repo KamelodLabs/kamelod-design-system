@@ -1,0 +1,40 @@
+{
+  "id": "browser.reference-gallery-http",
+  "check": "Reference gallery HTTP browser and Lighthouse inspection",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools MCP / HeadlessChrome + Lighthouse",
+    "version": "158.0.0.0"
+  },
+  "environment": {
+    "os": "Windows",
+    "browser": "HeadlessChrome/158.0.0.0",
+    "viewport": "1440x900",
+    "appearance": "light",
+    "density": "standard"
+  },
+  "target": "http://127.0.0.1:8765/examples/index.html",
+  "command": "python -m http.server 8765 --bind 127.0.0.1; chrome-devtools navigate_page; take_screenshot; lighthouse_audit --mode navigation --device desktop|mobile",
+  "artifacts": [
+    "validation/evidence/browser/http-index-1440.png",
+    "validation/evidence/browser/http-lighthouse-desktop/report.json",
+    "validation/evidence/browser/http-lighthouse-desktop/report.html",
+    "validation/evidence/browser/http-lighthouse-mobile/report.json",
+    "validation/evidence/browser/http-lighthouse-mobile/report.html"
+  ],
+  "findings": [
+    "The gallery loaded over HTTP with document.readyState = complete and no browser console messages.",
+    "The favicon is served from an existing SVG signature asset; no favicon.ico 404 remains.",
+    "Lighthouse navigation desktop: accessibility 100, best practices 100, SEO 100, agentic browsing 100; 45 audits passed, 0 failed.",
+    "Lighthouse navigation mobile: accessibility 100, best practices 100, SEO 100, agentic browsing 100; 45 audits passed, 0 failed.",
+    "The gallery meta description, root robots.txt and root llms.txt are present and served with HTTP 200."
+  ],
+  "limitations": [
+    "Automated browser and Lighthouse evidence only; this is not assistive-technology testing.",
+    "This is not human visual approval, perceptual evaluation, signature recognition or production conformance.",
+    "The target was a local HTTP server, not a production deployment or public domain.",
+    "No ARD discovery manifest is published because the repository has no canonical public domain; publisher-authority verification is therefore not applicable."
+  ],
+  "timestamp": "2026-11-28T22:54:00Z"
+}

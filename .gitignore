@@ -1,0 +1,44 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.egg-info/
+.eggs/
+build/
+
+# Local runtime and build artifacts
+*.log
+!validation/evidence/**/*.log
+*.pid
+*.tmp
+*.bak
+*.orig
+.kdl-doctor-*
+dist/.build/
+
+# Local packaging and dependencies
+*.zip
+*.tar.gz
+node_modules/
+
+# Generated distribution snapshots are versioned release artifacts.
+# `dist/build.yaml` and `dist/overrides/` are source; regenerate snapshots with:
+#   python tools/kdl.py dist-build

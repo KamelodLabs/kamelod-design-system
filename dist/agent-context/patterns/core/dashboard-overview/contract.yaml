@@ -1,0 +1,43 @@
+schema-version: '1.0'
+pattern:
+  id: KP-008
+  semantic-id: core.pattern.dashboard-overview
+  name: Dashboard Overview
+  hierarchy: PT3
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Understand system state
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: orient
+  stages:
+  - orient
+  - summarize
+  - inspect-evidence
+  - act
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.data-display.metric
+- core.data-display.table
+- core.surfaces.surface
+- core.content.content-header
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Mark partial, stale and unavailable data.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run
