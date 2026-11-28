@@ -1,0 +1,12 @@
+gates:
+- integrity
+- experience
+- identity
+- craft
+resolution-order:
+- blocked
+- unverified
+- passed-with-findings
+- passed
+publication-authority: independent
+no-compensation: true

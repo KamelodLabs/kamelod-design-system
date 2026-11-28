@@ -1,0 +1,262 @@
+{
+  "$extensions": {
+    "com.kamelod.kdl": {
+      "contract": "typography-roles",
+      "fluid-range-px": [
+        390,
+        1440
+      ],
+      "roles": {
+        "display-2xl": {
+          "family": "display",
+          "desktop": 120,
+          "mobile": 56,
+          "weight": 700,
+          "line-height": 1,
+          "tracking-em": -0.04
+        },
+        "display-xl": {
+          "family": "display",
+          "desktop": 96,
+          "mobile": 48,
+          "weight": 700,
+          "line-height": 1.02,
+          "tracking-em": -0.04
+        },
+        "display-lg": {
+          "family": "display",
+          "desktop": 80,
+          "mobile": 40,
+          "weight": 700,
+          "line-height": 1.05,
+          "tracking-em": -0.04
+        },
+        "display-md": {
+          "family": "display",
+          "desktop": 64,
+          "mobile": 36,
+          "weight": 700,
+          "line-height": 1.08,
+          "tracking-em": -0.04
+        },
+        "display-sm": {
+          "family": "display",
+          "desktop": 48,
+          "mobile": 32,
+          "weight": 700,
+          "line-height": 1.12,
+          "tracking-em": -0.04
+        },
+        "headline-xl": {
+          "family": "display",
+          "desktop": 44,
+          "mobile": 32,
+          "weight": 700,
+          "line-height": 1.15,
+          "tracking-em": -0.025
+        },
+        "headline-lg": {
+          "family": "display",
+          "desktop": 36,
+          "mobile": 28,
+          "weight": 700,
+          "line-height": 1.22,
+          "tracking-em": -0.025
+        },
+        "headline-md": {
+          "family": "display",
+          "desktop": 28,
+          "mobile": 24,
+          "weight": 600,
+          "line-height": 1.25,
+          "tracking-em": -0.025
+        },
+        "headline-sm": {
+          "family": "display",
+          "desktop": 24,
+          "mobile": 20,
+          "weight": 600,
+          "line-height": 1.3,
+          "tracking-em": -0.025
+        },
+        "title-xl": {
+          "family": "interface",
+          "desktop": 24,
+          "mobile": 24,
+          "weight": 600,
+          "line-height": 1.33,
+          "tracking-em": -0.01
+        },
+        "title-lg": {
+          "family": "interface",
+          "desktop": 20,
+          "mobile": 20,
+          "weight": 600,
+          "line-height": 1.4,
+          "tracking-em": -0.01
+        },
+        "title-md": {
+          "family": "interface",
+          "desktop": 16,
+          "mobile": 16,
+          "weight": 600,
+          "line-height": 1.375,
+          "tracking-em": -0.01
+        },
+        "title-sm": {
+          "family": "interface",
+          "desktop": 14,
+          "mobile": 14,
+          "weight": 600,
+          "line-height": 1.43,
+          "tracking-em": -0.01
+        },
+        "body-xl": {
+          "family": "interface",
+          "desktop": 20,
+          "mobile": 20,
+          "weight": 400,
+          "line-height": 1.6,
+          "tracking-em": 0
+        },
+        "body-lg": {
+          "family": "interface",
+          "desktop": 18,
+          "mobile": 18,
+          "weight": 400,
+          "line-height": 1.55,
+          "tracking-em": 0
+        },
+        "body-md": {
+          "family": "interface",
+          "desktop": 16,
+          "mobile": 16,
+          "weight": 400,
+          "line-height": 1.5,
+          "tracking-em": 0
+        },
+        "body-sm": {
+          "family": "interface",
+          "desktop": 14,
+          "mobile": 14,
+          "weight": 400,
+          "line-height": 1.43,
+          "tracking-em": 0
+        },
+        "label-lg": {
+          "family": "interface",
+          "desktop": 14,
+          "mobile": 14,
+          "weight": 600,
+          "line-height": 1.43,
+          "tracking-em": 0.015
+        },
+        "label-md": {
+          "family": "interface",
+          "desktop": 13,
+          "mobile": 13,
+          "weight": 500,
+          "line-height": 1.38,
+          "tracking-em": 0.015
+        },
+        "label-sm": {
+          "family": "interface",
+          "desktop": 12,
+          "mobile": 12,
+          "weight": 500,
+          "line-height": 1.33,
+          "tracking-em": 0.015
+        },
+        "caption": {
+          "family": "interface",
+          "desktop": 12,
+          "mobile": 12,
+          "weight": 400,
+          "line-height": 1.5,
+          "tracking-em": 0
+        },
+        "overline": {
+          "family": "interface",
+          "desktop": 12,
+          "mobile": 12,
+          "weight": 500,
+          "line-height": 1.33,
+          "tracking-em": 0.08
+        },
+        "code-lg": {
+          "family": "technical",
+          "desktop": 16,
+          "mobile": 16,
+          "weight": 400,
+          "line-height": 1.5,
+          "tracking-em": 0
+        },
+        "code-md": {
+          "family": "technical",
+          "desktop": 14,
+          "mobile": 14,
+          "weight": 400,
+          "line-height": 1.5,
+          "tracking-em": 0
+        },
+        "code-sm": {
+          "family": "technical",
+          "desktop": 13,
+          "mobile": 13,
+          "weight": 400,
+          "line-height": 1.5,
+          "tracking-em": 0
+        },
+        "technical-label": {
+          "family": "technical",
+          "desktop": 12,
+          "mobile": 12,
+          "weight": 500,
+          "line-height": 1.33,
+          "tracking-em": 0
+        },
+        "metric-xl": {
+          "family": "interface",
+          "desktop": 64,
+          "mobile": 64,
+          "weight": 700,
+          "line-height": 1.1,
+          "tracking-em": 0
+        },
+        "metric-lg": {
+          "family": "interface",
+          "desktop": 40,
+          "mobile": 40,
+          "weight": 700,
+          "line-height": 1.1,
+          "tracking-em": 0
+        },
+        "metric-md": {
+          "family": "interface",
+          "desktop": 28,
+          "mobile": 28,
+          "weight": 600,
+          "line-height": 1.2,
+          "tracking-em": 0
+        },
+        "metric-sm": {
+          "family": "interface",
+          "desktop": 20,
+          "mobile": 20,
+          "weight": 600,
+          "line-height": 1.3,
+          "tracking-em": 0
+        },
+        "numeric-table": {
+          "family": "interface",
+          "desktop": 14,
+          "mobile": 14,
+          "weight": 400,
+          "line-height": 1.43,
+          "tracking-em": 0
+        }
+      },
+      "note": "Role contract; generated compound tokens are derived. Technical line heights and metric details provisional where prior exact values unavailable."
+    }
+  }
+}

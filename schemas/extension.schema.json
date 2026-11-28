@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "extension",
+    "compatibility",
+    "dependencies",
+    "resources",
+    "validation"
+  ],
+  "properties": {
+    "extension": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "classification",
+        "maturity"
+      ],
+      "properties": {
+        "classification": {
+          "enum": [
+            "capability",
+            "industry"
+          ]
+        },
+        "id": {},
+        "name": {},
+        "maturity": {}
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "required": [
+        "required",
+        "optional"
+      ],
+      "properties": {
+        "required": {
+          "type": "array"
+        },
+        "optional": {
+          "type": "array"
+        }
+      }
+    },
+    "schema-version": {},
+    "compatibility": {},
+    "resources": {},
+    "validation": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/extension.schema.json",
+  "title": "KDL extension development schema"
+}

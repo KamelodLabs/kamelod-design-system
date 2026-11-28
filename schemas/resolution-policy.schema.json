@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "pipeline",
+    "precedence",
+    "authority",
+    "diagnostics"
+  ],
+  "properties": {
+    "pipeline": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "uniqueItems": true
+    },
+    "precedence": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "uniqueItems": true
+    },
+    "authority": {
+      "type": "array"
+    },
+    "diagnostics": {
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/resolution-policy.schema.json",
+  "title": "KDL resolution-policy development schema"
+}

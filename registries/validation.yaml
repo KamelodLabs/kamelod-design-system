@@ -1,0 +1,70 @@
+historical-families:
+- KTV-01–12
+- KVT-01–12
+- KUT-01–12
+- KCT-01–12
+- KPT-01–12
+- KAT-01–12
+- KDR-01–12
+mapping-status: partial; exact historical definitions require full transcript reconciliation
+checks:
+- id: preview.source-structure
+  method: static
+  mandatory: true
+  gate: integrity
+- id: preview.registry-references
+  method: static
+  mandatory: true
+  gate: integrity
+- id: preview.token-resolution
+  method: automated
+  mandatory: true
+  gate: integrity
+- id: preview.theme-contrast
+  method: automated
+  mandatory: true
+  gate: integrity
+- id: preview.contract-schema
+  method: automated
+  mandatory: true
+  gate: integrity
+- id: preview.html-markers
+  method: static
+  mandatory: true
+  gate: integrity
+- id: preview.svg-structure
+  method: static
+  mandatory: true
+  gate: integrity
+- id: preview.accessibility-manual
+  method: assistive
+  mandatory: true
+  gate: integrity
+- id: preview.dependency-artifacts
+  method: static
+  mandatory: true
+  gate: integrity
+- id: preview.legacy-integrity
+  method: automated
+  mandatory: true
+  gate: integrity
+- id: preview.distribution-integrity
+  method: automated
+  mandatory: true
+  gate: integrity
+- id: preview.evidence-integrity
+  method: manual
+  mandatory: true
+  gate: integrity
+- id: preview.reference-behavior
+  method: automated
+  mandatory: true
+  gate: experience
+- id: preview.signature-recognition
+  method: user-research
+  mandatory: false
+  gate: identity
+- id: preview.visual-review
+  method: visual
+  mandatory: true
+  gate: craft

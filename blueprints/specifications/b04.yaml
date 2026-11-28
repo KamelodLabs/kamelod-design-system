@@ -1,0 +1,21 @@
+schema-version: '1.0'
+blueprint:
+  id: B04
+  name: Intelligence Workspace
+  semantic-id: blueprint.intelligence-workspace
+  maturity: candidate
+product-intent: Intelligent creation and exploration
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- conversation
+- context
+- artifacts
+- review
+core-patterns:
+- KP-003
+- KP-004
+- KP-009
+extensions:
+- intelligence
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

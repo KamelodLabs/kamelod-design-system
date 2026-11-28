@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B10
+  name: Health & Wellness Experience
+  semantic-id: blueprint.health-wellness-experience
+  maturity: candidate
+product-intent: Health or wellness information
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- overview
+- records
+- guidance
+- preferences
+core-patterns:
+- KP-002
+- KP-006
+- KP-012
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

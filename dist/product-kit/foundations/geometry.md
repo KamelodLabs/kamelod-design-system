@@ -1,0 +1,3 @@
+# Structural Precision
+
+Precision Balanced: nominal control radius 8 px, container 12 px, overlay 16 px, large dialog 24 px. Sharp, Circular, Continuous, Chamfered, Asymmetric, Capsule treatments. Primary angles 0/90/45; complementary 15/30/60/75. Nested radius max(0, outer−inset). Tonal Elevation First: D0 Canvas, D1 Surface, D2 Raised, D3 Floating, D4 Overlay, D5 Immersive; Inset independent. Glacial context is not elevation. Space/alignment before separators, containers and depth. S0–S5 shadows; scrims 20/40/65%. Layering is scoped; modal ownership outranks arbitrary global z-index. Geometry and vector coordinates in contracts, not CSS dimension tokens.

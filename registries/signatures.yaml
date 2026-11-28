@@ -1,0 +1,81 @@
+signatures:
+- id: KSS-01
+  name: Racing Line
+  class: primary
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-01.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-02
+  name: Precision Cut
+  class: primary
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-02.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-03
+  name: Glacial Field
+  class: supporting
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-03.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-04
+  name: Precision Frame
+  class: supporting
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-04.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-05
+  name: Directional Vector
+  class: supporting
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-05.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-06
+  name: Origin Point
+  class: primary
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-06.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-07
+  name: Evolution Sequence
+  class: experimental
+  maturity: experimental
+  availability: available
+  asset: assets/signatures/kss-07.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-08
+  name: Precision Index
+  class: supporting
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-08.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-09
+  name: Signature Junction
+  class: experimental
+  maturity: experimental
+  availability: available
+  asset: assets/signatures/kss-09.svg
+  provenance: original-ai-assisted
+  rights-review: not-run
+- id: KSS-10
+  name: Precision Stack
+  class: supporting
+  maturity: candidate
+  availability: available
+  asset: assets/signatures/kss-10.svg
+  provenance: original-ai-assisted
+  rights-review: not-run

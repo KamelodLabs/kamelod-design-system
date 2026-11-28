@@ -1,0 +1,120 @@
+{
+  "semantic": {
+    "color": {
+      "surface": {
+        "canvas": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.100}"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.0}"
+        },
+        "raised": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.50}"
+        },
+        "inset": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.200}"
+        },
+        "context": {
+          "$type": "color",
+          "$value": "{primitive.color.glacial.100}"
+        }
+      },
+      "content": {
+        "primary": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.900}"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.700}"
+        },
+        "on-context": {
+          "$type": "color",
+          "$value": "{primitive.color.glacial.900}"
+        }
+      },
+      "action": {
+        "primary": {
+          "background": {
+            "rest": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.500}"
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.600}"
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{primitive.color.racing.700}"
+            }
+          },
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.neutral.0}"
+          }
+        }
+      },
+      "border": {
+        "interactive": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.500}"
+        },
+        "decorative": {
+          "$type": "color",
+          "$value": "{primitive.color.neutral.300}"
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{primitive.color.glacial.700}"
+      },
+      "feedback": {
+        "success": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.success}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.success-subtle}"
+          }
+        },
+        "warning": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.warning}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.warning-subtle}"
+          }
+        },
+        "danger": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.danger}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.feedback.danger-subtle}"
+          }
+        },
+        "info": {
+          "foreground": {
+            "$type": "color",
+            "$value": "{primitive.color.glacial.900}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primitive.color.glacial.100}"
+          }
+        }
+      }
+    }
+  }
+}

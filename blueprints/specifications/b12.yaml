@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B12
+  name: Service & Automation Platform
+  semantic-id: blueprint.service-automation-platform
+  maturity: candidate
+product-intent: Configure and monitor services
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- workflows
+- integrations
+- execution
+- logs
+core-patterns:
+- KP-010
+- KP-009
+- KP-011
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

@@ -1,0 +1,21 @@
+schema-version: '1.0'
+blueprint:
+  id: B05
+  name: Analytical Workspace
+  semantic-id: blueprint.analytical-workspace
+  maturity: candidate
+product-intent: Explore and understand data
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- filters
+- metrics
+- visualization
+- detail
+core-patterns:
+- KP-008
+- KP-003
+- KP-007
+extensions:
+- data-visualization
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

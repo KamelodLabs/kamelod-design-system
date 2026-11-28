@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "color": {
+      "polar": {
+        "$type": "color",
+        "$value": "{primitive.color.neutral.100}"
+      },
+      "carbon": {
+        "$type": "color",
+        "$value": "{primitive.color.neutral.900}"
+      },
+      "pure-white": {
+        "$type": "color",
+        "$value": "{primitive.color.neutral.0}"
+      },
+      "absolute-black": {
+        "$type": "color",
+        "$value": "{primitive.color.neutral.1000}"
+      },
+      "glacial": {
+        "$type": "color",
+        "$value": "{primitive.color.glacial.300}"
+      },
+      "racing": {
+        "$type": "color",
+        "$value": "{primitive.color.racing.500}"
+      }
+    },
+    "font": {
+      "brand": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.display}"
+      },
+      "display": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.display}"
+      },
+      "interface": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.interface}"
+      },
+      "reading": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.interface}"
+      },
+      "technical": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.technical}"
+      }
+    }
+  }
+}

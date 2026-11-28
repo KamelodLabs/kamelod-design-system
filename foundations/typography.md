@@ -1,0 +1,3 @@
+# Typographic Precision
+
+Space Grotesk: Brand and Display, including headline. Instrument Sans: Interface and Reading. Source Code Pro: Technical. Numeric: Instrument Sans or Source Code Pro, tabular figures when comparing values. Kamelod Type is future research. Other Display candidates non-normative. Font loading, subsetting and performance strategies product-specific. Local fallbacks in specimens; actual font files and coverage not verified. Fluid reference 390–1440 px with accessible scaling; tracking relative; 13 px primitive added without renumbering. Prefer 16 px body, 14 secondary, 12 only where appropriate. 45–75 characters per line in Latin text, flexible for locale. See tokens/typography.json for role data.

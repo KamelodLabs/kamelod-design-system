@@ -1,0 +1,3 @@
+# F01–F05 materialization
+
+R10 approved. F01 Canonical Consolidation: preserve original, consolidate decisions and record discrepancies. F02 Foundation Engineering: tokens, themes, schemas, resolver. F03 Reusable Resource Construction: assets, components, HTML. F04 Experience & Agent Integration: patterns, blueprints, extensions, templates and context. F05 Validation & Distribution: evidence, gates, manifests and archive. D1 Specified, D2 Materialized, D3 Reference-validated, D4 Production-validated; separate from availability and maturity. Earlier D1–D4 deliverable group names retained only as historical concepts. First target 2.0.0-rc.1; development preview if mandatory conditions remain unverified. No public release authorization inferred. See validation/REPORT.md.

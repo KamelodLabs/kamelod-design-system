@@ -1,0 +1,10 @@
+distribution: product-kit
+version: 2.0.0-dev.1
+source: ../../
+configuration:
+  affinity: A0
+  blueprint: B02
+  extensions: []
+selection: fixed Native example snapshot; generator not implemented
+availability: available
+maturity: candidate

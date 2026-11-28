@@ -1,0 +1,9 @@
+id: native
+affinity: A0
+appearances:
+- light
+- dark
+- amoled
+status: candidate
+note: Dark feedback values are provisional reconstructions; verify exact R02 source
+  values before RC.

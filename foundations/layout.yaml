@@ -1,0 +1,97 @@
+spatial-classes:
+- id: V0
+  min-css-px: 0
+  max-css-px-exclusive: 360
+  columns: 4
+  margin-px: 12
+  gutter-px: 8
+- id: V1
+  min-css-px: 360
+  max-css-px-exclusive: 640
+  columns: 4
+  margin-px: 16
+  gutter-px: 12
+- id: V2
+  min-css-px: 640
+  max-css-px-exclusive: 1024
+  columns: 8
+  margin-px: 24
+  gutter-px: 16
+- id: V3
+  min-css-px: 1024
+  max-css-px-exclusive: 1440
+  columns: 12
+  margin-px: 32
+  gutter-px: 24
+- id: V4
+  min-css-px: 1440
+  max-css-px-exclusive: 1920
+  columns:
+  - 12
+  - 16
+  margin-px: 40
+  gutter-px: 24
+- id: V5
+  min-css-px: 1920
+  max-css-px-exclusive: null
+  columns:
+  - 12
+  - 24
+  margin-px:
+  - 48
+  - 64
+  gutter-px:
+  - 24
+  - 32
+content-widths-px:
+  focused: 480
+  reading: 720
+  contained: 960
+  standard: 1280
+  expanded: 1440
+  wide: 1600
+  fluid: 100%
+layering:
+  base: 0
+  sticky: 100
+  floating: 200
+  dropdown: 300
+  drawer: 400
+  backdrop: 500
+  dialog: 510
+  toast: 600
+  tooltip: 700
+  critical: 900
+shadow-reference:
+  color: '#191C1D'
+  S0:
+  - 0
+  - 0
+  - 0
+  - 0
+  S1:
+  - 0
+  - 1
+  - 2
+  - 0.05
+  S2:
+  - 0
+  - 2
+  - 8
+  - 0.07
+  S3:
+  - 0
+  - 8
+  - 24
+  - 0.08
+  S4:
+  - 0
+  - 16
+  - 40
+  - 0.12
+  S5:
+  - 0
+  - 24
+  - 64
+  - 0.18
+notes: Shadow arrays x/y/blur CSS px and alpha. Scoped layering.

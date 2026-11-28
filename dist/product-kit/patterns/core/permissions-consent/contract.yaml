@@ -1,0 +1,44 @@
+schema-version: '1.0'
+pattern:
+  id: KP-012
+  semantic-id: core.pattern.permissions-consent
+  name: Permissions & Consent
+  hierarchy: PT1
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Authorize access
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: explain
+  stages:
+  - explain
+  - review-scope
+  - choose
+  - record
+  - manage
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.overlays.dialog
+- core.inputs.checkbox
+- core.actions.button
+- core.actions.link
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Reject, modify and revoke where applicable.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

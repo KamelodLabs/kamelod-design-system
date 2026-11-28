@@ -1,0 +1,7 @@
+{
+  "id": "html-local-links",
+  "result": "passed",
+  "method": "static",
+  "scope": "67 HTML files including derived kit, local href/src and duplicate IDs",
+  "issues": []
+}

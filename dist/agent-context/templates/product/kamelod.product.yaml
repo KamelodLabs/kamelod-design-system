@@ -1,0 +1,27 @@
+schema-version: '1.0'
+product:
+  id: atlas-example
+  name: Atlas Example
+kdl:
+  version: 2.0.0-dev.1
+  affinity: A0
+identity:
+  brand-theme: native
+experience:
+  appearance: light
+  density: standard
+  expression: E2
+  platforms:
+  - web
+architecture:
+  blueprints:
+  - B02
+  extensions: []
+localization:
+  default-locale: en
+  supported-locales:
+  - en
+  - es-MX
+resources: {}
+quality:
+  profile: QP1

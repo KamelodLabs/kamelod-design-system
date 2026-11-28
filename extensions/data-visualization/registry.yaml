@@ -1,0 +1,61 @@
+patterns:
+- id: KDPV-01
+  name: Metric Summary
+  contract: extensions/data-visualization/patterns/kdpv-01.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-02
+  name: Category Comparison
+  contract: extensions/data-visualization/patterns/kdpv-02.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-03
+  name: Time-series Exploration
+  contract: extensions/data-visualization/patterns/kdpv-03.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-04
+  name: Distribution Analysis
+  contract: extensions/data-visualization/patterns/kdpv-04.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-05
+  name: Relationship Exploration
+  contract: extensions/data-visualization/patterns/kdpv-05.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-06
+  name: Filter & Segment
+  contract: extensions/data-visualization/patterns/kdpv-06.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-07
+  name: Drill-down & Detail
+  contract: extensions/data-visualization/patterns/kdpv-07.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-08
+  name: Monitoring & Thresholds
+  contract: extensions/data-visualization/patterns/kdpv-08.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-09
+  name: Scenario Comparison
+  contract: extensions/data-visualization/patterns/kdpv-09.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-10
+  name: Data Quality & Freshness
+  contract: extensions/data-visualization/patterns/kdpv-10.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-11
+  name: Insight & Evidence
+  contract: extensions/data-visualization/patterns/kdpv-11.yaml
+  availability: available
+  maturity: candidate
+- id: KDPV-12
+  name: Export & Share
+  contract: extensions/data-visualization/patterns/kdpv-12.yaml
+  availability: available
+  maturity: candidate

@@ -1,0 +1,72 @@
+schema-version: '1.0'
+component:
+  id: core.navigation.breadcrumb
+  name: Breadcrumb
+  family: navigation
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-D
+  maturity: candidate
+intent: Communicate position in a hierarchy
+anatomy:
+- root
+- container
+- content
+slots:
+  container:
+    required: false
+  content:
+    required: true
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states:
+  availability:
+  - enabled
+  - disabled
+  interaction:
+  - rest
+  - hover
+  - focused
+  - focus-visible
+  - pressed
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Use nav with ordered list and current page marker.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/navigation.html
+  marker: breadcrumb
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

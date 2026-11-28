@@ -1,0 +1,36 @@
+pipeline:
+- load
+- validate
+- authorize
+- compose
+- contextualize
+- adapt
+- resolve
+- verify
+- transform
+precedence:
+- core
+- domain
+- brand
+- product
+- experience
+- component
+- user
+- runtime-platform
+authority:
+- immutable
+- inherited
+- configurable
+- extensible
+- independent
+diagnostics:
+  KDL-RES-001: missing reference
+  KDL-RES-002: circular reference
+  KDL-RES-003: type mismatch
+  KDL-RES-004: unauthorized override
+  KDL-RES-005: unsupported context
+  KDL-RES-006: incompatible dependency
+  KDL-RES-007: mandatory constraint failure
+  KDL-RES-008: invalid fallback
+reference-implementation-scope: Native appearance and density only; unsupported contexts
+  must fail explicitly.

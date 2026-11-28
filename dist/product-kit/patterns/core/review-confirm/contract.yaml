@@ -1,0 +1,42 @@
+schema-version: '1.0'
+pattern:
+  id: KP-009
+  semantic-id: core.pattern.review-confirm
+  name: Review & Confirm
+  hierarchy: PT0
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Review consequences
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: intent
+  stages:
+  - intent
+  - review
+  - confirm
+  - verify
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.overlays.dialog
+- core.actions.button
+- core.feedback.alert
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Cancel; reverse when available.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

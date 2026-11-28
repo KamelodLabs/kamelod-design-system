@@ -1,0 +1,13 @@
+themes:
+- id: native-light
+  file: themes/brands/native/light.json
+  availability: available
+  maturity: candidate
+- id: native-dark
+  file: themes/brands/native/dark.json
+  availability: available
+  maturity: candidate
+- id: native-amoled
+  file: themes/brands/native/amoled.json
+  availability: available
+  maturity: candidate

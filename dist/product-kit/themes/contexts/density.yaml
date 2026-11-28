@@ -1,0 +1,30 @@
+compact:
+  control-height: 32
+  target: 48
+  inline: 4
+  related: 4
+  content: 8
+  control-x: 12
+  container: 12
+  group: 16
+  section: 24
+standard:
+  control-height: 40
+  target: 48
+  inline: 8
+  related: 8
+  content: 16
+  control-x: 16
+  container: 16
+  group: 24
+  section: 32
+comfortable:
+  control-height: 48
+  target: 48
+  inline: 12
+  related: 12
+  content: 24
+  control-x: 20
+  container: 24
+  group: 32
+  section: 48

@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B09
+  name: Financial Experience
+  semantic-id: blueprint.financial-experience
+  maturity: candidate
+product-intent: Understand and manage financial resources
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- overview
+- transactions
+- analysis
+- controls
+core-patterns:
+- KP-008
+- KP-012
+- KP-009
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

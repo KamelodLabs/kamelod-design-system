@@ -1,0 +1,120 @@
+{
+  "semantic": {
+    "radius": {
+      "control": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.md}"
+      },
+      "container": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.lg}"
+      },
+      "overlay": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.xl}"
+      },
+      "dialog-large": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.3xl}"
+      },
+      "compact": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.xs}"
+      },
+      "capsule": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.full}"
+      },
+      "structural": {
+        "$type": "dimension",
+        "$value": "{primitive.radius.none}"
+      }
+    },
+    "spacing": {
+      "inset": {
+        "control-x": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.400}"
+        },
+        "container": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.400}"
+        }
+      },
+      "inline": {
+        "control": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.200}"
+        }
+      },
+      "stack": {
+        "related": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.200}"
+        },
+        "content": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.400}"
+        }
+      },
+      "group": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.600}"
+        }
+      },
+      "section": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{primitive.spacing.800}"
+        }
+      }
+    },
+    "motion": {
+      "instant": {
+        "$type": "duration",
+        "$value": "{primitive.duration.0}"
+      },
+      "press": {
+        "$type": "duration",
+        "$value": "{primitive.duration.80}"
+      },
+      "feedback": {
+        "$type": "duration",
+        "$value": "{primitive.duration.100}"
+      },
+      "exit": {
+        "$type": "duration",
+        "$value": "{primitive.duration.140}"
+      },
+      "state": {
+        "$type": "duration",
+        "$value": "{primitive.duration.180}"
+      },
+      "enter": {
+        "$type": "duration",
+        "$value": "{primitive.duration.220}"
+      },
+      "transition": {
+        "$type": "duration",
+        "$value": "{primitive.duration.280}"
+      },
+      "navigation": {
+        "$type": "duration",
+        "$value": "{primitive.duration.360}"
+      },
+      "complex": {
+        "$type": "duration",
+        "$value": "{primitive.duration.480}"
+      },
+      "expressive": {
+        "$type": "duration",
+        "$value": "{primitive.duration.640}"
+      },
+      "narrative": {
+        "$type": "duration",
+        "$value": "{primitive.duration.1200}"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+fonts:
+- id: space-grotesk
+  family: Space Grotesk
+  source: https://github.com/floriankarsten/space-grotesk
+  license: OFL-1.1
+  availability: external
+  artifact-verification: not-run
+  fallback: system-ui
+- id: instrument-sans
+  family: Instrument Sans
+  source: https://github.com/Instrument/instrument-sans
+  license: OFL-1.1
+  availability: external
+  artifact-verification: not-run
+  fallback: system-ui
+- id: source-code-pro
+  family: Source Code Pro
+  source: https://github.com/adobe-fonts/source-code-pro
+  license: OFL-1.1
+  availability: external
+  artifact-verification: not-run
+  fallback: monospace

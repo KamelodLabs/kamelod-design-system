@@ -1,0 +1,9 @@
+extensions:
+- id: intelligence
+  manifest: extensions/intelligence/extension.yaml
+  availability: available
+  maturity: candidate
+- id: data-visualization
+  manifest: extensions/data-visualization/extension.yaml
+  availability: available
+  maturity: candidate

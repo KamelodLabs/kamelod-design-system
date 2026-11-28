@@ -1,0 +1,417 @@
+{
+  "checks": [
+    {
+      "id": "source-structure",
+      "result": "passed",
+      "method": "automated",
+      "scope": "153 JSON/YAML source files parsed",
+      "errors": []
+    },
+    {
+      "id": "contract-schema",
+      "result": "passed",
+      "method": "automated",
+      "scope": "253 record/document checks and 19 schema meta-validations; preliminary constraints only",
+      "errors": []
+    },
+    {
+      "id": "registry-references",
+      "result": "passed",
+      "method": "automated",
+      "scope": "Core component, pattern and blueprint reference subset",
+      "errors": []
+    },
+    {
+      "id": "html-markers",
+      "result": "passed",
+      "method": "automated",
+      "scope": "55 paired component specimens across 22 sheets",
+      "errors": []
+    },
+    {
+      "id": "token-resolution",
+      "result": "passed",
+      "method": "automated",
+      "scope": "9 Native appearance/density contexts; 220 tokens each; no full DTCG conformance claimed",
+      "errors": []
+    },
+    {
+      "id": "theme-contrast",
+      "result": "passed",
+      "method": "automated",
+      "scope": "45 opaque sRGB pairs; no rendering or perceptual claim",
+      "errors": []
+    },
+    {
+      "id": "svg-structure",
+      "result": "passed",
+      "method": "automated",
+      "scope": "10 original SVG reference files; restricted structural scan, not comprehensive sanitization",
+      "errors": []
+    }
+  ],
+  "contrast-pairs": [
+    {
+      "appearance": "light",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.rest",
+      "ratio": 4.845766527530225,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.hover",
+      "ratio": 6.324194270533825,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.pressed",
+      "ratio": 8.423811938546606,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.primary",
+      "background": "surface.canvas",
+      "ratio": 15.399169875366969,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.primary",
+      "background": "surface.surface",
+      "ratio": 17.140368497297622,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.primary",
+      "background": "surface.raised",
+      "ratio": 16.6868646727313,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.primary",
+      "background": "surface.inset",
+      "ratio": 13.311888932949499,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.secondary",
+      "background": "surface.surface",
+      "ratio": 9.372238960209998,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "content.on-context",
+      "background": "surface.context",
+      "ratio": 15.16302439559637,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "border.interactive",
+      "background": "surface.surface",
+      "ratio": 4.463067178149036,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "focus",
+      "background": "surface.surface",
+      "ratio": 9.38629055110698,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "feedback.success.foreground",
+      "background": "feedback.success.background",
+      "ratio": 5.736107440798037,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "feedback.warning.foreground",
+      "background": "feedback.warning.background",
+      "ratio": 5.763927915091,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "feedback.danger.foreground",
+      "background": "feedback.danger.background",
+      "ratio": 5.483586439317826,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "feedback.info.foreground",
+      "background": "feedback.info.background",
+      "ratio": 15.16302439559637,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.rest",
+      "ratio": 5.90381358592758,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.hover",
+      "ratio": 9.205595026505554,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.pressed",
+      "ratio": 12.063731527105029,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.primary",
+      "background": "surface.canvas",
+      "ratio": 15.399169875366969,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.primary",
+      "background": "surface.surface",
+      "ratio": 11.780278780042005,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.primary",
+      "background": "surface.raised",
+      "ratio": 9.99455914582169,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.primary",
+      "background": "surface.inset",
+      "ratio": 17.499320466438594,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.secondary",
+      "background": "surface.surface",
+      "ratio": 7.711615237069994,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "content.on-context",
+      "background": "surface.context",
+      "ratio": 11.542200828109541,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "border.interactive",
+      "background": "surface.surface",
+      "ratio": 5.0893284160401135,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "focus",
+      "background": "surface.surface",
+      "ratio": 7.222734763990141,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "feedback.success.foreground",
+      "background": "feedback.success.background",
+      "ratio": 7.392213312584836,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "feedback.warning.foreground",
+      "background": "feedback.warning.background",
+      "ratio": 9.18774055337162,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "feedback.danger.foreground",
+      "background": "feedback.danger.background",
+      "ratio": 9.570142631569476,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "feedback.info.foreground",
+      "background": "feedback.info.background",
+      "ratio": 11.542200828109541,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.rest",
+      "ratio": 5.90381358592758,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.hover",
+      "ratio": 9.205595026505554,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "action.primary.foreground",
+      "background": "action.primary.background.pressed",
+      "ratio": 12.063731527105029,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.primary",
+      "background": "surface.canvas",
+      "ratio": 18.866721998053386,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.primary",
+      "background": "surface.surface",
+      "ratio": 17.499320466438594,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.primary",
+      "background": "surface.raised",
+      "ratio": 15.867812071074392,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.primary",
+      "background": "surface.inset",
+      "ratio": 18.866721998053386,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.secondary",
+      "background": "surface.surface",
+      "ratio": 11.455418744078097,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "content.on-context",
+      "background": "surface.context",
+      "ratio": 11.542200828109541,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "border.interactive",
+      "background": "surface.surface",
+      "ratio": 7.560074814368755,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "focus",
+      "background": "surface.surface",
+      "ratio": 10.729198573236099,
+      "threshold": 3,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "feedback.success.foreground",
+      "background": "feedback.success.background",
+      "ratio": 7.392213312584836,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "feedback.warning.foreground",
+      "background": "feedback.warning.background",
+      "ratio": 9.18774055337162,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "feedback.danger.foreground",
+      "background": "feedback.danger.background",
+      "ratio": 9.570142631569476,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "appearance": "amoled",
+      "foreground": "feedback.info.foreground",
+      "background": "feedback.info.background",
+      "ratio": 11.542200828109541,
+      "threshold": 4.5,
+      "passed": true
+    }
+  ],
+  "gate-status": "unverified",
+  "release-accepted": false
+}

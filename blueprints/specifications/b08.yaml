@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B08
+  name: Developer Platform
+  semantic-id: blueprint.developer-platform
+  maturity: candidate
+product-intent: Build and monitor technology
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- projects
+- configuration
+- documentation
+- logs
+core-patterns:
+- KP-007
+- KP-010
+- KP-011
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

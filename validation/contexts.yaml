@@ -1,0 +1,13 @@
+contexts:
+  CTX-01: Native Light standard desktop
+  CTX-02: Native Dark standard desktop
+  CTX-03: Native AMOLED comfortable touch
+  CTX-04: Native Light compact keyboard
+  CTX-05: Enhanced contrast
+  CTX-06: Forced colors
+  CTX-07: Reduced motion
+  CTX-08: Minimal motion
+  CTX-09: RTL expansion
+  CTX-10: Reflow and zoom
+  CTX-11: A2 independent theme
+  CTX-12: A3 independent theme

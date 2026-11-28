@@ -1,0 +1,66 @@
+schema-version: '1.0'
+component:
+  id: core.data-display.metric
+  name: Metric
+  family: data-display
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-D
+  maturity: candidate
+intent: Communicate a measure with context
+anatomy:
+- root
+- label
+- content
+- supporting
+slots:
+  label:
+    required: true
+  content:
+    required: true
+  supporting:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states: {}
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Include unit, population, period and source as relevant.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/data-display.html
+  marker: metric
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

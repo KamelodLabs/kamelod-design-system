@@ -1,0 +1,89 @@
+schema-version: '1.0'
+component:
+  id: core.inputs.text-field
+  name: Text Field
+  family: inputs
+  scope: core
+  hierarchy: CP1
+  priority: P0
+  construction-group: P0-B
+  maturity: candidate
+intent: Enter a single line of text
+anatomy:
+- root
+- label
+- control
+- leading
+- trailing
+- supporting
+slots:
+  label:
+    required: true
+  control:
+    required: true
+  leading:
+    required: false
+  trailing:
+    required: false
+  supporting:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states:
+  availability:
+  - enabled
+  - disabled
+  interaction:
+  - rest
+  - hover
+  - focused
+  - focus-visible
+  - pressed
+  validation:
+  - neutral
+  - pending
+  - valid
+  - invalid
+  selection:
+  - unselected
+  - selected
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Persistent label, preserve input and associate errors; readonly differs from disabled.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.control
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/input-field.html
+  marker: input-field-text
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "task"
+  ],
+  "properties": {
+    "task": {
+      "type": "object",
+      "required": [
+        "id",
+        "mode",
+        "delegation",
+        "human-review",
+        "intent",
+        "scope",
+        "constraints",
+        "deliverables",
+        "validation"
+      ],
+      "properties": {
+        "scope": {
+          "type": "array"
+        },
+        "constraints": {
+          "type": "array"
+        },
+        "deliverables": {
+          "type": "array"
+        },
+        "validation": {
+          "type": "array"
+        },
+        "id": {},
+        "mode": {},
+        "delegation": {},
+        "human-review": {},
+        "intent": {}
+      }
+    },
+    "schema-version": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/agent-task.schema.json",
+  "title": "KDL agent-task development schema"
+}

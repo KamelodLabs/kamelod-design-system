@@ -1,0 +1,41 @@
+schema-version: '1.0'
+pattern:
+  id: KDPV-01
+  semantic-id: extension.data-visualization.pattern.metric-summary
+  name: Metric Summary
+  hierarchy: PT1
+  scope: domain
+  maturity: candidate
+intent: Define measure, unit, denominator and period.
+context: When capability is enabled and relevant.
+actors:
+- user
+- product-system
+preconditions:
+- authorized data and scope
+flow:
+  entry: orient
+  stages:
+  - orient
+  - configure
+  - act
+  - verify
+  - recover
+  conditions: Verify real result before success.
+composition:
+- core.actions.button
+- core.feedback.alert
+- core.typography.text
+states:
+- ready
+- processing
+- partial
+- error
+- success
+adaptation: Product-defined, accessible equivalent required.
+risk: Contextual F0–F3
+recovery: Preserve context and offer safe retry, correction or exit.
+outcome: Define measure, unit, denominator and period.
+validation:
+  contract: not-run
+  experience: not-run

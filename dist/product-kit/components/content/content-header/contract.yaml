@@ -1,0 +1,66 @@
+schema-version: '1.0'
+component:
+  id: core.content.content-header
+  name: Content Header
+  family: content
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-D
+  maturity: candidate
+intent: Orient user with title and contextual actions
+anatomy:
+- root
+- label
+- content
+- actions
+slots:
+  label:
+    required: true
+  content:
+    required: true
+  actions:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states: {}
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Heading hierarchy and explicit actions.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/content.html
+  marker: content-header
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

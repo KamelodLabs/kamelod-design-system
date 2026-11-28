@@ -1,0 +1,8 @@
+{
+  "id": "legacy-integrity",
+  "result": "passed",
+  "method": "automated",
+  "scope": "byte equality of source Markdown",
+  "sha256": "1895e6c029b6711b9c7cc83dbefe06de1481986d081ee8b6a34da1cecc2ff762",
+  "historical-html-comparison": "blocked"
+}

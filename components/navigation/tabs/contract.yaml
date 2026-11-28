@@ -1,0 +1,80 @@
+schema-version: '1.0'
+component:
+  id: core.navigation.tabs
+  name: Tabs
+  family: navigation
+  scope: core
+  hierarchy: CP2
+  priority: P0
+  construction-group: P0-D
+  maturity: candidate
+intent: Switch between related content panels
+anatomy:
+- root
+- control
+- indicator
+- content
+slots:
+  control:
+    required: true
+  indicator:
+    required: false
+  content:
+    required: true
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states:
+  availability:
+  - enabled
+  - disabled
+  interaction:
+  - rest
+  - hover
+  - focused
+  - focus-visible
+  - pressed
+  disclosure:
+  - collapsed
+  - expanded
+  - opening
+  - closing
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Use tablist/tab/tabpanel, roving tabindex, arrow navigation and selected state.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/tabs.html
+  marker: tabs
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

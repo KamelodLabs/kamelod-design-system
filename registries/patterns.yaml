@@ -1,0 +1,61 @@
+patterns:
+- id: KP-001
+  name: Identity & Access
+  contract: patterns/core/identity-access/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-002
+  name: Onboarding & Activation
+  contract: patterns/core/onboarding-activation/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-003
+  name: Search & Discovery
+  contract: patterns/core/search-discovery/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-004
+  name: Create Resource
+  contract: patterns/core/create-resource/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-005
+  name: Edit & Save
+  contract: patterns/core/edit-save/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-006
+  name: Form Submission
+  contract: patterns/core/form-submission/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-007
+  name: Collection & Detail
+  contract: patterns/core/collection-detail/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-008
+  name: Dashboard Overview
+  contract: patterns/core/dashboard-overview/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-009
+  name: Review & Confirm
+  contract: patterns/core/review-confirm/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-010
+  name: Settings & Preferences
+  contract: patterns/core/settings-preferences/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-011
+  name: Feedback & Recovery
+  contract: patterns/core/feedback-recovery/contract.yaml
+  availability: available
+  maturity: candidate
+- id: KP-012
+  name: Permissions & Consent
+  contract: patterns/core/permissions-consent/contract.yaml
+  availability: available
+  maturity: candidate

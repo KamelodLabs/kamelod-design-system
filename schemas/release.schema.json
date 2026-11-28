@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "release"
+  ],
+  "properties": {
+    "release": {
+      "type": "object",
+      "required": [
+        "version",
+        "target",
+        "distribution",
+        "quality",
+        "limitations"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "distribution": {
+          "enum": [
+            "full",
+            "product-kit",
+            "agent-context"
+          ]
+        },
+        "limitations": {
+          "type": "array"
+        },
+        "quality": {
+          "type": "object"
+        }
+      }
+    },
+    "schema-version": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/release.schema.json",
+  "title": "KDL release development schema"
+}

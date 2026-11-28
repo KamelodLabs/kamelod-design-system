@@ -1,0 +1,56 @@
+master-grid: 96
+unit: svg-user-unit
+module: 4
+rhythm: 8
+nominal-margin: 8
+origin-point:
+  center:
+  - 48
+  - 48
+  core-radius: 6
+  rings:
+  - 16
+  - 28
+  - 40
+  axis-angle-deg: 45
+  axis-length: 40
+  node-radius: 3
+  variants:
+  - micro
+  - standard
+  - expressive
+  - architectural
+precision-cut:
+  angle-deg: 45
+  functional-max-ratio: 0.25
+  offsets-px:
+  - 0
+  - 4
+  - 8
+  - 12
+  - 24
+  - 48
+  treatments:
+  - solid
+  - outlined
+  - accented
+racing-line:
+  nominal-stroke-px: 3
+  standalone-ratio: 16
+  placements:
+  - leading
+  - top
+  - understatement
+  - section
+precision-frame:
+  corner-ratio: 8
+  variants:
+  - full
+  - dual
+  - corner-marker
+directional-vector:
+  angle-deg: 45
+  parallel-count: 3
+status: candidate
+note: Geometry contract; standalone SVG reference studies do not implement all adaptive
+  variants.

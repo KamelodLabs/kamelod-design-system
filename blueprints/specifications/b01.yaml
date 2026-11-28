@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B01
+  name: Consumer Application
+  semantic-id: blueprint.consumer-application
+  maturity: candidate
+product-intent: Public discovery and account actions
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- discovery
+- content
+- account
+- actions
+core-patterns:
+- KP-002
+- KP-003
+- KP-010
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

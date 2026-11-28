@@ -1,0 +1,63 @@
+schema-version: '1.0'
+component:
+  id: core.feedback.badge
+  name: Badge
+  family: feedback
+  scope: core
+  hierarchy: CP1
+  priority: P0
+  construction-group: P0-B
+  maturity: candidate
+intent: Display concise classification or status
+anatomy:
+- root
+- content
+- indicator
+slots:
+  content:
+    required: true
+  indicator:
+    required: false
+variants:
+  configuration: context-specific; reference specimen is one candidate configuration
+states: {}
+properties:
+  ownership: controlled or uncontrolled when stateful; derived values have no separate
+    owner
+events:
+  contract: native semantics or consumer-managed state as applicable
+behavior:
+  invariants:
+  - Text conveys state independently of color.
+accessibility:
+  requirements:
+  - native semantics where available
+  - accessible name when interactive
+  - visible focus when focusable
+  - equivalent information independent of color
+  - WCAG 2.2 AA applicable criteria
+adaptation:
+  directionality: semantic
+  density: contextual
+  motion-preference: required
+tokens:
+  surface: semantic.color.surface.surface
+  content: semantic.color.content.primary
+  radius: semantic.radius.container
+dependencies:
+  required: []
+  optional: []
+  composition-reference: []
+specimens:
+- file: components/feedback.html
+  marker: badge
+  availability: available
+validation:
+  structure: not-run
+  behavior: not-run
+  accessibility: not-run
+  visual: not-run
+lifecycle:
+  availability: available
+  completeness: D2
+  production-implementation: not-included

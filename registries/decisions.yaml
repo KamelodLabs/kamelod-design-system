@@ -1,0 +1,57 @@
+decisions:
+- id: R01
+  status: accepted
+  subject: Display Typeface
+  decision: Space Grotesk Brand/Display; Instrument Sans Interface/Reading; Source
+    Code Pro Technical.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R02
+  status: accepted
+  subject: Chromatic Precision
+  decision: Preserve anchors, thirteen tonal positions, three appearances, independent
+    product action and AI colors.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R03
+  status: accepted
+  subject: Signature Elements
+  decision: KSG grid 96; ten signatures, three primary, five supporting, two experimental.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R04
+  status: accepted
+  subject: Token Normalization
+  decision: TK0–TK4; DTCG 2025.10; YAML contracts; auxiliary colors and font-size
+    250.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R05
+  status: accepted
+  subject: Iconography & Dependencies
+  decision: Lucide 1.82.0 candidate; 72 semantic icons; exact dependency verification
+    required.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R06
+  status: accepted
+  subject: Original Component Migration
+  decision: Preserve four routes and twelve historical IDs; unresolved card-interactive-2.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R07
+  status: accepted
+  subject: Core Components P0
+  decision: 48 resources, 22 HTML target, seven variant axes and six state axes.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R08
+  status: accepted
+  subject: Patterns & Extensions
+  decision: 12 core patterns, 12 blueprints, 4 HTML blueprints, 2 extensions, 24 specialized
+    patterns.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R09
+  status: accepted
+  subject: Resolution & Validation
+  decision: Nine-stage resolver; 19 schemas; 14 registries; 12 modules; KMS canonical
+    scale; four gates.
+  source: Conversation approval; summary, not full verbatim transcript
+- id: R10
+  status: accepted
+  subject: Master Distribution
+  decision: Full, Product Kit, Agent Context; D1–D4; F01–F05; RC only after acceptance.
+  source: Conversation approval; summary, not full verbatim transcript

@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B06
+  name: Commerce Platform
+  semantic-id: blueprint.commerce-platform
+  maturity: candidate
+product-intent: Discover and exchange products
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- catalog
+- detail
+- cart
+- account
+core-patterns:
+- KP-003
+- KP-006
+- KP-009
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

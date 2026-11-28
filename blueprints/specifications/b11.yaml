@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B11
+  name: Learning Experience
+  semantic-id: blueprint.learning-experience
+  maturity: candidate
+product-intent: Learn and practice knowledge
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- curriculum
+- content
+- exercises
+- progress
+core-patterns:
+- KP-002
+- KP-007
+- KP-011
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

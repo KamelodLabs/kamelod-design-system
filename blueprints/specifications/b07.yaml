@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B07
+  name: Content & Publishing
+  semantic-id: blueprint.content-publishing
+  maturity: candidate
+product-intent: Create and publish content
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- library
+- editor
+- preview
+- publication
+core-patterns:
+- KP-004
+- KP-005
+- KP-007
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

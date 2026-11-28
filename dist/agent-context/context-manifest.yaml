@@ -1,0 +1,9 @@
+distribution: agent-context
+version: 2.0.0-dev.1
+source: ../../
+context: CT1
+registry-path-base: full repository root
+CT2: manual selection
+CT3: manual selection
+availability: available
+maturity: candidate

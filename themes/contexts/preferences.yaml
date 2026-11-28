@@ -1,0 +1,14 @@
+appearance-selection:
+- system
+- light
+- dark
+- amoled
+contrast:
+- standard
+- enhanced
+- forced-colors
+motion:
+- standard
+- reduced
+- minimal
+note: Enhanced and forced colors require rendered validation; CSS reference only.

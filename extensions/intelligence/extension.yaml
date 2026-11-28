@@ -1,0 +1,20 @@
+schema-version: '1.0'
+extension:
+  id: intelligence
+  name: Intelligence & AI
+  classification: capability
+  maturity: candidate
+compatibility:
+  kdl: 2.0.0-dev.1
+  target: 2.0.0-rc.1
+dependencies:
+  required:
+  - kdl-core
+  optional: []
+identity:
+  visual: product-defined
+  verbal: product-defined
+resources:
+  registry: extensions/intelligence/registry.yaml
+validation:
+  status: not-run

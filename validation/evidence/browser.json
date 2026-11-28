@@ -1,0 +1,10 @@
+{
+  "id": "browser-smoke",
+  "result": "blocked",
+  "method": "automated",
+  "scope": "Chromium file and localhost navigation",
+  "observed": "net::ERR_BLOCKED_BY_ADMINISTRATOR for both file:/// and http://127.0.0.1:8765/",
+  "limitations": [
+    "No rendered HTML inspection, screenshot, keyboard or reflow tests completed."
+  ]
+}

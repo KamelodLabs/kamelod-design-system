@@ -1,0 +1,44 @@
+schema-version: '1.0'
+pattern:
+  id: KP-005
+  semantic-id: core.pattern.edit-save
+  name: Edit & Save
+  hierarchy: PT1
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Modify an existing resource
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: load
+  stages:
+  - load
+  - edit
+  - validate
+  - persist
+  - verify
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.inputs.text-area
+- core.inputs.text-field
+- core.actions.button
+- core.feedback.alert
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Preserve drafts; resolve conflict; warn unsaved changes.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

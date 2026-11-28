@@ -1,0 +1,20 @@
+schema-version: '1.0'
+blueprint:
+  id: B03
+  name: Enterprise Operations
+  semantic-id: blueprint.enterprise-operations
+  maturity: candidate
+product-intent: Organizational resources and processes
+experience-structure: Compose relevant tasks, not a rigid screen template.
+spatial-composition:
+- navigation
+- tables
+- tasks
+- context
+core-patterns:
+- KP-008
+- KP-006
+- KP-012
+extensions: []
+identity-configuration: Resolve affinity, product identity, expression and verbal
+  DNA independently.

@@ -1,0 +1,509 @@
+{
+  "note": "Derived numerical conversion only; not perceptual validation. Hue null for near-achromatic colors.",
+  "colors": [
+    {
+      "token": "primitive.color.auxiliary.amoled-raised",
+      "srgb": "#16191B",
+      "oklch": [
+        0.21107467070205677,
+        0.006073969105653623,
+        236.86270875144123
+      ]
+    },
+    {
+      "token": "primitive.color.auxiliary.dark-raised",
+      "srgb": "#393C3D",
+      "oklch": [
+        0.3536653704702017,
+        0.00444385128080769,
+        219.60370380893676
+      ]
+    },
+    {
+      "token": "primitive.color.auxiliary.legacy-polar-95",
+      "srgb": "#EFF1F2",
+      "oklch": [
+        0.9569048813467074,
+        0.0025336079405131654,
+        228.78460400546027
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.danger",
+      "srgb": "#BA1A1A",
+      "oklch": [
+        0.5060250783208673,
+        0.1926523553943686,
+        27.70175797372412
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.danger-subtle",
+      "srgb": "#FCE8E6",
+      "oklch": [
+        0.9464496683726211,
+        0.022073133411565218,
+        24.440570033235065
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-danger",
+      "srgb": "#FFB4AB",
+      "oklch": [
+        0.8383035540644033,
+        0.08908497144778069,
+        26.75749509226913
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-danger-subtle",
+      "srgb": "#410E0B",
+      "oklch": [
+        0.2539032886562125,
+        0.07937180672178193,
+        27.605486334120233
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-success",
+      "srgb": "#8DD99B",
+      "oklch": [
+        0.8195261194186082,
+        0.11517710765511308,
+        149.16688879604305
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-success-subtle",
+      "srgb": "#123C22",
+      "oklch": [
+        0.318889107565363,
+        0.06579817857914481,
+        153.16797250978928
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-warning",
+      "srgb": "#FFCF80",
+      "oklch": [
+        0.8797913996586161,
+        0.11125214203184158,
+        79.0034014651879
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.dark-warning-subtle",
+      "srgb": "#442A00",
+      "oklch": [
+        0.3097430372134739,
+        0.06593251315573885,
+        73.12406142029529
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.info",
+      "srgb": "#1F4B61",
+      "oklch": [
+        0.3922675104023442,
+        0.06090812891430457,
+        233.07091948110454
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.info-subtle",
+      "srgb": "#E3F3FF",
+      "oklch": [
+        0.9558451521775017,
+        0.023459750777524446,
+        240.08136592731273
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.success",
+      "srgb": "#146C2E",
+      "oklch": [
+        0.46700779621015276,
+        0.12465349396318398,
+        148.1988857128818
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.success-subtle",
+      "srgb": "#E5F4E8",
+      "oklch": [
+        0.9526871631990468,
+        0.022445432503112525,
+        151.64795961838345
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.warning",
+      "srgb": "#8C5000",
+      "oklch": [
+        0.49110404435904104,
+        0.11186492963896634,
+        63.164205290053296
+      ]
+    },
+    {
+      "token": "primitive.color.feedback.warning-subtle",
+      "srgb": "#FFF1D6",
+      "oklch": [
+        0.9622049758381646,
+        0.03844331050521557,
+        83.83163586852494
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.0",
+      "srgb": "#FFFFFF",
+      "oklch": [
+        0.9999999934735462,
+        3.727399553519285e-08,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.100",
+      "srgb": "#E3F3FF",
+      "oklch": [
+        0.9558451521775017,
+        0.023459750777524446,
+        240.08136592731273
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.1000",
+      "srgb": "#000000",
+      "oklch": [
+        0.0,
+        0.0,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.200",
+      "srgb": "#C3E8FF",
+      "oklch": [
+        0.9118744811255345,
+        0.049902178013055486,
+        235.38762514968082
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.300",
+      "srgb": "#9CC6E0",
+      "oklch": [
+        0.80526179865348,
+        0.05780489018851982,
+        235.6172984606901
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.400",
+      "srgb": "#78ACC9",
+      "oklch": [
+        0.71852456958231,
+        0.06929164394770657,
+        233.44633669987672
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.50",
+      "srgb": "#F3FAFF",
+      "oklch": [
+        0.9812784738404008,
+        0.010001374686228037,
+        238.50693606685212
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.500",
+      "srgb": "#528CA9",
+      "oklch": [
+        0.6119065828962705,
+        0.07502836414961492,
+        231.51519336291992
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.600",
+      "srgb": "#346D88",
+      "oklch": [
+        0.5080261376834131,
+        0.07338787940840638,
+        231.17903156718833
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.700",
+      "srgb": "#1F4B61",
+      "oklch": [
+        0.3922675104023442,
+        0.06090812891430457,
+        233.07091948110454
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.800",
+      "srgb": "#003549",
+      "oklch": [
+        0.30825736427024014,
+        0.061740976006181655,
+        230.44819613077968
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.900",
+      "srgb": "#001E2C",
+      "oklch": [
+        0.22079804912384152,
+        0.045116973969401404,
+        232.13178606855726
+      ]
+    },
+    {
+      "token": "primitive.color.glacial.950",
+      "srgb": "#00141E",
+      "oklch": [
+        0.17910583892689724,
+        0.03571108014413267,
+        230.0496821510448
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.0",
+      "srgb": "#FFFFFF",
+      "oklch": [
+        0.9999999934735462,
+        3.727399553519285e-08,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.100",
+      "srgb": "#F1F3F4",
+      "oklch": [
+        0.9629133768816609,
+        0.0025296698806208696,
+        228.78433453946178
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.1000",
+      "srgb": "#000000",
+      "oklch": [
+        0.0,
+        0.0,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.200",
+      "srgb": "#E1E3E4",
+      "oklch": [
+        0.9145757839601402,
+        0.002562249400185906,
+        228.78661479469704
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.300",
+      "srgb": "#C4C7C8",
+      "oklch": [
+        0.8276096902297649,
+        0.0036134750340867687,
+        219.53861579341088
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.400",
+      "srgb": "#9EA2A3",
+      "oklch": [
+        0.7092844729158099,
+        0.004829497370840782,
+        214.33465832238045
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.50",
+      "srgb": "#FBFCFD",
+      "oklch": [
+        0.9905912639237869,
+        0.0017034662421339783,
+        247.83877919901812
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.500",
+      "srgb": "#747879",
+      "oklch": [
+        0.5695770890502697,
+        0.005093224235878401,
+        214.34125726398193
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.600",
+      "srgb": "#56595A",
+      "oklch": [
+        0.4616316071165852,
+        0.004167933884668247,
+        219.57461501748773
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.700",
+      "srgb": "#444748",
+      "oklch": [
+        0.39547326626718793,
+        0.004326450391571502,
+        219.5901331633457
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.800",
+      "srgb": "#2E3132",
+      "oklch": [
+        0.3105830526712267,
+        0.004583255048315177,
+        219.62256859717056
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.900",
+      "srgb": "#191C1D",
+      "oklch": [
+        0.22369168426244335,
+        0.004947686542050073,
+        219.69090693708836
+      ]
+    },
+    {
+      "token": "primitive.color.neutral.950",
+      "srgb": "#0B0D0E",
+      "oklch": [
+        0.15721807194066056,
+        0.00393506579185437,
+        229.0982382756464
+      ]
+    },
+    {
+      "token": "primitive.color.racing.0",
+      "srgb": "#FFFFFF",
+      "oklch": [
+        0.9999999934735462,
+        3.727399553519285e-08,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.racing.100",
+      "srgb": "#FFEDEB",
+      "oklch": [
+        0.9598380435423529,
+        0.019796906058326427,
+        25.169376657467918
+      ]
+    },
+    {
+      "token": "primitive.color.racing.1000",
+      "srgb": "#000000",
+      "oklch": [
+        0.0,
+        0.0,
+        null
+      ]
+    },
+    {
+      "token": "primitive.color.racing.200",
+      "srgb": "#FFDAD7",
+      "oklch": [
+        0.9185142356461673,
+        0.041591468271322436,
+        23.421232432706603
+      ]
+    },
+    {
+      "token": "primitive.color.racing.300",
+      "srgb": "#FFB3BA",
+      "oklch": [
+        0.8403020235263949,
+        0.08909002638498377,
+        13.065953457908074
+      ]
+    },
+    {
+      "token": "primitive.color.racing.400",
+      "srgb": "#FF7186",
+      "oklch": [
+        0.725038168381089,
+        0.17336877656353333,
+        13.391051561098198
+      ]
+    },
+    {
+      "token": "primitive.color.racing.50",
+      "srgb": "#FFF5F5",
+      "oklch": [
+        0.9779169559895308,
+        0.010749906051194845,
+        17.34037927928075
+      ]
+    },
+    {
+      "token": "primitive.color.racing.500",
+      "srgb": "#E4002B",
+      "oklch": [
+        0.5793553914151364,
+        0.23429165226849932,
+        23.926366245799215
+      ]
+    },
+    {
+      "token": "primitive.color.racing.600",
+      "srgb": "#C20025",
+      "oklch": [
+        0.5134841259802563,
+        0.20743207814006343,
+        23.427315518918892
+      ]
+    },
+    {
+      "token": "primitive.color.racing.700",
+      "srgb": "#9F001E",
+      "oklch": [
+        0.4433015349387749,
+        0.17890124539192523,
+        22.934785527038873
+      ]
+    },
+    {
+      "token": "primitive.color.racing.800",
+      "srgb": "#780016",
+      "oklch": [
+        0.36162387702150406,
+        0.145715058160375,
+        22.125900352071486
+      ]
+    },
+    {
+      "token": "primitive.color.racing.900",
+      "srgb": "#50000F",
+      "oklch": [
+        0.2729268450447603,
+        0.10955060515358049,
+        19.653754536513866
+      ]
+    },
+    {
+      "token": "primitive.color.racing.950",
+      "srgb": "#2B0008",
+      "oklch": [
+        0.18389863683619126,
+        0.07350283832269403,
+        14.254752095134387
+      ]
+    }
+  ]
+}

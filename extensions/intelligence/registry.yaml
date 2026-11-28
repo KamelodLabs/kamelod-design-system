@@ -1,0 +1,61 @@
+patterns:
+- id: KIAP-01
+  name: Intent & Prompt
+  contract: extensions/intelligence/patterns/kiap-01.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-02
+  name: Context & Attachments
+  contract: extensions/intelligence/patterns/kiap-02.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-03
+  name: Intelligent Conversation
+  contract: extensions/intelligence/patterns/kiap-03.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-04
+  name: Generation & Streaming
+  contract: extensions/intelligence/patterns/kiap-04.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-05
+  name: Artifact Workspace
+  contract: extensions/intelligence/patterns/kiap-05.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-06
+  name: Evidence & Sources
+  contract: extensions/intelligence/patterns/kiap-06.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-07
+  name: Suggestions & Recommendations
+  contract: extensions/intelligence/patterns/kiap-07.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-08
+  name: Review & Revision
+  contract: extensions/intelligence/patterns/kiap-08.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-09
+  name: Plan & Delegation
+  contract: extensions/intelligence/patterns/kiap-09.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-10
+  name: Tool Action & Approval
+  contract: extensions/intelligence/patterns/kiap-10.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-11
+  name: Execution & Monitoring
+  contract: extensions/intelligence/patterns/kiap-11.yaml
+  availability: available
+  maturity: candidate
+- id: KIAP-12
+  name: Intervention & Recovery
+  contract: extensions/intelligence/patterns/kiap-12.yaml
+  availability: available
+  maturity: candidate

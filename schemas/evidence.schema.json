@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "result",
+    "method",
+    "scope"
+  ],
+  "properties": {
+    "result": {
+      "enum": [
+        "passed",
+        "failed",
+        "not-run",
+        "blocked",
+        "not-applicable"
+      ]
+    },
+    "method": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "id": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/evidence.schema.json",
+  "title": "KDL evidence development schema"
+}

@@ -1,0 +1,65 @@
+blueprints:
+- id: B01
+  name: Consumer Application
+  contract: blueprints/specifications/b01.yaml
+  availability: available
+  maturity: candidate
+  specimen: blueprints/examples/consumer-application.html
+- id: B02
+  name: Productivity Workspace
+  contract: blueprints/specifications/b02.yaml
+  availability: available
+  maturity: candidate
+  specimen: blueprints/examples/productivity-workspace.html
+- id: B03
+  name: Enterprise Operations
+  contract: blueprints/specifications/b03.yaml
+  availability: available
+  maturity: candidate
+- id: B04
+  name: Intelligence Workspace
+  contract: blueprints/specifications/b04.yaml
+  availability: available
+  maturity: candidate
+  specimen: blueprints/examples/intelligence-workspace.html
+- id: B05
+  name: Analytical Workspace
+  contract: blueprints/specifications/b05.yaml
+  availability: available
+  maturity: candidate
+  specimen: blueprints/examples/analytical-workspace.html
+- id: B06
+  name: Commerce Platform
+  contract: blueprints/specifications/b06.yaml
+  availability: available
+  maturity: candidate
+- id: B07
+  name: Content & Publishing
+  contract: blueprints/specifications/b07.yaml
+  availability: available
+  maturity: candidate
+- id: B08
+  name: Developer Platform
+  contract: blueprints/specifications/b08.yaml
+  availability: available
+  maturity: candidate
+- id: B09
+  name: Financial Experience
+  contract: blueprints/specifications/b09.yaml
+  availability: available
+  maturity: candidate
+- id: B10
+  name: Health & Wellness Experience
+  contract: blueprints/specifications/b10.yaml
+  availability: available
+  maturity: candidate
+- id: B11
+  name: Learning Experience
+  contract: blueprints/specifications/b11.yaml
+  availability: available
+  maturity: candidate
+- id: B12
+  name: Service & Automation Platform
+  contract: blueprints/specifications/b12.yaml
+  availability: available
+  maturity: candidate

@@ -1,0 +1,43 @@
+schema-version: '1.0'
+pattern:
+  id: KP-010
+  semantic-id: core.pattern.settings-preferences
+  name: Settings & Preferences
+  hierarchy: PT2
+  scope: core
+  priority: P0
+  maturity: candidate
+intent: Configure experience
+context: Use when the stated intent is relevant to the product.
+actors:
+- user
+- product-system
+preconditions:
+- authorized access when required
+- required context available
+flow:
+  entry: discover
+  stages:
+  - discover
+  - modify
+  - apply
+  - verify
+  conditions: Advance only on actual verified result; otherwise recover.
+composition:
+- core.navigation.navigation-list
+- core.inputs.switch
+- core.inputs.select
+- core.inputs.field-group
+states:
+- ready
+- processing
+- success
+- error
+adaptation: Product-defined presentation; keyboard, locale and accessible equivalents
+  required.
+risk: F0–F3 determined by actual consequences.
+recovery: Restore and recover preferences.
+outcome: Verified fulfillment of intent, not merely an activation event.
+validation:
+  contract: not-run
+  experience: not-run

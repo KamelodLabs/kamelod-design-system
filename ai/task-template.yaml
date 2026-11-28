@@ -1,0 +1,16 @@
+schema-version: '1.0'
+task:
+  id: example-task
+  mode: initialize
+  delegation: DL1
+  human-review: HR1
+  intent: Describe the intended outcome
+  scope:
+  - local project
+  constraints:
+  - preserve existing work
+  - no external actions without authorization
+  deliverables:
+  - design specification
+  validation:
+  - report evidence and limitations

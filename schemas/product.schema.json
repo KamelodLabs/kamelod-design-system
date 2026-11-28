@@ -1,0 +1,91 @@
+{
+  "type": "object",
+  "required": [
+    "schema-version",
+    "product",
+    "kdl",
+    "experience",
+    "quality"
+  ],
+  "properties": {
+    "product": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "kdl": {
+      "type": "object",
+      "required": [
+        "version",
+        "affinity"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "affinity": {
+          "enum": [
+            "A0",
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      }
+    },
+    "experience": {
+      "type": "object",
+      "required": [
+        "appearance",
+        "density"
+      ],
+      "properties": {
+        "appearance": {
+          "enum": [
+            "system",
+            "light",
+            "dark",
+            "amoled"
+          ]
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "standard",
+            "comfortable"
+          ]
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "profile"
+      ],
+      "properties": {
+        "profile": {
+          "enum": [
+            "QP1",
+            "QP2",
+            "QP3"
+          ]
+        }
+      }
+    },
+    "schema-version": {}
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kamelod.example/schemas/product.schema.json",
+  "title": "KDL product development schema"
+}
