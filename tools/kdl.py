@@ -1258,7 +1258,13 @@ def _is_glob(value):
 
 
 def _root_files(pattern):
-    candidates = ROOT.glob(pattern) if _is_glob(pattern) else [ROOT / pattern]
+    if not _is_glob(pattern):
+        candidates = [ROOT / pattern]
+    elif pattern.endswith('/**'):
+        base = ROOT / pattern[:-3]
+        candidates = base.rglob('*') if base.is_dir() else []
+    else:
+        candidates = ROOT.glob(pattern)
     files = []
     for path in candidates:
         try:

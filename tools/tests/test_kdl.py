@@ -151,6 +151,14 @@ class IntegrityTests(unittest.TestCase):
             self.assertEqual(distribution['result'], 'passed')
             self.assertEqual(distribution['references']['result'], 'passed')
 
+    def test_trailing_double_star_expands_files_portably(self):
+        files = kdl._root_files('accessibility/**')
+        self.assertTrue(files)
+        self.assertIn(
+            'accessibility/standard.md',
+            [path.relative_to(ROOT).as_posix() for path in files],
+        )
+
     def test_build_policy_includes_resolve(self):
         policy = kdl._load_build_policy()
         for distribution in policy['distributions']:
