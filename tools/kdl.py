@@ -1488,6 +1488,14 @@ def _validate_staged_references(staging):
                 else:
                     checked += 1
     html_errors, html_checked = _validate_staged_html(staging)
+    for css in staging.rglob('*.css'):
+        for _, raw in re.findall(r'''url\(\s*(['"]?)([^)'"\s]+)\1\s*\)''', css.read_text(encoding='utf-8'), re.I):
+            if raw.startswith(('#', 'data:')):
+                continue
+            target = (css.parent / raw.split('#')[0].split('?')[0]).resolve()
+            if not target.is_relative_to(staging.resolve()) or not target.is_file():
+                errors.append(f'{css.relative_to(staging)}: unresolved CSS URL: {raw}')
+            checked += 1
     errors.extend(html_errors)
     checked += html_checked
     return {

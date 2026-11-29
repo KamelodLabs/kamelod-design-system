@@ -16,6 +16,7 @@ blueprints:
   contract: blueprints/specifications/b03.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/enterprise-operations.html
 - id: B04
   name: Intelligence Workspace
   contract: blueprints/specifications/b04.yaml

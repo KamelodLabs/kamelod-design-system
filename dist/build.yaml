@@ -99,6 +99,7 @@ distributions:
   - architecture/federation.md
   - assets/**
   - components/README.md
+  - dist/css/native.css
   - constitution/**
   - content/voice.md
   - examples/index.html
