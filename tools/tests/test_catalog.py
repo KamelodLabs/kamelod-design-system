@@ -13,7 +13,12 @@ class ReferenceCatalog(unittest.TestCase):
             for page in (ROOT / location).rglob('*.html'):
                 text = page.read_text('utf8')
                 fragments = re.findall(r'<summary>Source fragment</summary><p>(.*?)</p><pre><code>(.*?)</code></pre>', text, re.S)
-                self.assertEqual(len(fragments), text.count('<div class="sample">'), page)
+                source_files = re.findall(r'<summary>Source files</summary><p><a href="([^"]+)">Page markup</a> · <a href="([^"]+)">', text)
+                self.assertEqual(len(fragments) + len(source_files), len(re.findall(r'<div class="sample"[^>]*>', text)), page)
+                for markup_path, script_path in source_files:
+                    self.assertEqual((page.parent / markup_path).resolve(), page.resolve())
+                    self.assertTrue((page.parent / script_path).is_file(), script_path)
+                    self.assertIn(f'src="{script_path}"', text)
                 for requirements, escaped in fragments:
                     markup = html.unescape(escaped)
                     self.assertTrue(markup.startswith('<div class="sample">'), page)
@@ -47,10 +52,42 @@ class ReferenceCatalog(unittest.TestCase):
         for kit in ('product-kit', 'agent-context'):
             self.assertFalse((ROOT / 'dist' / kit / target).exists())
 
+    def test_beacon_is_discoverable_only_in_full_gallery_and_product_kit(self):
+        paths = [f'examples/beacon-check.{ext}' for ext in ('html', 'css', 'js')]
+        for edition in (ROOT, ROOT / 'dist/product-kit'):
+            gallery = (edition / 'examples/index.html').read_text('utf8')
+            self.assertRegex(gallery, r'href="beacon-check\.html">Beacon Check(?:<|\s)')
+            page = (edition / paths[0]).read_text('utf8')
+            self.assertIn('href="index.html"', page)
+            for target in re.findall(r'(?:href|src)="([^"#]+)"', page):
+                self.assertTrue((edition / 'examples' / target).is_file(), target)
+            for path in paths:
+                self.assertEqual((edition / path).read_bytes(), (ROOT / path).read_bytes())
+        context = ROOT / 'dist/agent-context'
+        self.assertNotIn('beacon-check', (context / 'examples/index.html').read_text('utf8'))
+        self.assertFalse(any((context / path).exists() for path in paths))
+
+    def test_ridge_lab_is_only_linked_and_shipped_in_full_repository(self):
+        base = 'labs/ridge-observatory'
+        path = f'{base}/index.html'
+        gallery = (ROOT / 'examples/index.html').read_text('utf8')
+        self.assertIn('id="opt-in-labs"', gallery)
+        self.assertEqual(gallery.count(f'href="../{path}"'), 1)
+        page = (ROOT / path).read_text('utf8')
+        self.assertIn('href="../../examples/index.html"', page)
+        for target in re.findall(r'(?:href|src)="([^"#]+)"', page):
+            self.assertTrue((ROOT / base / target).is_file(), target)
+        for edition in ('product-kit', 'agent-context'):
+            kit = ROOT / 'dist' / edition
+            self.assertNotIn('ridge-observatory', (kit / 'examples/index.html').read_text('utf8'))
+            self.assertFalse((kit / base).exists())
+            manifest = kit / 'checksums.sha256'
+            self.assertNotIn('ridge-observatory', manifest.read_text('utf8'))
+
     def test_region_destinations_and_pattern_tasks(self):
         articles = []
         for page in (ROOT / 'blueprints/examples').glob('*.html'):
-            for body in re.findall(r'<article [^>]*id="region-[^"]+">(.*?)</article>', page.read_text('utf8')):
+            for body in re.findall(r'<article [^>]*id="region-[^"]+">(.*?)</article>', page.read_text('utf8'), re.S):
                 target = re.search(r'href="([^"]+)"', body)[1]
                 self.assertTrue((page.parent / target).is_file(), target)
                 articles.append(re.search(r'<p>(.*?)</p>', body)[1])
