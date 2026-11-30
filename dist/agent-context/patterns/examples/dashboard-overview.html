@@ -1,4 +1,31 @@
 <!doctype html><html lang="en" data-theme="light" data-density="standard"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dashboard Overview · KDL 2.0</title><link rel="stylesheet" href="../../examples/shared/reference.css"><script defer src="../../examples/shared/reference.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="page-header"><span class="brand">KAMELOD / KDL 2.0</span><a href="../../examples/index.html">Gallery</a><div class="controls"><label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label><label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label></div></header><main id="main"><h1>Dashboard Overview</h1><p class="notice">Development reference · Candidate · Local examples only. Font fallbacks may be active. No production or accessibility certification.</p><p role="status" id="local-status"></p><!-- COMPONENT: kp-008 -->
 <section class="specimen" data-kdl-specimen="kp-008"><h2>Dashboard Overview</h2><div class="sample"><fieldset data-choice><legend>Outstanding survey reviews</legend><p role="status">7 awaiting review · 2 overdue</p><button type="button" data-result="7 awaiting review · 2 overdue">This week</button> <button type="button" data-result="11 awaiting review · 4 overdue">Last week</button> </fieldset></div><details><summary>Source fragment</summary><p>Use examples/shared/reference.css. Load examples/shared/reference.js after this markup.</p><pre><code>&lt;div class=&quot;sample&quot;&gt;&lt;fieldset data-choice&gt;&lt;legend&gt;Outstanding survey reviews&lt;/legend&gt;&lt;p role=&quot;status&quot;&gt;7 awaiting review · 2 overdue&lt;/p&gt;&lt;button type=&quot;button&quot; data-result=&quot;7 awaiting review · 2 overdue&quot;&gt;This week&lt;/button&gt; &lt;button type=&quot;button&quot; data-result=&quot;11 awaiting review · 4 overdue&quot;&gt;Last week&lt;/button&gt; &lt;/fieldset&gt;&lt;/div&gt;</code></pre></details></section>
+<section class="study bench" id="kp-008" data-study="KP-008" data-fixture="period-derived-exceptions" data-kdl-trigger="#desk-period">
+  <h3>Review a shift and its exceptions</h3>
+  <p>Archived training snapshot. An observed zero is a recorded result. A missing reading stays missing when a follow-up is queued.</p>
+  <label id="desk-period-control" hidden>Shift snapshot <select id="desk-period"><option value="am">Morning</option><option value="pm">Afternoon</option></select></label>
+  <div class="study study--split">
+    <article class="well"><h4>Recorded readings</h4><output class="readout" id="desk-readings" aria-label="Recorded readings in the shift">2 of 2</output><noscript><p>Morning: 2 of 2. Afternoon: 1 of 3.</p></noscript></article>
+    <article class="well reveal" id="desk-exception-panel" hidden><h4>Needs follow-up</h4><ul id="desk-exceptions"></ul></article>
+  </div>
+  <table id="desk-evidence">
+    <caption>Archived station log · sample counts</caption>
+    <thead><tr><th scope="col">Station</th><th scope="col">Shift</th><th scope="col">Reading</th></tr></thead>
+    <tbody>
+      <tr data-shift="am" data-reading="36"><th scope="row">North Pier</th><td>Morning</td><td>36</td></tr>
+      <tr data-shift="am" data-reading="23"><th scope="row">East Intake</th><td>Morning</td><td>23</td></tr>
+      <tr data-shift="pm" data-reading="0"><th scope="row">Rock Shelf</th><td>Afternoon</td><td>0 observed</td></tr>
+      <tr data-shift="pm" data-reading="" data-exception="birch" data-owner="Coastal survey desk"><th scope="row">Birch Cove</th><td>Afternoon</td><td>Missing · no count in the handoff log</td></tr>
+      <tr data-shift="pm" data-reading="" data-exception="weir" data-owner="Upstream survey desk"><th scope="row">Upper Weir</th><td>Afternoon</td><td>Missing · station did not report</td></tr>
+    </tbody>
+  </table>
+  <section class="well reveal" id="desk-task-panel" hidden aria-labelledby="desk-task-queue"><h4 id="desk-task-queue">Local follow-up queue</h4><p id="desk-task-empty">No follow-ups recorded.</p><ul id="desk-task-log"></ul><p role="status" id="desk-task-status"></p></section>
+  <dialog id="desk-followup" aria-labelledby="desk-task-title">
+    <h4 id="desk-task-title">Missing reading</h4><dl><dt>Evidence</dt><dd id="desk-task-evidence"></dd><dt>Responsible desk</dt><dd id="desk-task-owner"></dd><dt>Next step</dt><dd>Ask the responsible desk to locate the original station log. This example records the request locally.</dd></dl>
+    <form method="dialog" class="inline"><button id="desk-task-cancel" value="cancel" autofocus>Close</button><button id="desk-task-record" value="record">Queue log request</button></form>
+  </dialog>
+</section>
+<script defer src="dashboard-overview.js"></script>
 <!-- END COMPONENT: kp-008 -->
+<script defer src="../../examples/shared/catalog-motion.js" data-kdl-motion="KP-008 | kp-008 | period-derived-exceptions | core | count | #desk-readings | Shift reading count | The selected shift determines the count; zero is an observation, not an exception."></script>
 </main></body></html>

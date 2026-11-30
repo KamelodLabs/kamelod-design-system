@@ -1,0 +1,119 @@
+.beacon-page h1 { margin-block: .15em .2em; font-size: clamp(2.5rem, 6vw, 4.5rem); }
+.beacon-page .page-header { padding-block: .875rem; }
+.beacon-page .page-header :is(a, select) { min-block-size: 44px; touch-action: manipulation; }
+.beacon-page .page-header a { display: inline-flex; align-items: center; }
+.beacon-label {
+  color: var(--secondary);
+  font: .8125rem/1.5 var(--kdl-identity-font-technical);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.beacon-page main > .beacon-label { margin-block: 0; }
+.beacon-intro { max-inline-size: 51ch; margin-block: 0 1.5rem; }
+.beacon-panel {
+  --signal: var(--secondary);
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  border: 1px solid var(--decorative);
+  border-radius: var(--kdl-semantic-radius-container);
+  background: var(--surface);
+}
+.beacon-panel[data-state="blocked"] { --signal: var(--kdl-semantic-color-feedback-warning-foreground); }
+.beacon-panel[data-state="ready"] { --signal: var(--kdl-semantic-color-feedback-success-foreground); }
+.beacon-console, .beacon-plate { padding: clamp(1rem, 3vw, 2rem); }
+.beacon-console h2, .beacon-readout h3 { margin: 0; }
+.beacon-fields { display: grid; gap: .375rem; margin-block: 1rem; }
+.beacon-fields label { font-weight: 600; }
+.beacon-fields select + label { margin-block-start: .375rem; }
+.beacon-console :is(select, button) { min-block-size: max(44px, var(--control)); touch-action: manipulation; }
+.beacon-console button { min-inline-size: 44px; }
+.beacon-readout { margin-block-start: 1.5rem; padding-block-start: 1rem; border-block-start: 1px solid var(--decorative); }
+.beacon-readout [role="status"] {
+  margin-block-start: .5rem;
+  padding-inline-start: .875rem;
+  border-inline-start: 3px solid var(--signal);
+}
+.beacon-readout strong { color: var(--signal); font-variant-numeric: tabular-nums; }
+.beacon-readout p { margin: .25rem 0 0; }
+.beacon-plate {
+  margin: 0;
+  border-inline-start: 1px solid var(--decorative);
+  border-start-end-radius: inherit;
+  border-end-end-radius: inherit;
+  background: color-mix(in srgb, var(--canvas) 94%, var(--focus));
+  display: grid;
+  align-content: center;
+  gap: .75rem;
+}
+.beacon-plate figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+.beacon-plate svg { display: block; inline-size: 100%; block-size: auto; }
+.beacon-notes { color: var(--secondary); font-size: .9375rem; }
+
+.beacon-caption { color: var(--secondary); font-size: .875rem; margin: 0; }
+.beacon-map-grid { stroke: var(--decorative); opacity: .55; }
+.beacon-shadow-ink { stop-color: var(--ink); }
+.beacon-plate svg > ellipse { opacity: .19; }
+.beacon-solid { stroke: var(--border); stroke-width: 1; }
+.beacon-bed { fill: color-mix(in srgb, var(--canvas) 75%, var(--secondary)); }
+.beacon-top { fill: color-mix(in srgb, var(--surface) 84%, var(--focus)); }
+.beacon-face { fill: color-mix(in srgb, var(--surface) 71%, var(--secondary)); }
+.beacon-side { fill: color-mix(in srgb, var(--surface) 43%, var(--secondary)); }
+.beacon-trim { fill: var(--surface); }
+.beacon-recess, .beacon-head, .beacon-pack-lamp, .beacon-feed-lamp {
+  fill: color-mix(in srgb, var(--surface) 43%, var(--border));
+}
+.beacon-engraving { fill: var(--ink); stroke: none; font: 7px var(--kdl-identity-font-technical); }
+.beacon-edge { fill: none; }
+.beacon-inlays { stroke: var(--border); stroke-width: 2; }
+.beacon-terminals { fill: var(--border); }
+.beacon-panel[data-power-blocked] .beacon-pack-lamp,
+.beacon-panel[data-feed-blocked] .beacon-feed-lamp,
+.beacon-panel[data-state="ready"] .beacon-head { fill: var(--signal); }
+.beacon-trace { opacity: 0; stroke: var(--signal); stroke-width: 4; stroke-dasharray: .34 1.1; }
+.beacon-pulse { opacity: 0; stroke: var(--signal); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .beacon-console button { transition: transform var(--kdl-semantic-motion-press) var(--kdl-primitive-easing-enter); }
+  .beacon-console button:enabled:active { transform: translateY(2px) scale(.98); }
+  .beacon-panel[data-power-blocked] [data-trace="power"],
+  .beacon-panel[data-feed-blocked] [data-trace="feed"] {
+    animation: beacon-trace var(--kdl-semantic-motion-complex) ease-out;
+  }
+  .beacon-panel[data-power-blocked] .beacon-pack-lamp,
+  .beacon-panel[data-feed-blocked] .beacon-feed-lamp {
+    animation: beacon-confirm var(--kdl-semantic-motion-feedback) ease-out;
+  }
+  .beacon-panel[data-state="ready"] {
+    & [data-trace="pack"] { animation: beacon-trace var(--kdl-semantic-motion-transition) linear; }
+    & [data-trace="base"] { animation: beacon-trace var(--kdl-semantic-motion-transition) 220ms linear; }
+    & [data-trace="mast"] { animation: beacon-trace var(--kdl-semantic-motion-complex) 440ms linear; }
+    & .beacon-pulse { animation: beacon-pulse var(--kdl-semantic-motion-expressive) 800ms var(--kdl-primitive-easing-enter); }
+  }
+}
+@keyframes beacon-confirm { from { opacity: .55; } }
+@keyframes beacon-trace {
+  0% { opacity: 0; stroke-dashoffset: .34; }
+  18%, 82% { opacity: 1; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+@keyframes beacon-pulse {
+  0% { opacity: 0; transform: scale(.32); }
+  16% { opacity: .85; }
+  100% { opacity: 0; transform: scale(2.1); }
+}
+@media (max-width: 47rem) {
+  .beacon-panel { grid-template-columns: minmax(0, 1fr); }
+  .beacon-plate {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--decorative);
+    border-start-end-radius: 0;
+    border-end-start-radius: inherit;
+  }
+}
+@media (forced-colors: active) {
+  .beacon-panel { grid-template-columns: minmax(0, 1fr); }
+  .beacon-panel, .beacon-readout { border-color: CanvasText; }
+  .beacon-readout [role="status"] { border-color: CanvasText; }
+  .beacon-console button.primary { border-color: ButtonText; }
+  .beacon-page :focus-visible { outline-color: Highlight; }
+  .beacon-plate { display: none; }
+}

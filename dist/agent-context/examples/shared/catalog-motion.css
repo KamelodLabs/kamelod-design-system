@@ -1,0 +1,186 @@
+:root { --kdl-motion-styles: ready; }
+
+.kdl-motion-control {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: .65rem;
+  row-gap: .2rem;
+  margin-block: .75rem;
+  min-inline-size: 0;
+  font-size: .875rem;
+}
+.kdl-motion-control > .kdl-motion-button {
+  grid-row: span 2;
+  min-inline-size: 9.75rem;
+  min-block-size: 44px;
+  padding: .35rem .65rem;
+  border-radius: .375rem;
+  touch-action: manipulation;
+}
+.kdl-motion-button:hover { border-color: var(--focus); }
+.kdl-motion-subject { font-weight: 650; align-self: end; }
+.kdl-motion-note { grid-column: 2; align-self: start; font-size: inherit; overflow-wrap: anywhere; }
+.kdl-motion-control[data-motion-instruction] { grid-template-columns: minmax(0, 1fr); }
+.kdl-motion-control[data-motion-instruction] > .kdl-motion-note,
+.kdl-motion-status { grid-column: 1 / -1; }
+.kdl-motion-status:empty { margin: 0; }
+@media (max-width: 24rem) {
+  .kdl-motion-control { grid-template-columns: minmax(0, 1fr); }
+  .kdl-motion-control > .kdl-motion-button { grid-row: auto; justify-self: start; }
+  .kdl-motion-note { grid-column: 1; }
+}
+
+.kdl-motion-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  overflow: clip;
+  pointer-events: none;
+  color: var(--focus);
+  --cue-time: var(--kdl-semantic-motion-complex);
+  --cue-curve: var(--kdl-primitive-easing-balanced);
+}
+.kdl-motion-layer[data-family=component] { --cue-time: var(--kdl-semantic-motion-navigation); }
+.kdl-motion-layer[data-family=core] { --cue-curve: var(--kdl-primitive-easing-enter); }
+.kdl-motion-layer[data-family=blueprint] { --cue-curve: var(--kdl-primitive-easing-directional); }
+.kdl-motion-layer[data-family=intelligence] { --cue-curve: var(--kdl-primitive-easing-response); }
+.kdl-motion-layer:is([data-family=signature], [data-family=applied], [data-recipe=spin]) {
+  --cue-time: var(--kdl-semantic-motion-expressive);
+  --cue-curve: var(--kdl-primitive-easing-expressive);
+}
+.kdl-motion-mark, .kdl-motion-ink { position: absolute; }
+.kdl-motion-mark > .kdl-motion-ink {
+  inset-inline-start: 0;
+  inset-block-end: -3px;
+  inline-size: min(100%, 12rem);
+  border-block-end: 3px solid currentColor;
+  transform-origin: left;
+  --cue-effect: kdl-motion-draw;
+}
+.kdl-motion-layer[data-mode=play] .kdl-motion-ink {
+  animation: var(--cue-effect) var(--cue-time) var(--cue-curve) calc(var(--kdl-motion-order) * 40ms) both;
+}
+.kdl-motion-layer[data-recipe=baseline] .kdl-motion-ink { inline-size: 100%; }
+.kdl-motion-layer[data-recipe=edge] .kdl-motion-ink { inset-block-end: 0; inline-size: 100%; }
+.kdl-motion-layer[data-recipe=boundary] .kdl-motion-ink { inset-block: -3px auto; inline-size: 100%; }
+.kdl-motion-layer[data-recipe=rail] .kdl-motion-ink {
+  inset-inline-start: -4px;
+  inset-block: 0;
+  inline-size: 0;
+  border-block: 0;
+  border-inline-start: 3px solid currentColor;
+  transform-origin: top;
+  --cue-effect: kdl-motion-drop;
+}
+.kdl-motion-layer[data-recipe=route] .kdl-motion-ink {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+  inline-size: min(100%, 7rem);
+  transform-origin: right;
+  --cue-effect: kdl-motion-land;
+}
+.kdl-motion-layer[data-recipe=count] .kdl-motion-ink {
+  inset-inline: 0 auto;
+  inline-size: 100%;
+  border-block-end-style: double;
+  border-block-end-width: 5px;
+  transform-origin: center;
+  --cue-effect: kdl-motion-count;
+}
+.kdl-motion-layer[data-recipe=axis] .kdl-motion-ink {
+  inline-size: 100%;
+  block-size: 8px;
+  inset-block-end: -4px;
+  border-inline-end: 3px solid currentColor;
+}
+.kdl-motion-layer[data-recipe=scope] .kdl-motion-ink {
+  inset-inline: -4px auto;
+  inset-block: 0;
+  inline-size: 9px;
+  border: 2px solid currentColor;
+  border-inline-end: 0;
+  --cue-effect: kdl-motion-land;
+}
+.kdl-motion-layer[data-recipe=evidence] .kdl-motion-ink {
+  inline-size: min(100%, 10rem);
+  border-block-end-style: dashed;
+  --cue-effect: kdl-motion-land;
+}
+.kdl-motion-layer:is([data-recipe=corners], [data-recipe=optics], [data-recipe=power]) .kdl-motion-ink {
+  inset: -3px auto auto -3px;
+  inline-size: min(20px, 50%);
+  block-size: min(14px, 50%);
+  border: solid currentColor;
+  border-width: 2px 0 0 2px;
+  --cue-effect: kdl-motion-seat;
+}
+.kdl-motion-layer:is([data-recipe=corners], [data-recipe=optics], [data-recipe=power]) .kdl-motion-ink + .kdl-motion-ink {
+  inset: auto -3px -3px auto;
+  border-width: 0 2px 2px 0;
+  --cue-effect: kdl-motion-seat-opposite;
+}
+.kdl-motion-layer[data-recipe=optics] .kdl-motion-ink { border-radius: 8px 0; }
+.kdl-motion-layer[data-recipe=power] .kdl-motion-ink { border-style: double; border-width: 4px 0 0 4px; }
+.kdl-motion-layer[data-recipe=power] .kdl-motion-ink + .kdl-motion-ink { border-width: 0 4px 4px 0; }
+.kdl-motion-layer[data-recipe=spin] .kdl-motion-ink {
+  inset: -4px;
+  inline-size: auto;
+  border: 2px solid transparent;
+  border-block-start-color: currentColor;
+  border-inline-end-color: currentColor;
+  border-radius: 50%;
+  transform-origin: center;
+  --cue-effect: kdl-motion-spin;
+}
+.kdl-motion-mark > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.kdl-motion-mark svg .kdl-motion-ink {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  paint-order: stroke;
+  filter: drop-shadow(0 0 1px var(--canvas));
+  transform-origin: 0 0;
+}
+.kdl-motion-draw { --cue-effect: kdl-motion-draw; }
+.kdl-motion-orbit { --cue-effect: kdl-motion-orbit; }
+.kdl-motion-mark svg .kdl-motion-trace {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  --cue-effect: kdl-motion-trace;
+}
+.kdl-motion-mark svg .kdl-motion-fill {
+  fill: currentColor;
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  --cue-effect: kdl-motion-fill;
+}
+.kdl-motion-mark svg .kdl-motion-frame {
+  fill: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  --cue-effect: kdl-motion-fill;
+}
+
+@keyframes kdl-motion-draw { 0% { transform: scaleX(.08); opacity: 0; } 68% { transform: scaleX(1); opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-drop { 0% { transform: scaleY(.08); opacity: 0; } 70% { transform: scaleY(1); opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-land { 0% { transform: translateX(-8px); opacity: 0; } 65% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-count { 0% { transform: scaleX(.7); opacity: 0; } 65% { transform: scaleX(1); opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-seat { 0% { transform: translate(-8px, -4px); opacity: 0; } 70% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-seat-opposite { 0% { transform: translate(8px, 4px); opacity: 0; } 70% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-orbit { 0% { transform: scale(.55); opacity: 0; } 70% { transform: scale(1); opacity: 1; } 100% { opacity: 0; } }
+@keyframes kdl-motion-trace { 0% { stroke-dashoffset: 1; opacity: 0; } 18% { opacity: 1; } 70% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes kdl-motion-fill { 0% { opacity: 0; transform: scale(.9); } 70% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@keyframes kdl-motion-spin { 0% { transform: rotate(0deg); opacity: 0; } 25%, 70% { opacity: 1; } 100% { transform: rotate(1turn); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .kdl-motion-layer[data-mode=play] .kdl-motion-ink { animation: none; }
+}
+@media (forced-colors: active) {
+  .kdl-motion-layer { color: Highlight; forced-color-adjust: none; }
+  .kdl-motion-mark svg .kdl-motion-ink { filter: none; }
+  .kdl-motion-button:focus-visible { outline-color: Highlight; }
+}

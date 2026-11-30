@@ -1,4 +1,58 @@
 <!doctype html><html lang="en" data-theme="light" data-density="standard"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Resource Management · KDL 2.0</title><link rel="stylesheet" href="../../examples/shared/reference.css"><script defer src="../../examples/shared/reference.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="page-header"><span class="brand">KAMELOD / KDL 2.0</span><a href="../../examples/index.html">Gallery</a><div class="controls"><label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label><label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label></div></header><main id="main"><h1>Resource Management</h1><p class="notice">Development reference · Candidate · Local examples only. Font fallbacks may be active. No production or accessibility certification.</p><p role="status" id="local-status"></p><!-- COMPONENT: kp-007 -->
 <section class="specimen" data-kdl-specimen="kp-007"><h2>Collection &amp; Detail</h2><div class="sample"><details><summary>Atlas · Field survey</summary><dl><dt>Owner</dt><dd>Survey team</dd><dt>Next milestone</dt><dd>Review shoreline notes</dd></dl></details><details><summary>Origin · Archive</summary><p>Catalog team · Index the winter collection</p></details></div><details><summary>Source fragment</summary><p>Use examples/shared/reference.css. Native HTML; no behavior script required.</p><pre><code>&lt;div class=&quot;sample&quot;&gt;&lt;details&gt;&lt;summary&gt;Atlas · Field survey&lt;/summary&gt;&lt;dl&gt;&lt;dt&gt;Owner&lt;/dt&gt;&lt;dd&gt;Survey team&lt;/dd&gt;&lt;dt&gt;Next milestone&lt;/dt&gt;&lt;dd&gt;Review shoreline notes&lt;/dd&gt;&lt;/dl&gt;&lt;/details&gt;&lt;details&gt;&lt;summary&gt;Origin · Archive&lt;/summary&gt;&lt;p&gt;Catalog team · Index the winter collection&lt;/p&gt;&lt;/details&gt;&lt;/div&gt;</code></pre></details></section>
+<link rel="stylesheet" href="resource-management.css">
+<script defer src="resource-management.js"></script>
+<section class="study specimen collection-study" id="kp-007" data-study="KP-007" data-fixture="collection-selected-detail" data-kdl-trigger="#brief-filter" aria-labelledby="brief-heading">
+  <div><h2 id="brief-heading">Shortlist station briefs</h2><p>Filter the collection, open a brief, and pin it for comparison. The shortlist stays on this page and does not change the source records.</p></div>
+  <div class="study study--rail">
+    <div class="study">
+      <nav aria-label="Station briefs">
+        <h3>Briefs</h3>
+        <div data-enhance hidden><label for="brief-filter">Filter by collection</label><select id="brief-filter"><option value="all">All briefs</option><option value="working">Working collection</option><option value="archive">Archive</option></select></div>
+        <p id="brief-count" role="status" data-enhance hidden></p>
+        <ul class="brief-list">
+          <li data-scope="working"><a id="atlas-collection" href="#atlas-record" data-record-link><strong>Atlas</strong><span>Field survey · Working</span><small data-selected hidden>Selected</small></a></li>
+          <li data-scope="working"><a id="meridian-collection" href="#meridian-record" data-record-link><strong>Meridian</strong><span>Gauge log · Working</span><small data-selected hidden>Selected</small></a></li>
+          <li data-scope="archive"><a id="origin-collection" href="#origin-record" data-record-link><strong>Origin</strong><span>Winter index · Archive</span><small data-selected hidden>Selected</small></a></li>
+          <li data-scope="archive"><a id="estuary-collection" href="#estuary-record" data-record-link><strong>Estuary</strong><span>Tide ledger · Archive</span><small data-selected hidden>Selected</small></a></li>
+        </ul>
+      </nav>
+      <aside class="well" aria-labelledby="brief-shortlist-title" data-enhance hidden>
+        <h3 id="brief-shortlist-title">Local shortlist</h3><p id="brief-shortlist-empty">No briefs pinned.</p><ul id="brief-shortlist"></ul>
+        <p class="visually-hidden" id="brief-action-status" role="status"></p>
+      </aside>
+    </div>
+    <div class="study brief-details">
+      <p class="well" id="brief-prompt" hidden>Choose a brief to see its owner, source, and next step.</p>
+      <p class="notice" id="brief-outside-filter" hidden>This brief is outside the current filter. Returning keeps your filter and takes you to the collection controls.</p>
+      <article class="well reveal" id="atlas-record" data-record aria-labelledby="atlas-title">
+        <h3 id="atlas-title" tabindex="-1">Atlas · Field survey</h3>
+        <dl><dt>Owner</dt><dd>Coastal survey desk</dd><dt>Source</dt><dd>North Pier readings</dd><dt>Next action</dt><dd>Verify the North Pier reading.</dd></dl>
+        <button type="button" data-shortlist aria-pressed="false" hidden>Pin Atlas to shortlist</button>
+        <a href="#atlas-collection" data-return>Back to collection</a>
+      </article>
+      <article class="well reveal" id="meridian-record" data-record aria-labelledby="meridian-title">
+        <h3 id="meridian-title" tabindex="-1">Meridian · Gauge log</h3>
+        <dl><dt>Owner</dt><dd>Intake desk</dd><dt>Source</dt><dd>East Inlet log</dd><dt>Next action</dt><dd>Compare the two recorded readings.</dd></dl>
+        <button type="button" data-shortlist aria-pressed="false" hidden>Pin Meridian to shortlist</button>
+        <a href="#meridian-collection" data-return>Back to collection</a>
+      </article>
+      <article class="well reveal" id="origin-record" data-record aria-labelledby="origin-title">
+        <h3 id="origin-title" tabindex="-1">Origin · Winter index</h3>
+        <dl><dt>Owner</dt><dd>Archive desk</dd><dt>Source</dt><dd>Winter collection inventory</dd><dt>State</dt><dd>Read only</dd></dl>
+        <button type="button" data-shortlist aria-pressed="false" hidden>Pin Origin to shortlist</button>
+        <a href="#origin-collection" data-return>Back to collection</a>
+      </article>
+      <article class="well reveal" id="estuary-record" data-record aria-labelledby="estuary-title">
+        <h3 id="estuary-title" tabindex="-1">Estuary · Tide ledger</h3>
+        <dl><dt>Owner</dt><dd>Catalog team</dd><dt>Source</dt><dd>Winter tide observations</dd><dt>State</dt><dd>Read only</dd></dl>
+        <button type="button" data-shortlist aria-pressed="false" hidden>Pin Estuary to shortlist</button>
+        <a href="#estuary-collection" data-return>Back to collection</a>
+      </article>
+    </div>
+  </div>
+  <noscript><p>All briefs and return links work here. Enable JavaScript for filtering and the local shortlist.</p></noscript>
+</section>
 <!-- END COMPONENT: kp-007 -->
+<script defer src="../../examples/shared/catalog-motion.js" data-kdl-motion="KP-007 | kp-007 | collection-selected-detail | core | route | #brief-count, li:not([hidden]) > [data-record-link][aria-current], #brief-prompt:not([hidden]) | Collection and selection | The count describes the visible collection; selecting a row opens its detail without editing the shortlist."></script>
 </main></body></html>

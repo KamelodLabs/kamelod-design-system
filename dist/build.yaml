@@ -25,6 +25,7 @@ distributions:
   - architecture/**
   - assets/**
   - blueprints/examples/productivity-workspace.html
+  - blueprints/examples/productivity-draft.js
   - blueprints/specifications/b02.yaml
   - components/**
   - constitution/**
@@ -99,6 +100,7 @@ distributions:
   - architecture/federation.md
   - assets/**
   - components/README.md
+  - components/tactile.css
   - dist/css/native.css
   - constitution/**
   - content/voice.md

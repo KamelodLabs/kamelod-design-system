@@ -1,0 +1,215 @@
+/* Real specimen motion. Each rule targets the product surface it describes;
+   nothing here animates a readback, a catalog annotation or a whole page.
+   Durations and curves come from the resolved KDL motion tokens. */
+
+.tactile-press {
+  transition: transform var(--kdl-semantic-motion-press) var(--kdl-primitive-easing-enter);
+}
+.tactile-press:active:enabled { transform: scale(.98); }
+
+.tactile-switch .switch-track::before {
+  transition: transform var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-enter);
+}
+
+/* Tabs: the indicator is the selected tab's own underline, not an overlay. */
+[data-tabs] [role=tab] {
+  border-block-end: 0;
+  position: relative;
+}
+[data-tabs] [role=tab]::after {
+  content: "";
+  position: absolute;
+  inset-inline: .55rem;
+  inset-block-end: .3rem;
+  block-size: 3px;
+  background: var(--action);
+  transform: scaleX(0);
+  transform-origin: inline-start;
+  transition: transform var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-enter);
+}
+[data-tabs] [role=tab][aria-selected=true]::after { transform: scaleX(1); }
+[data-tabs] [role=tabpanel]:not([hidden]) {
+  animation: kdl-specimen-panel-in var(--kdl-semantic-motion-feedback) var(--kdl-primitive-easing-enter);
+}
+
+/* Dialog and drawer: native top layer, enter on open, exit on close. */
+dialog {
+  opacity: 0;
+  transform: translateY(8px) scale(.985);
+  transition: opacity var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit),
+    transform var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit),
+    overlay var(--kdl-semantic-motion-exit) allow-discrete,
+    display var(--kdl-semantic-motion-exit) allow-discrete;
+}
+dialog[open] {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--kdl-semantic-motion-enter);
+}
+@starting-style {
+  dialog[open] { opacity: 0; transform: translateY(8px) scale(.985); }
+}
+dialog::backdrop {
+  background: rgb(0 0 0 / 0);
+  transition: background var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit),
+    overlay var(--kdl-semantic-motion-exit) allow-discrete,
+    display var(--kdl-semantic-motion-exit) allow-discrete;
+}
+dialog[open]::backdrop {
+  background: rgb(0 0 0 / .65);
+  transition-duration: var(--kdl-semantic-motion-enter);
+}
+@starting-style {
+  dialog[open]::backdrop { background: rgb(0 0 0 / 0); }
+}
+dialog.drawer { transform: translateX(28px); }
+dialog.drawer[open] { transform: none; }
+@starting-style {
+  dialog.drawer[open] { transform: translateX(28px); }
+}
+dialog:not([open]), dialog:not([open])::backdrop { pointer-events: none; }
+
+/* Popovers and menus are anchored to their trigger, never in normal flow. */
+.kdl-anchored {
+  margin: 0;
+  position: fixed;
+  inset: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  transform-origin: center top;
+}
+.kdl-anchored[data-side=before] { transform-origin: center bottom; }
+[popover].kdl-anchored,
+[role=menu].kdl-anchored {
+  opacity: 0;
+  transform: translateY(-4px) scale(.985);
+  transition: opacity var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit),
+    transform var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit),
+    overlay var(--kdl-semantic-motion-exit) allow-discrete,
+    display var(--kdl-semantic-motion-exit) allow-discrete;
+}
+[popover].kdl-anchored:popover-open,
+[role=menu].kdl-anchored:not([hidden]) {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--kdl-semantic-motion-enter);
+}
+@starting-style {
+  [popover].kdl-anchored:popover-open,
+  [role=menu].kdl-anchored:not([hidden]) { opacity: 0; transform: translateY(-4px) scale(.985); }
+}
+[popover].kdl-anchored:not(:popover-open),
+[role=menu].kdl-anchored[hidden] { pointer-events: none; }
+[popover].kdl-anchored {
+  inline-size: max-content;
+  max-inline-size: var(--anchored-width, calc(100% - 16px));
+}
+[role=menu].kdl-anchored {
+  inline-size: max-content;
+  max-inline-size: min(var(--anchored-width, 100%), 240px);
+  align-content: start;
+}
+
+/* Toast: a real transient surface, not a bare paragraph. */
+.toast[data-toast-output] {
+  align-self: flex-start;
+  max-inline-size: 34rem;
+  padding: .75rem 1rem;
+  border: 1px solid var(--decorative);
+  border-inline-start: 3px solid var(--focus);
+  border-radius: .5rem;
+  background: var(--context);
+  color: var(--on-context);
+  box-shadow: 0 10px 24px rgb(0 0 0 / .18);
+  animation: kdl-specimen-toast-in var(--kdl-semantic-motion-enter) var(--kdl-primitive-easing-enter);
+}
+.toast[data-toast-output]:empty { display: none; }
+.toast[data-toast-output].is-leaving {
+  animation: kdl-specimen-toast-out var(--kdl-semantic-motion-exit) var(--kdl-primitive-easing-exit) forwards;
+}
+
+/* Tooltip: delayed enter, short exit; focus and hover share one surface. */
+.tooltip-wrap .tooltip { display: block; }
+.tooltip {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(3px);
+  transition: opacity var(--kdl-semantic-motion-feedback) var(--kdl-primitive-easing-exit) var(--kdl-semantic-motion-feedback),
+    transform var(--kdl-semantic-motion-feedback) var(--kdl-primitive-easing-exit) var(--kdl-semantic-motion-feedback),
+    visibility 0s linear calc(var(--kdl-semantic-motion-feedback) + var(--kdl-semantic-motion-feedback));
+}
+.tooltip-wrap:not(.dismissed):is(:hover, :focus-within) .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: var(--kdl-semantic-motion-navigation), var(--kdl-semantic-motion-navigation), 0s;
+}
+
+/* Spinner: continuous only while a real local operation is pending. */
+.spinner { animation: spin 1s linear infinite; }
+.spinner[data-static] { animation: none; }
+
+/* Progress: the filled value follows the real measurement. */
+progress::-webkit-progress-value {
+  transition: inline-size var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-response);
+}
+progress::-moz-progress-bar {
+  transition: inline-size var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-response);
+}
+progress.is-complete { animation: kdl-specimen-complete var(--kdl-semantic-motion-enter) var(--kdl-primitive-easing-response); }
+
+/* Real state changes in specimens and blueprints. */
+.reveal:not([hidden]) { animation: kdl-specimen-panel-in var(--kdl-semantic-motion-feedback) var(--kdl-primitive-easing-enter); }
+.kdl-receipt-in { animation: kdl-specimen-receipt-in var(--kdl-semantic-motion-enter) var(--kdl-primitive-easing-enter); }
+.kdl-value-change { animation: kdl-specimen-value-change var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-response); }
+
+@keyframes kdl-specimen-panel-in { from { opacity: 0; transform: translateY(4px); } }
+@keyframes kdl-specimen-toast-in { from { opacity: 0; transform: translateY(.5rem); } }
+@keyframes kdl-specimen-toast-out { to { opacity: 0; transform: translateY(-.25rem); } }
+@keyframes kdl-specimen-complete { 0% { filter: brightness(1.35); } 100% { filter: none; } }
+@keyframes kdl-specimen-receipt-in { from { opacity: 0; transform: translateY(.4rem); } }
+@keyframes kdl-specimen-value-change { 0% { background: var(--context); } 100% { background: transparent; } }
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .tactile-press,
+  .tactile-switch .switch-track::before,
+  [data-tabs] [role=tab]::after,
+  [data-tabs] [role=tabpanel]:not([hidden]),
+  dialog,
+  dialog::backdrop,
+  [popover].kdl-anchored,
+  [role=menu].kdl-anchored,
+  .tooltip,
+  .toast[data-toast-output],
+  .spinner,
+  progress.is-complete,
+  .reveal:not([hidden]),
+  .kdl-receipt-in,
+  .kdl-value-change {
+    animation: none !important;
+    transition: none !important;
+  }
+  dialog,
+  dialog[open],
+  dialog.drawer,
+  dialog.drawer[open] { opacity: 1; transform: none; }
+  dialog::backdrop,
+  dialog[open]::backdrop { background: rgb(0 0 0 / .65); }
+  [popover].kdl-anchored,
+  [popover].kdl-anchored:popover-open,
+  [role=menu].kdl-anchored,
+  [role=menu].kdl-anchored:not([hidden]) { opacity: 1; transform: none; }
+  .tooltip-wrap:not(.dismissed):is(:hover, :focus-within) .tooltip { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .toast[data-toast-output] { opacity: 1; transform: none; }
+  progress::-webkit-progress-value,
+  progress::-moz-progress-bar { transition: none; }
+}
+@media (forced-colors: active) {
+  .toast[data-toast-output],
+  .tooltip,
+  [popover].kdl-anchored,
+  [role=menu].kdl-anchored,
+  dialog { border: 1px solid CanvasText; }
+  .tactile-press:active:enabled { transform: none; }
+}
