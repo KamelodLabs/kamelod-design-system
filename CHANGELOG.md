@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Refined the canonical catalog for product-usable motion and behavior: every one of the 108 reference entry points is covered by a measured product transition, a visible catalog study, or an intentional immediate state; interactive specimens use KDL press/feedback/state/enter/exit roles, menus and popovers fit short viewports, guide actions no longer mutate drafts, consent, approval, or permissions, and reduced-motion and forced-colors equivalents remain functional. Automated browser evidence covers the canonical checkout and both offline editions; human assistive, visual and recognition evidence remain not run, and the release remains unverified.
 - Added a declarative distribution build (`dist/build.yaml`, `dist/overrides/`, `tools/kdl.py dist-build`) and removed the legacy distribution drift and refresh commands; agent-context now closes registry references inside the distribution and both distributions are reproducible from policy.
 - Added the agent-operability layer: `ai/agent-protocol.md`, `ai/intents.yaml` with 9 intents (including `human-evidence`), `ai/handoff-template.md`, `ai/evidence-protocol.md`, `ai/dependency-acquisition.md`, and the `brief`, `doctor` and `deps` commands.
 - Added the agent task schema/template extension, evidence record template, dependency target layout documentation, and tests for intents, brief, doctor, deps, the task schema and the evidence template.
