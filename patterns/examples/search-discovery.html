@@ -1,15 +1,26 @@
 <!doctype html><html lang="en" data-theme="light" data-density="standard"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Search Discovery · KDL 2.0</title><link rel="stylesheet" href="../../examples/shared/reference.css"><script defer src="../../examples/shared/reference.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="page-header"><span class="brand">KAMELOD / KDL 2.0</span><a href="../../examples/index.html">Gallery</a><div class="controls"><label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label><label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label></div></header><main id="main"><h1>Search Discovery</h1><p class="notice">Development reference · Candidate · Local examples only. Font fallbacks may be active. No production or accessibility certification.</p><p role="status" id="local-status"></p><!-- COMPONENT: kp-003 -->
 <section class="specimen" data-kdl-specimen="kp-003"><h2>Search &amp; Discovery</h2><div class="sample"><label>Filter project names <input type="search" data-search></label><ul data-results><li>Atlas</li><li>Origin</li><li>North Pier</li></ul><p role="status"></p><button type="button" data-clear>Clear search</button></div><details><summary>Source fragment</summary><p>Use examples/shared/reference.css. Load examples/shared/reference.js after this markup.</p><pre><code>&lt;div class=&quot;sample&quot;&gt;&lt;label&gt;Filter project names &lt;input type=&quot;search&quot; data-search&gt;&lt;/label&gt;&lt;ul data-results&gt;&lt;li&gt;Atlas&lt;/li&gt;&lt;li&gt;Origin&lt;/li&gt;&lt;li&gt;North Pier&lt;/li&gt;&lt;/ul&gt;&lt;p role=&quot;status&quot;&gt;&lt;/p&gt;&lt;button type=&quot;button&quot; data-clear&gt;Clear search&lt;/button&gt;&lt;/div&gt;</code></pre></details></section>
+<script defer src="../../examples/shared/catalog-motion.js" data-kdl-motion="KP-003 | stations | station-query-boundaries | core | count | #route-count | Current station results | This readout distinguishes matches, no matches and an unavailable index."></script>
+<section class="specimen study" id="stations" data-study="KP-003" data-fixture="station-query-boundaries" data-kdl-trigger="#station-query"><link rel="stylesheet" href="stations.css"><h2>Find a station brief</h2><p>KP-003 Search &amp; Discovery → KP-007 Collection &amp; Detail. Filter by route, station name or ID. Try NP-04 with Inland for the empty case.</p>
+<div class="inline" id="station-filters" hidden>
+  <label>Station <input type="search" id="station-query" maxlength="64"></label>
+  <label>Route <select id="route"><option value="all">All routes</option><option>Harbor</option><option>Inland</option></select></label>
+  <button type="button" id="reset-stations">Reset filters</button>
+</div>
+<p role="status" id="route-count">2 station briefs available.</p>
+<button type="button" id="station-retry" hidden>Retry local search</button>
+<details data-route="Harbor" id="NP-04"><summary>North pier · NP-04 · Harbor</summary><div class="sample station-brief">
+  <p>Collect the delivery slip from berth 4 before the evening transfer.</p>
+  <dl><dt>Record</dt><dd>NP-04</dd><dt>Route</dt><dd>Harbor</dd><dt>Handoff input</dt><dd>Delivery slip</dd></dl>
+  <button type="button" data-close-brief hidden>Back to results</button>
+</div></details>
+<details data-route="Inland" id="EI-12"><summary>East inlet · EI-12 · Inland</summary><div class="sample station-brief">
+  <p>Match the inlet seal number to the receiving log.</p>
+  <dl><dt>Record</dt><dd>EI-12</dd><dt>Route</dt><dd>Inland</dd><dt>Handoff input</dt><dd>Seal number</dd></dl>
+  <button type="button" data-close-brief hidden>Back to results</button>
+</div></details>
+<div id="station-scenario" hidden><button type="button" id="fail-station-index" aria-describedby="station-scenario-note">Simulate local index failure</button><p id="station-scenario-note">Makes the example index unavailable until you retry. No network request is made.</p></div>
+</section>
+<script src="stations.js"></script>
 <!-- END COMPONENT: kp-003 -->
-<section class="specimen"><h2>Find a station brief</h2><p>KP-003 Search &amp; Discovery → KP-007 Collection &amp; Detail. Choose a route, then open its station brief.</p>
-<label>Route <select id="route"><option value="all">All routes</option><option>Harbor</option><option>Inland</option></select></label>
-<details data-route="Harbor"><summary>North pier · Harbor</summary><p>Collect the delivery slip from berth 4 before the evening transfer.</p></details>
-<details data-route="Inland"><summary>East inlet · Inland</summary><p>Match the inlet seal number to the receiving log.</p></details><p role="status" id="route-count"></p></section>
-<script>document.querySelector('#route').addEventListener('change', ({target}) => {
-  let count = 0;
-  for (const brief of document.querySelectorAll('[data-route]')) {
-    brief.hidden = target.value !== 'all' && brief.dataset.route !== target.value;
-    if (brief.hidden) brief.open = false; else count++;
-  }
-  document.querySelector('#route-count').textContent = `${count} station brief${count === 1 ? '' : 's'} available.`;
-});</script></main></body></html>
+</main></body></html>

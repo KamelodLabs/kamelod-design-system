@@ -1,0 +1,9 @@
+#station-filters label { display: grid; gap: .25rem; }
+#station-filters button { align-self: end; }
+.station-brief > p { margin: 0; }
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  #stations details[open][data-user-open] .station-brief {
+    animation: station-detail var(--kdl-semantic-motion-feedback) var(--kdl-primitive-easing-enter);
+  }
+  @keyframes station-detail { from { transform: translateY(2px); } }
+}
