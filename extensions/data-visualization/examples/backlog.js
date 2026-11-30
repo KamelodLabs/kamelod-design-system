@@ -9,29 +9,30 @@
     plot.append(node);
   }
   function draw() {
-    const window = rows.slice(-Number(control.value));
-    rows.forEach(row => row.hidden = !window.includes(row));
+    const [start, end] = control.value.split(':').map(Number);
+    const selected = rows.slice(start, end);
+    rows.forEach(row => row.hidden = !selected.includes(row));
     plot.replaceChildren();
-    let segment = [], missing = 0, cleared;
-    function closeArea() {
-      if (!segment.length) return;
-      const first = segment[0][0], last = segment.at(-1)[0];
-      mark('polygon', {points: `${first},115 ${segment.join(' ')} ${last},115`, fill: 'currentColor', 'fill-opacity': .16});
-      mark('polyline', {points: segment.join(' '), fill: 'none', stroke: 'currentColor', 'stroke-width': 2});
-      segment.forEach(([cx, cy]) => mark('circle', {cx, cy, r: 4, fill: 'currentColor'}));
-      segment = [];
-    }
-    window.forEach((row, i) => {
-      const x = 44 + 342 * i / (window.length - 1), time = row.cells[0].textContent;
+    let observed = 0, blank = 0, missing = 0;
+    const zeros = [];
+    selected.forEach((row, i) => {
+      const x = selected.length > 1 ? 44 + 342 * i / (selected.length - 1) : 215;
+      const time = row.cells[0].textContent;
       mark('text', {x, y: 139, 'text-anchor': 'middle', fill: 'currentColor'}, time);
-      const value = Number(row.cells[1].textContent);
-      if (!Number.isFinite(value)) { missing++; closeArea(); return; }
-      segment.push([x, 115 - value * 10]);
-      if (value === 0) cleared = time;
+      const reading = row.cells[1].textContent.trim();
+      if (!reading || reading === 'Blank entry') { blank++; return; }
+      const value = Number(reading);
+      if (!Number.isFinite(value)) { missing++; return; }
+      observed++;
+      if (value === 0) zeros.push(time);
+      mark('circle', {cx: x, cy: 115 - value * 10, r: 5, fill: 'currentColor'});
     });
-    closeArea();
-    document.querySelector('#backlog-summary').textContent = `${window.length - missing} readings; ${missing} missing. ${cleared ? `Backlog cleared at ${cleared}.` : 'No recorded zero.'}`;
+    document.querySelector('#backlog-summary').textContent =
+      `${observed} recorded · ${blank} blank · ${missing} missing. ` +
+      (zeros.length ? `Zero pending at ${zeros.join(', ')}.` : observed ? 'No recorded zero.' : 'No numeric observations in this window.');
   }
   control.addEventListener('change', draw);
   draw();
+  document.querySelector('#backlog-window').hidden = false;
+  document.querySelector('#backlog-plot').removeAttribute('hidden');
 })();
