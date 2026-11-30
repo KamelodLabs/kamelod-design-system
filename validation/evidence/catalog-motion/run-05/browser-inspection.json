@@ -1,0 +1,54 @@
+{
+  "id": "browser.catalog-product-audit",
+  "check": "Catalog bindings and independently sampled trusted-input scenarios",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools Protocol",
+    "version": "1.3",
+    "node": "v24.22.2"
+  },
+  "environment": {
+    "os": "win32 10.0.26300",
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": "360×186, 360×480; 360, 768, 1440 × 900 CSS px; DPR 1",
+    "appearance": "Specimen defaults, dark, amoled, forced colors",
+    "density": "standard, compact, comfortable"
+  },
+  "target": "108 canonical catalog owners, both offline editions and 16 blueprint/extension pages",
+  "command": "node tools/tests/catalog_motion_browser.mjs \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" \"validation/evidence/catalog-motion/run-05\"",
+  "artifacts": [
+    "validation/evidence/catalog-motion/run-05/per-id.jsonl",
+    "validation/evidence/catalog-motion/run-05/trusted-scenarios.jsonl",
+    "validation/evidence/catalog-motion/run-05/gallery-360.png",
+    "validation/evidence/catalog-motion/run-05/gallery-768.png",
+    "validation/evidence/catalog-motion/run-05/gallery-1440.png",
+    "validation/evidence/catalog-motion/run-05/core.navigation.tabs-normal-settled.png",
+    "validation/evidence/catalog-motion/run-05/core.navigation.tabs-reduced-settled.png",
+    "validation/evidence/catalog-motion/run-05/core.navigation.tabs-forced-settled.png",
+    "validation/evidence/catalog-motion/run-05/B06-normal-settled.png",
+    "validation/evidence/catalog-motion/run-05/KIAP-04-normal-settled.png",
+    "validation/evidence/catalog-motion/run-05/KIAP-04-reduced-settled.png",
+    "validation/evidence/catalog-motion/run-05/KIAP-04-forced-settled.png",
+    "validation/evidence/catalog-motion/run-05/KSS-02-360x480-normal.png",
+    "validation/evidence/catalog-motion/run-05/KSS-02-360x480-reduced.png",
+    "validation/evidence/catalog-motion/run-05/KSS-02-360x480-forced.png",
+    "validation/evidence/catalog-motion/run-05/menu-360x480-normal.png",
+    "validation/evidence/catalog-motion/run-05/popover-360x480-normal.png",
+    "validation/evidence/catalog-motion/run-05/menu-360x480-reduced.png",
+    "validation/evidence/catalog-motion/run-05/popover-360x480-reduced.png",
+    "validation/evidence/catalog-motion/run-05/menu-360x480-forced.png",
+    "validation/evidence/catalog-motion/run-05/popover-360x480-forced.png"
+  ],
+  "findings": [
+    "473 catalog and supporting check rows. Binding rows measure guide integrity or study behavior, not product motion.",
+    "50 trusted-input cases. Measurements, observed state and classification are recorded per case. Unlisted actions and IDs are not measured.",
+    "No observed console errors or nonlocal page requests.",
+    "Elapsed 246.48 seconds."
+  ],
+  "limitations": [
+    "Chromium, sampled cases only; viewport/style samples are not a rendering performance benchmark or proof of production flows.",
+    "No manual assistive technology, human visual approval or signature recognition."
+  ],
+  "timestamp": "2026-11-30T21:16:59.438Z"
+}

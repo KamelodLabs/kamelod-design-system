@@ -1,0 +1,65 @@
+{
+  "id": "browser.catalog-motion-acceptance",
+  "check": "Canonical catalog visible-motion and immediate-state acceptance",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools Protocol",
+    "version": "1.3",
+    "node": "v24.22.2"
+  },
+  "environment": {
+    "os": "win32 10.0.26300",
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": "768×900 primary, 360×480 representative; DPR 1",
+    "appearance": "default, reduced motion and emulated forced colors",
+    "density": "standard"
+  },
+  "target": "108 canonical fixtures over a local loopback server",
+  "command": "node tools/tests/catalog_motion_browser.mjs \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" \"validation/evidence/catalog-motion/run-06\" --acceptance",
+  "artifacts": [
+    "validation/evidence/catalog-motion/run-06/canonical-ledger.jsonl",
+    "validation/evidence/catalog-motion/run-06/supplemental.jsonl",
+    "validation/evidence/catalog-motion/run-06/input-hashes.jsonl",
+    "validation/evidence/catalog-motion/run-06/core.inputs.switch-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/core.inputs.switch-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/core.inputs.switch-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/core.navigation.tabs-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/core.navigation.tabs-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/core.navigation.tabs-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.dialog-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.dialog-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.dialog-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.popover-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.popover-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.popover-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.menu-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.menu-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/core.overlays.menu-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/B06-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/B06-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/B06-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/KDPV-01-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/KDPV-01-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/KDPV-01-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/KDPV-02-768-normal.png",
+    "validation/evidence/catalog-motion/run-06/KDPV-02-768-reduced.png",
+    "validation/evidence/catalog-motion/run-06/KIAP-04-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/KIAP-04-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/KIAP-04-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/KSS-02-360-normal.png",
+    "validation/evidence/catalog-motion/run-06/KSS-02-360-reduced.png",
+    "validation/evidence/catalog-motion/run-06/KSS-02-360-forced.png",
+    "validation/evidence/catalog-motion/run-06/KSS-05-768-normal.png",
+    "validation/evidence/catalog-motion/run-06/KSS-05-768-reduced.png"
+  ],
+  "findings": [
+    "108 canonical rows: {\"measured real product motion\":50,\"measured visible study\":43,\"intentionally instant/no product motion\":15}",
+    "83 additional mode/viewport rows; 0 unresolved cases combined.",
+    "0 captured exceptions, console errors or unexpected network requests."
+  ],
+  "limitations": [
+    "One Chromium build, authored branches and viewport samples only. Not a perceptual, performance, assistive-technology, or release attestation."
+  ],
+  "timestamp": "2026-11-30T21:59:10.705Z"
+}

@@ -1,0 +1,478 @@
+{"id":"core.actions.button","family":"component","path":"components/button.html","anchor":"button-primary","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#bag-count","animations":1,"mode":"replay"}
+{"id":"core.actions.icon-button","family":"component","path":"components/button.html","anchor":"button-icon","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#pin-state","animations":1,"mode":"replay"}
+{"id":"core.actions.link","family":"component","path":"components/button.html","anchor":"link","via":"file","edition":"canonical","width":360,"recipe":"route","selector":"#link-record dd:first-of-type","animations":1,"mode":"replay"}
+{"id":"core.inputs.text-field","family":"component","path":"components/input-field.html","anchor":"input-field-text","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#bin-label","animations":1,"mode":"replay"}
+{"id":"core.inputs.field-group","family":"component","path":"components/input-field.html","anchor":"field-group","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"fieldset","animations":4,"mode":"replay"}
+{"id":"core.inputs.text-area","family":"component","path":"components/text-area.html","anchor":"text-area","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"#handoff-preview","animations":1,"mode":"replay"}
+{"id":"core.inputs.select","family":"component","path":"components/select.html","anchor":"select","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#tray-readout","animations":1,"mode":"replay"}
+{"id":"core.inputs.checkbox","family":"component","path":"components/checkbox.html","anchor":"checkbox","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#packed","animations":1,"mode":"replay"}
+{"id":"core.inputs.radio-group","family":"component","path":"components/radio-group.html","anchor":"radio-group","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#delivery-channel","animations":1,"mode":"replay"}
+{"id":"core.inputs.switch","family":"component","path":"components/switch.html","anchor":"switch","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"#units-readout","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-item","family":"component","path":"components/navigation.html","anchor":"navigation-item","via":"file","edition":"canonical","width":360,"recipe":"route","selector":"[aria-current=location] strong","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-list","family":"component","path":"components/navigation.html","anchor":"navigation-list","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"nav ul","animations":1,"mode":"replay"}
+{"id":"core.navigation.breadcrumb","family":"component","path":"components/navigation.html","anchor":"breadcrumb-study","via":"file","edition":"canonical","width":360,"recipe":"route","selector":"li[aria-current=page]","animations":1,"mode":"replay"}
+{"id":"core.navigation.pagination","family":"component","path":"components/navigation.html","anchor":"pagination","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"#archive-apr, #archive-may","animations":2,"mode":"replay"}
+{"id":"core.navigation.tabs","family":"component","path":"components/tabs.html","anchor":"tabs","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"[role=tabpanel]:not([hidden])","animations":1,"mode":"replay"}
+{"id":"core.surfaces.surface","family":"component","path":"components/card.html","anchor":"surface","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"aside.surface","animations":1,"mode":"replay"}
+{"id":"core.surfaces.card","family":"component","path":"components/card.html","anchor":"card-elevated","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"article.card","animations":4,"mode":"replay"}
+{"id":"core.surfaces.panel","family":"component","path":"components/card.html","anchor":"panel","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"aside.panel","animations":1,"mode":"replay"}
+{"id":"core.feedback.alert","family":"component","path":"components/feedback.html","anchor":"alert","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":".alert","animations":1,"mode":"replay"}
+{"id":"core.feedback.toast","family":"component","path":"components/feedback.html","anchor":"toast","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"#tag-receipt","animations":1,"mode":"replay"}
+{"id":"core.feedback.badge","family":"component","path":"components/feedback.html","anchor":"badge","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":".badge","animations":3,"mode":"replay"}
+{"id":"core.feedback.spinner","family":"component","path":"components/feedback.html","anchor":"spinner","via":"file","edition":"canonical","width":360,"recipe":"spin","selector":".spinner","animations":1,"mode":"replay"}
+{"id":"core.feedback.progress-bar","family":"component","path":"components/feedback.html","anchor":"progress-bar","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#packet-count","animations":1,"mode":"replay"}
+{"id":"core.feedback.skeleton","family":"component","path":"components/feedback.html","anchor":"skeleton","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":".placeholder-record","animations":2,"mode":"replay"}
+{"id":"core.feedback.empty-state","family":"component","path":"components/feedback.html","anchor":"empty-state","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"article","animations":4,"mode":"replay"}
+{"id":"core.overlays.dialog","family":"component","path":"components/dialog.html","anchor":"dialog","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"#local-label","animations":1,"mode":"replay"}
+{"id":"core.overlays.drawer","family":"component","path":"components/drawer.html","anchor":"drawer","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"article.well","animations":1,"mode":"replay"}
+{"id":"core.overlays.popover","family":"component","path":"components/popover.html","anchor":"popover","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":".readout","animations":1,"mode":"replay"}
+{"id":"core.overlays.tooltip","family":"component","path":"components/tooltip.html","anchor":"tooltip","via":"file","edition":"canonical","width":360,"recipe":"baseline","selector":"time","animations":1,"mode":"replay"}
+{"id":"core.overlays.menu","family":"component","path":"components/menu.html","anchor":"menu","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"[data-title]","animations":1,"mode":"replay"}
+{"id":"core.data-display.list","family":"component","path":"components/data-display.html","anchor":"list","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"ul.well","animations":1,"mode":"replay"}
+{"id":"core.data-display.list-item","family":"component","path":"components/data-display.html","anchor":"list-item","via":"file","edition":"canonical","width":360,"recipe":"route","selector":".row-pairs li","animations":2,"mode":"replay"}
+{"id":"core.data-display.table","family":"component","path":"components/data-display.html","anchor":"table","via":"file","edition":"canonical","width":360,"recipe":"edge","selector":"thead th:nth-child(2), tbody td:nth-child(2)","animations":4,"mode":"replay"}
+{"id":"core.data-display.metric","family":"component","path":"components/data-display.html","anchor":"metric","via":"file","edition":"canonical","width":360,"recipe":"count","selector":".readout","animations":2,"mode":"replay"}
+{"id":"core.typography.text","family":"component","path":"components/typography.html","anchor":"typography-body","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.typography.heading","family":"component","path":"components/typography.html","anchor":"typography-display","via":"file","edition":"canonical","width":360,"recipe":"baseline","selector":"h3.headline, h4, h5","animations":3,"mode":"replay"}
+{"id":"core.typography.code","family":"component","path":"components/typography.html","anchor":"code","via":"file","edition":"canonical","width":360,"recipe":"edge","selector":"pre.well","animations":1,"mode":"replay"}
+{"id":"core.layout.stack","family":"component","path":"components/layout.html","anchor":"stack","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":".stack.well","animations":1,"mode":"replay"}
+{"id":"core.layout.inline","family":"component","path":"components/layout.html","anchor":"inline","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":".inline.well","animations":1,"mode":"replay"}
+{"id":"core.layout.grid","family":"component","path":"components/layout.html","anchor":"grid","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":".grid article","animations":3,"mode":"replay"}
+{"id":"core.layout.container","family":"component","path":"components/layout.html","anchor":"container","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.layout.split","family":"component","path":"components/layout.html","anchor":"split","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"article.well, aside.well","animations":4,"mode":"replay"}
+{"id":"core.utilities.icon","family":"component","path":"components/utilities.html","anchor":"icon","via":"file","edition":"canonical","width":360,"recipe":"baseline","selector":".icon-comparison p span","animations":2,"mode":"replay"}
+{"id":"core.utilities.divider","family":"component","path":"components/utilities.html","anchor":"divider","via":"file","edition":"canonical","width":360,"recipe":"edge","selector":"hr","animations":1,"mode":"replay"}
+{"id":"core.utilities.visually-hidden","family":"component","path":"components/utilities.html","anchor":"visually-hidden","via":"file","edition":"canonical","width":360,"recipe":"readout","selector":"li a","animations":2,"mode":"replay"}
+{"id":"core.content.avatar","family":"component","path":"components/content.html","anchor":"avatar","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":".people li","animations":4,"mode":"replay"}
+{"id":"core.content.content-header","family":"component","path":"components/content.html","anchor":"content-header","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"header.heading-tools","animations":1,"mode":"replay"}
+{"id":"core.workspace.application-shell","family":"component","path":"components/application-shell.html","anchor":"application-shell","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"nav, #shell-inbox, #shell-notes","animations":3,"mode":"replay"}
+{"id":"KP-001","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-001","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#guide-access-state","animations":1,"mode":"replay"}
+{"id":"KP-002","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-002","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#first-reading","animations":1,"mode":"replay"}
+{"id":"KP-003","family":"core","path":"patterns/examples/search-discovery.html","anchor":"stations","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#route-count","animations":1,"mode":"replay"}
+{"id":"KP-004","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-004","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-005","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-005","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-006","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-006","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":".study--aside ol li:first-child, #saved","animations":2,"mode":"replay"}
+{"id":"KP-007","family":"core","path":"patterns/examples/resource-management.html","anchor":"kp-007","via":"file","edition":"canonical","width":360,"recipe":"route","selector":"#brief-count, li:not([hidden]) > [data-record-link][aria-current], #brief-prompt:not([hidden])","animations":2,"mode":"replay"}
+{"id":"KP-008","family":"core","path":"patterns/examples/dashboard-overview.html","anchor":"kp-008","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#desk-readings","animations":1,"mode":"replay"}
+{"id":"KP-009","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-009","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#saved-draft, #draft-location","animations":2,"mode":"replay"}
+{"id":"KP-011","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-011","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"article.well h3, #draft-feedback","animations":2,"mode":"replay"}
+{"id":"KP-012","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-012","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"dl.well, #reviewer-preview","animations":2,"mode":"replay"}
+{"id":"KP-010","family":"core","path":"patterns/examples/settings-preferences.html","anchor":"kp-010","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#digest-preview, #digest-saved","animations":2,"mode":"replay"}
+{"id":"B01","family":"blueprint","path":"blueprints/examples/consumer-application.html","anchor":"b01","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"#region-content details","animations":2,"mode":"replay"}
+{"id":"B02","family":"blueprint","path":"blueprints/examples/productivity-workspace.html","anchor":"b02","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"#region-detail dl","animations":2,"mode":"replay"}
+{"id":"B03","family":"blueprint","path":"blueprints/examples/enterprise-operations.html","anchor":"b03","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"#ledger thead","animations":1,"mode":"replay"}
+{"id":"B04","family":"blueprint","path":"blueprints/examples/intelligence-workspace.html","anchor":"b04","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"#source-draft","animations":2,"mode":"replay"}
+{"id":"B05","family":"blueprint","path":"blueprints/examples/analytical-workspace.html","anchor":"b05","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#survey-total","animations":1,"mode":"replay"}
+{"id":"B06","family":"blueprint","path":"blueprints/examples/commerce-platform.html","anchor":"b06","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"#cart-review","animations":1,"mode":"replay"}
+{"id":"B07","family":"blueprint","path":"blueprints/examples/content-publishing.html","anchor":"b07","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"[data-region=preview] article, #note-published article","animations":4,"mode":"replay"}
+{"id":"B08","family":"blueprint","path":"blueprints/examples/developer-platform.html","anchor":"b08","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"#build-log","animations":1,"mode":"replay"}
+{"id":"B09","family":"blueprint","path":"blueprints/examples/financial-experience.html","anchor":"b09","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":"#receipt-label","animations":1,"mode":"replay"}
+{"id":"B10","family":"blueprint","path":"blueprints/examples/health-wellness.html","anchor":"b10","via":"file","edition":"canonical","width":360,"recipe":"corners","selector":"#movement-result","animations":2,"mode":"replay"}
+{"id":"B11","family":"blueprint","path":"blueprints/examples/learning-experience.html","anchor":"b11","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#tide-count","animations":1,"mode":"replay"}
+{"id":"B12","family":"blueprint","path":"blueprints/examples/service-automation.html","anchor":"b12","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"[data-region=workflows] ol","animations":1,"mode":"replay"}
+{"id":"KDPV-01","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-01","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#metric","animations":1,"mode":"replay"}
+{"id":"KDPV-02","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-02","via":"file","edition":"canonical","width":360,"recipe":"axis","selector":"#comparison meter","animations":3,"mode":"replay"}
+{"id":"KDPV-03","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-03","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"#time-series","animations":1,"mode":"replay"}
+{"id":"KDPV-04","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-04","via":"file","edition":"canonical","width":360,"recipe":"edge","selector":"#lag-bands td","animations":4,"mode":"replay"}
+{"id":"KDPV-05","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-05","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#paired tr:first-child td","animations":2,"mode":"replay"}
+{"id":"KDPV-06","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-06","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#segment-count","animations":1,"mode":"replay"}
+{"id":"KDPV-07","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-07","via":"file","edition":"canonical","width":360,"recipe":"route","selector":"#drill-stations summary","animations":3,"mode":"replay"}
+{"id":"KDPV-08","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-08","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#threshold-list","animations":1,"mode":"replay"}
+{"id":"KDPV-09","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-09","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#backlog-observed, #backlog-modeled","animations":2,"mode":"replay"}
+{"id":"KDPV-10","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-10","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#quality-rows","animations":1,"mode":"replay"}
+{"id":"KDPV-11","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-11","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#insight-claim","animations":1,"mode":"replay"}
+{"id":"KDPV-12","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-12","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#csv-preview label:first-child, #csv-status","animations":2,"mode":"replay"}
+{"id":"KIAP-01","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-01","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#intent-preview","animations":1,"mode":"replay"}
+{"id":"KIAP-02","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-02","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#context-preview","animations":1,"mode":"replay"}
+{"id":"KIAP-03","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-03","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":".well > p:nth-of-type(2)","animations":1,"mode":"replay"}
+{"id":"KIAP-04","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-04","via":"file","edition":"canonical","width":360,"recipe":"count","selector":"#fragment-count","animations":1,"mode":"replay"}
+{"id":"KIAP-05","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-05","via":"file","edition":"canonical","width":360,"recipe":"boundary","selector":".well h3","animations":2,"mode":"replay"}
+{"id":"KIAP-06","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-06","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"blockquote","animations":1,"mode":"replay"}
+{"id":"KIAP-07","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-07","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"#alternative-preview","animations":1,"mode":"replay"}
+{"id":"KIAP-08","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-08","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#wording","animations":1,"mode":"replay"}
+{"id":"KIAP-09","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-09","via":"file","edition":"canonical","width":360,"recipe":"rail","selector":"#plan","animations":1,"mode":"replay"}
+{"id":"KIAP-11","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-11","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#receipt-state","animations":1,"mode":"replay"}
+{"id":"KIAP-12","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-12","via":"file","edition":"canonical","width":360,"recipe":"evidence","selector":"#copy-state","animations":1,"mode":"replay"}
+{"id":"KIAP-10","family":"intelligence","path":"extensions/intelligence/examples/approval.html","anchor":"kiap-10","via":"file","edition":"canonical","width":360,"recipe":"scope","selector":"ol[aria-label] li:first-child, [data-project]","animations":4,"mode":"replay"}
+{"id":"KSS-01","family":"signature","path":"catalog/signatures.html","anchor":"kss-01","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":1,"mode":"replay"}
+{"id":"KSS-02","family":"signature","path":"catalog/signatures.html","anchor":"kss-02","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":1,"mode":"replay"}
+{"id":"KSS-03","family":"signature","path":"catalog/signatures.html","anchor":"kss-03","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":1,"mode":"replay"}
+{"id":"KSS-04","family":"signature","path":"catalog/signatures.html","anchor":"kss-04","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":4,"mode":"replay"}
+{"id":"KSS-05","family":"signature","path":"catalog/signatures.html","anchor":"kss-05","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":3,"mode":"replay"}
+{"id":"KSS-06","family":"signature","path":"catalog/signatures.html","anchor":"kss-06","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":1,"mode":"replay"}
+{"id":"KSS-07","family":"signature","path":"catalog/signatures.html","anchor":"kss-07","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":5,"mode":"replay"}
+{"id":"KSS-08","family":"signature","path":"catalog/signatures.html","anchor":"kss-08","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":2,"mode":"replay"}
+{"id":"KSS-09","family":"signature","path":"catalog/signatures.html","anchor":"kss-09","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":3,"mode":"replay"}
+{"id":"KSS-10","family":"signature","path":"catalog/signatures.html","anchor":"kss-10","via":"file","edition":"canonical","width":360,"recipe":"signature","selector":"figure img","animations":3,"mode":"replay"}
+{"id":"Beacon","family":"applied","path":"examples/beacon-check.html","anchor":"beacon-check","via":"file","edition":"canonical","width":360,"recipe":"power","selector":"#beacon-pack-readback, #beacon-feed-readback","animations":4,"mode":"replay"}
+{"id":"Ridge","family":"applied","path":"labs/ridge-observatory/index.html","anchor":"ridge-observatory","via":"file","edition":"canonical","width":360,"recipe":"optics","selector":"#ridge-left-readback, #ridge-right-readback","animations":4,"mode":"replay"}
+{"id":"core.actions.button","family":"component","path":"components/button.html","anchor":"button-primary","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.actions.icon-button","family":"component","path":"components/button.html","anchor":"button-icon","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.actions.link","family":"component","path":"components/button.html","anchor":"link","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.text-field","family":"component","path":"components/input-field.html","anchor":"input-field-text","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.field-group","family":"component","path":"components/input-field.html","anchor":"field-group","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.text-area","family":"component","path":"components/text-area.html","anchor":"text-area","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.select","family":"component","path":"components/select.html","anchor":"select","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.checkbox","family":"component","path":"components/checkbox.html","anchor":"checkbox","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.radio-group","family":"component","path":"components/radio-group.html","anchor":"radio-group","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.inputs.switch","family":"component","path":"components/switch.html","anchor":"switch","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.navigation.navigation-item","family":"component","path":"components/navigation.html","anchor":"navigation-item","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.navigation.navigation-list","family":"component","path":"components/navigation.html","anchor":"navigation-list","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.navigation.breadcrumb","family":"component","path":"components/navigation.html","anchor":"breadcrumb-study","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.navigation.pagination","family":"component","path":"components/navigation.html","anchor":"pagination","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.navigation.tabs","family":"component","path":"components/tabs.html","anchor":"tabs","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.surfaces.surface","family":"component","path":"components/card.html","anchor":"surface","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.surfaces.card","family":"component","path":"components/card.html","anchor":"card-elevated","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.surfaces.panel","family":"component","path":"components/card.html","anchor":"panel","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.alert","family":"component","path":"components/feedback.html","anchor":"alert","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.toast","family":"component","path":"components/feedback.html","anchor":"toast","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.badge","family":"component","path":"components/feedback.html","anchor":"badge","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.spinner","family":"component","path":"components/feedback.html","anchor":"spinner","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.progress-bar","family":"component","path":"components/feedback.html","anchor":"progress-bar","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.skeleton","family":"component","path":"components/feedback.html","anchor":"skeleton","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.feedback.empty-state","family":"component","path":"components/feedback.html","anchor":"empty-state","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.overlays.dialog","family":"component","path":"components/dialog.html","anchor":"dialog","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.overlays.drawer","family":"component","path":"components/drawer.html","anchor":"drawer","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.overlays.popover","family":"component","path":"components/popover.html","anchor":"popover","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.overlays.tooltip","family":"component","path":"components/tooltip.html","anchor":"tooltip","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.overlays.menu","family":"component","path":"components/menu.html","anchor":"menu","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.data-display.list","family":"component","path":"components/data-display.html","anchor":"list","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.data-display.list-item","family":"component","path":"components/data-display.html","anchor":"list-item","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.data-display.table","family":"component","path":"components/data-display.html","anchor":"table","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.data-display.metric","family":"component","path":"components/data-display.html","anchor":"metric","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.typography.text","family":"component","path":"components/typography.html","anchor":"typography-body","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.typography.heading","family":"component","path":"components/typography.html","anchor":"typography-display","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.typography.code","family":"component","path":"components/typography.html","anchor":"code","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.layout.stack","family":"component","path":"components/layout.html","anchor":"stack","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.layout.inline","family":"component","path":"components/layout.html","anchor":"inline","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.layout.grid","family":"component","path":"components/layout.html","anchor":"grid","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.layout.container","family":"component","path":"components/layout.html","anchor":"container","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.layout.split","family":"component","path":"components/layout.html","anchor":"split","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.utilities.icon","family":"component","path":"components/utilities.html","anchor":"icon","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.utilities.divider","family":"component","path":"components/utilities.html","anchor":"divider","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.utilities.visually-hidden","family":"component","path":"components/utilities.html","anchor":"visually-hidden","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.content.avatar","family":"component","path":"components/content.html","anchor":"avatar","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.content.content-header","family":"component","path":"components/content.html","anchor":"content-header","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.workspace.application-shell","family":"component","path":"components/application-shell.html","anchor":"application-shell","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-001","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-001","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-002","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-002","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-003","family":"core","path":"patterns/examples/search-discovery.html","anchor":"stations","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-004","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-004","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-005","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-005","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-006","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-006","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-007","family":"core","path":"patterns/examples/resource-management.html","anchor":"kp-007","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-008","family":"core","path":"patterns/examples/dashboard-overview.html","anchor":"kp-008","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-009","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-009","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-011","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-011","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-012","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-012","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KP-010","family":"core","path":"patterns/examples/settings-preferences.html","anchor":"kp-010","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B01","family":"blueprint","path":"blueprints/examples/consumer-application.html","anchor":"b01","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B02","family":"blueprint","path":"blueprints/examples/productivity-workspace.html","anchor":"b02","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B03","family":"blueprint","path":"blueprints/examples/enterprise-operations.html","anchor":"b03","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B04","family":"blueprint","path":"blueprints/examples/intelligence-workspace.html","anchor":"b04","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B05","family":"blueprint","path":"blueprints/examples/analytical-workspace.html","anchor":"b05","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B06","family":"blueprint","path":"blueprints/examples/commerce-platform.html","anchor":"b06","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B07","family":"blueprint","path":"blueprints/examples/content-publishing.html","anchor":"b07","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B08","family":"blueprint","path":"blueprints/examples/developer-platform.html","anchor":"b08","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B09","family":"blueprint","path":"blueprints/examples/financial-experience.html","anchor":"b09","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B10","family":"blueprint","path":"blueprints/examples/health-wellness.html","anchor":"b10","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B11","family":"blueprint","path":"blueprints/examples/learning-experience.html","anchor":"b11","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"B12","family":"blueprint","path":"blueprints/examples/service-automation.html","anchor":"b12","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-01","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-01","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-02","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-02","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-03","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-03","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-04","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-04","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-05","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-05","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-06","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-06","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-07","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-07","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-08","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-08","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-09","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-09","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-10","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-10","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-11","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-11","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KDPV-12","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-12","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-01","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-01","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-02","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-02","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-03","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-03","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-04","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-04","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-05","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-05","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-06","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-06","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-07","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-07","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-08","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-08","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-09","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-09","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-11","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-11","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-12","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-12","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KIAP-10","family":"intelligence","path":"extensions/intelligence/examples/approval.html","anchor":"kiap-10","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-01","family":"signature","path":"catalog/signatures.html","anchor":"kss-01","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-02","family":"signature","path":"catalog/signatures.html","anchor":"kss-02","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-03","family":"signature","path":"catalog/signatures.html","anchor":"kss-03","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-04","family":"signature","path":"catalog/signatures.html","anchor":"kss-04","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-05","family":"signature","path":"catalog/signatures.html","anchor":"kss-05","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-06","family":"signature","path":"catalog/signatures.html","anchor":"kss-06","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-07","family":"signature","path":"catalog/signatures.html","anchor":"kss-07","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-08","family":"signature","path":"catalog/signatures.html","anchor":"kss-08","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-09","family":"signature","path":"catalog/signatures.html","anchor":"kss-09","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"KSS-10","family":"signature","path":"catalog/signatures.html","anchor":"kss-10","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"Beacon","family":"applied","path":"examples/beacon-check.html","anchor":"beacon-check","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"Ridge","family":"applied","path":"labs/ridge-observatory/index.html","anchor":"ridge-observatory","via":"http","edition":"canonical","width":360,"mode":"reduced"}
+{"id":"core.actions.button","family":"component","path":"components/button.html","anchor":"button-primary","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.actions.icon-button","family":"component","path":"components/button.html","anchor":"button-icon","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.actions.link","family":"component","path":"components/button.html","anchor":"link","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.text-field","family":"component","path":"components/input-field.html","anchor":"input-field-text","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.field-group","family":"component","path":"components/input-field.html","anchor":"field-group","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.text-area","family":"component","path":"components/text-area.html","anchor":"text-area","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.select","family":"component","path":"components/select.html","anchor":"select","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.checkbox","family":"component","path":"components/checkbox.html","anchor":"checkbox","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.radio-group","family":"component","path":"components/radio-group.html","anchor":"radio-group","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.inputs.switch","family":"component","path":"components/switch.html","anchor":"switch","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.navigation.navigation-item","family":"component","path":"components/navigation.html","anchor":"navigation-item","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.navigation.navigation-list","family":"component","path":"components/navigation.html","anchor":"navigation-list","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.navigation.breadcrumb","family":"component","path":"components/navigation.html","anchor":"breadcrumb-study","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.navigation.pagination","family":"component","path":"components/navigation.html","anchor":"pagination","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.navigation.tabs","family":"component","path":"components/tabs.html","anchor":"tabs","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.surfaces.surface","family":"component","path":"components/card.html","anchor":"surface","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.surfaces.card","family":"component","path":"components/card.html","anchor":"card-elevated","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.surfaces.panel","family":"component","path":"components/card.html","anchor":"panel","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.alert","family":"component","path":"components/feedback.html","anchor":"alert","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.toast","family":"component","path":"components/feedback.html","anchor":"toast","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.badge","family":"component","path":"components/feedback.html","anchor":"badge","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.spinner","family":"component","path":"components/feedback.html","anchor":"spinner","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.progress-bar","family":"component","path":"components/feedback.html","anchor":"progress-bar","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.skeleton","family":"component","path":"components/feedback.html","anchor":"skeleton","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.feedback.empty-state","family":"component","path":"components/feedback.html","anchor":"empty-state","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.overlays.dialog","family":"component","path":"components/dialog.html","anchor":"dialog","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.overlays.drawer","family":"component","path":"components/drawer.html","anchor":"drawer","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.overlays.popover","family":"component","path":"components/popover.html","anchor":"popover","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.overlays.tooltip","family":"component","path":"components/tooltip.html","anchor":"tooltip","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.overlays.menu","family":"component","path":"components/menu.html","anchor":"menu","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.data-display.list","family":"component","path":"components/data-display.html","anchor":"list","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.data-display.list-item","family":"component","path":"components/data-display.html","anchor":"list-item","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.data-display.table","family":"component","path":"components/data-display.html","anchor":"table","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.data-display.metric","family":"component","path":"components/data-display.html","anchor":"metric","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.typography.text","family":"component","path":"components/typography.html","anchor":"typography-body","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.typography.heading","family":"component","path":"components/typography.html","anchor":"typography-display","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.typography.code","family":"component","path":"components/typography.html","anchor":"code","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.layout.stack","family":"component","path":"components/layout.html","anchor":"stack","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.layout.inline","family":"component","path":"components/layout.html","anchor":"inline","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.layout.grid","family":"component","path":"components/layout.html","anchor":"grid","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.layout.container","family":"component","path":"components/layout.html","anchor":"container","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.layout.split","family":"component","path":"components/layout.html","anchor":"split","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.utilities.icon","family":"component","path":"components/utilities.html","anchor":"icon","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.utilities.divider","family":"component","path":"components/utilities.html","anchor":"divider","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.utilities.visually-hidden","family":"component","path":"components/utilities.html","anchor":"visually-hidden","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.content.avatar","family":"component","path":"components/content.html","anchor":"avatar","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.content.content-header","family":"component","path":"components/content.html","anchor":"content-header","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.workspace.application-shell","family":"component","path":"components/application-shell.html","anchor":"application-shell","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-001","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-001","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-002","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-002","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-003","family":"core","path":"patterns/examples/search-discovery.html","anchor":"stations","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-004","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-004","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-005","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-005","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-006","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-006","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-007","family":"core","path":"patterns/examples/resource-management.html","anchor":"kp-007","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-008","family":"core","path":"patterns/examples/dashboard-overview.html","anchor":"kp-008","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-009","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-009","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-011","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-011","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-012","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-012","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KP-010","family":"core","path":"patterns/examples/settings-preferences.html","anchor":"kp-010","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B01","family":"blueprint","path":"blueprints/examples/consumer-application.html","anchor":"b01","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B02","family":"blueprint","path":"blueprints/examples/productivity-workspace.html","anchor":"b02","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B03","family":"blueprint","path":"blueprints/examples/enterprise-operations.html","anchor":"b03","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B04","family":"blueprint","path":"blueprints/examples/intelligence-workspace.html","anchor":"b04","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B05","family":"blueprint","path":"blueprints/examples/analytical-workspace.html","anchor":"b05","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B06","family":"blueprint","path":"blueprints/examples/commerce-platform.html","anchor":"b06","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B07","family":"blueprint","path":"blueprints/examples/content-publishing.html","anchor":"b07","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B08","family":"blueprint","path":"blueprints/examples/developer-platform.html","anchor":"b08","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B09","family":"blueprint","path":"blueprints/examples/financial-experience.html","anchor":"b09","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B10","family":"blueprint","path":"blueprints/examples/health-wellness.html","anchor":"b10","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B11","family":"blueprint","path":"blueprints/examples/learning-experience.html","anchor":"b11","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"B12","family":"blueprint","path":"blueprints/examples/service-automation.html","anchor":"b12","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-01","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-01","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-02","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-02","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-03","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-03","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-04","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-04","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-05","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-05","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-06","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-06","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-07","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-07","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-08","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-08","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-09","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-09","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-10","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-10","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-11","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-11","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KDPV-12","family":"data","path":"extensions/data-visualization/examples/pattern-studies.html","anchor":"kdpv-12","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-01","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-01","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-02","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-02","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-03","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-03","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-04","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-04","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-05","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-05","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-06","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-06","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-07","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-07","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-08","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-08","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-09","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-09","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-11","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-11","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-12","family":"intelligence","path":"extensions/intelligence/examples/pattern-studies.html","anchor":"kiap-12","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KIAP-10","family":"intelligence","path":"extensions/intelligence/examples/approval.html","anchor":"kiap-10","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-01","family":"signature","path":"catalog/signatures.html","anchor":"kss-01","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-02","family":"signature","path":"catalog/signatures.html","anchor":"kss-02","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-03","family":"signature","path":"catalog/signatures.html","anchor":"kss-03","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-04","family":"signature","path":"catalog/signatures.html","anchor":"kss-04","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-05","family":"signature","path":"catalog/signatures.html","anchor":"kss-05","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-06","family":"signature","path":"catalog/signatures.html","anchor":"kss-06","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-07","family":"signature","path":"catalog/signatures.html","anchor":"kss-07","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-08","family":"signature","path":"catalog/signatures.html","anchor":"kss-08","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-09","family":"signature","path":"catalog/signatures.html","anchor":"kss-09","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"KSS-10","family":"signature","path":"catalog/signatures.html","anchor":"kss-10","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"Beacon","family":"applied","path":"examples/beacon-check.html","anchor":"beacon-check","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"Ridge","family":"applied","path":"labs/ridge-observatory/index.html","anchor":"ridge-observatory","via":"http","edition":"canonical","width":360,"mode":"forced"}
+{"id":"core.actions.button","family":"component","path":"components/button.html","anchor":"button-primary","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#bag-count","animations":1,"mode":"replay"}
+{"id":"core.actions.icon-button","family":"component","path":"components/button.html","anchor":"button-icon","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#pin-state","animations":1,"mode":"replay"}
+{"id":"core.actions.link","family":"component","path":"components/button.html","anchor":"link","via":"file","edition":"dist/product-kit","width":360,"recipe":"route","selector":"#link-record dd:first-of-type","animations":1,"mode":"replay"}
+{"id":"core.inputs.text-field","family":"component","path":"components/input-field.html","anchor":"input-field-text","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#bin-label","animations":1,"mode":"replay"}
+{"id":"core.inputs.field-group","family":"component","path":"components/input-field.html","anchor":"field-group","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":"fieldset","animations":4,"mode":"replay"}
+{"id":"core.inputs.text-area","family":"component","path":"components/text-area.html","anchor":"text-area","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"#handoff-preview","animations":1,"mode":"replay"}
+{"id":"core.inputs.select","family":"component","path":"components/select.html","anchor":"select","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#tray-readout","animations":1,"mode":"replay"}
+{"id":"core.inputs.checkbox","family":"component","path":"components/checkbox.html","anchor":"checkbox","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#packed","animations":1,"mode":"replay"}
+{"id":"core.inputs.radio-group","family":"component","path":"components/radio-group.html","anchor":"radio-group","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#delivery-channel","animations":1,"mode":"replay"}
+{"id":"core.inputs.switch","family":"component","path":"components/switch.html","anchor":"switch","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"#units-readout","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-item","family":"component","path":"components/navigation.html","anchor":"navigation-item","via":"file","edition":"dist/product-kit","width":360,"recipe":"route","selector":"[aria-current=location] strong","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-list","family":"component","path":"components/navigation.html","anchor":"navigation-list","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"nav ul","animations":1,"mode":"replay"}
+{"id":"core.navigation.breadcrumb","family":"component","path":"components/navigation.html","anchor":"breadcrumb-study","via":"file","edition":"dist/product-kit","width":360,"recipe":"route","selector":"li[aria-current=page]","animations":1,"mode":"replay"}
+{"id":"core.navigation.pagination","family":"component","path":"components/navigation.html","anchor":"pagination","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"#archive-apr, #archive-may","animations":2,"mode":"replay"}
+{"id":"core.navigation.tabs","family":"component","path":"components/tabs.html","anchor":"tabs","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"[role=tabpanel]:not([hidden])","animations":1,"mode":"replay"}
+{"id":"core.surfaces.surface","family":"component","path":"components/card.html","anchor":"surface","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"aside.surface","animations":1,"mode":"replay"}
+{"id":"core.surfaces.card","family":"component","path":"components/card.html","anchor":"card-elevated","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":"article.card","animations":4,"mode":"replay"}
+{"id":"core.surfaces.panel","family":"component","path":"components/card.html","anchor":"panel","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"aside.panel","animations":1,"mode":"replay"}
+{"id":"core.feedback.alert","family":"component","path":"components/feedback.html","anchor":"alert","via":"file","edition":"dist/product-kit","width":360,"recipe":"scope","selector":".alert","animations":1,"mode":"replay"}
+{"id":"core.feedback.toast","family":"component","path":"components/feedback.html","anchor":"toast","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"#tag-receipt","animations":1,"mode":"replay"}
+{"id":"core.feedback.badge","family":"component","path":"components/feedback.html","anchor":"badge","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":".badge","animations":3,"mode":"replay"}
+{"id":"core.feedback.spinner","family":"component","path":"components/feedback.html","anchor":"spinner","via":"file","edition":"dist/product-kit","width":360,"recipe":"spin","selector":".spinner","animations":1,"mode":"replay"}
+{"id":"core.feedback.progress-bar","family":"component","path":"components/feedback.html","anchor":"progress-bar","via":"file","edition":"dist/product-kit","width":360,"recipe":"count","selector":"#packet-count","animations":1,"mode":"replay"}
+{"id":"core.feedback.skeleton","family":"component","path":"components/feedback.html","anchor":"skeleton","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":".placeholder-record","animations":2,"mode":"replay"}
+{"id":"core.feedback.empty-state","family":"component","path":"components/feedback.html","anchor":"empty-state","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":"article","animations":4,"mode":"replay"}
+{"id":"core.overlays.dialog","family":"component","path":"components/dialog.html","anchor":"dialog","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"#local-label","animations":1,"mode":"replay"}
+{"id":"core.overlays.drawer","family":"component","path":"components/drawer.html","anchor":"drawer","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"article.well","animations":1,"mode":"replay"}
+{"id":"core.overlays.popover","family":"component","path":"components/popover.html","anchor":"popover","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":".readout","animations":1,"mode":"replay"}
+{"id":"core.overlays.tooltip","family":"component","path":"components/tooltip.html","anchor":"tooltip","via":"file","edition":"dist/product-kit","width":360,"recipe":"baseline","selector":"time","animations":1,"mode":"replay"}
+{"id":"core.overlays.menu","family":"component","path":"components/menu.html","anchor":"menu","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"[data-title]","animations":1,"mode":"replay"}
+{"id":"core.data-display.list","family":"component","path":"components/data-display.html","anchor":"list","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"ul.well","animations":1,"mode":"replay"}
+{"id":"core.data-display.list-item","family":"component","path":"components/data-display.html","anchor":"list-item","via":"file","edition":"dist/product-kit","width":360,"recipe":"route","selector":".row-pairs li","animations":2,"mode":"replay"}
+{"id":"core.data-display.table","family":"component","path":"components/data-display.html","anchor":"table","via":"file","edition":"dist/product-kit","width":360,"recipe":"edge","selector":"thead th:nth-child(2), tbody td:nth-child(2)","animations":4,"mode":"replay"}
+{"id":"core.data-display.metric","family":"component","path":"components/data-display.html","anchor":"metric","via":"file","edition":"dist/product-kit","width":360,"recipe":"count","selector":".readout","animations":2,"mode":"replay"}
+{"id":"core.typography.text","family":"component","path":"components/typography.html","anchor":"typography-body","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.typography.heading","family":"component","path":"components/typography.html","anchor":"typography-display","via":"file","edition":"dist/product-kit","width":360,"recipe":"baseline","selector":"h3.headline, h4, h5","animations":3,"mode":"replay"}
+{"id":"core.typography.code","family":"component","path":"components/typography.html","anchor":"code","via":"file","edition":"dist/product-kit","width":360,"recipe":"edge","selector":"pre.well","animations":1,"mode":"replay"}
+{"id":"core.layout.stack","family":"component","path":"components/layout.html","anchor":"stack","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":".stack.well","animations":1,"mode":"replay"}
+{"id":"core.layout.inline","family":"component","path":"components/layout.html","anchor":"inline","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":".inline.well","animations":1,"mode":"replay"}
+{"id":"core.layout.grid","family":"component","path":"components/layout.html","anchor":"grid","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":".grid article","animations":3,"mode":"replay"}
+{"id":"core.layout.container","family":"component","path":"components/layout.html","anchor":"container","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.layout.split","family":"component","path":"components/layout.html","anchor":"split","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":"article.well, aside.well","animations":4,"mode":"replay"}
+{"id":"core.utilities.icon","family":"component","path":"components/utilities.html","anchor":"icon","via":"file","edition":"dist/product-kit","width":360,"recipe":"baseline","selector":".icon-comparison p span","animations":2,"mode":"replay"}
+{"id":"core.utilities.divider","family":"component","path":"components/utilities.html","anchor":"divider","via":"file","edition":"dist/product-kit","width":360,"recipe":"edge","selector":"hr","animations":1,"mode":"replay"}
+{"id":"core.utilities.visually-hidden","family":"component","path":"components/utilities.html","anchor":"visually-hidden","via":"file","edition":"dist/product-kit","width":360,"recipe":"readout","selector":"li a","animations":2,"mode":"replay"}
+{"id":"core.content.avatar","family":"component","path":"components/content.html","anchor":"avatar","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":".people li","animations":4,"mode":"replay"}
+{"id":"core.content.content-header","family":"component","path":"components/content.html","anchor":"content-header","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"header.heading-tools","animations":1,"mode":"replay"}
+{"id":"core.workspace.application-shell","family":"component","path":"components/application-shell.html","anchor":"application-shell","via":"file","edition":"dist/product-kit","width":360,"recipe":"rail","selector":"nav, #shell-inbox, #shell-notes","animations":3,"mode":"replay"}
+{"id":"KP-001","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-001","via":"file","edition":"dist/product-kit","width":360,"recipe":"scope","selector":"#guide-access-state","animations":1,"mode":"replay"}
+{"id":"KP-002","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-002","via":"file","edition":"dist/product-kit","width":360,"recipe":"evidence","selector":"#first-reading","animations":1,"mode":"replay"}
+{"id":"KP-003","family":"core","path":"patterns/examples/search-discovery.html","anchor":"stations","via":"file","edition":"dist/product-kit","width":360,"recipe":"count","selector":"#route-count","animations":1,"mode":"replay"}
+{"id":"KP-004","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-004","via":"file","edition":"dist/product-kit","width":360,"recipe":"scope","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-005","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-005","via":"file","edition":"dist/product-kit","width":360,"recipe":"boundary","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-006","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-006","via":"file","edition":"dist/product-kit","width":360,"recipe":"evidence","selector":".study--aside ol li:first-child, #saved","animations":2,"mode":"replay"}
+{"id":"KP-007","family":"core","path":"patterns/examples/resource-management.html","anchor":"kp-007","via":"file","edition":"dist/product-kit","width":360,"recipe":"route","selector":"#brief-count, li:not([hidden]) > [data-record-link][aria-current], #brief-prompt:not([hidden])","animations":2,"mode":"replay"}
+{"id":"KP-008","family":"core","path":"patterns/examples/dashboard-overview.html","anchor":"kp-008","via":"file","edition":"dist/product-kit","width":360,"recipe":"count","selector":"#desk-readings","animations":1,"mode":"replay"}
+{"id":"KP-009","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-009","via":"file","edition":"dist/product-kit","width":360,"recipe":"scope","selector":"#saved-draft, #draft-location","animations":2,"mode":"replay"}
+{"id":"KP-011","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-011","via":"file","edition":"dist/product-kit","width":360,"recipe":"evidence","selector":"article.well h3, #draft-feedback","animations":2,"mode":"replay"}
+{"id":"KP-012","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-012","via":"file","edition":"dist/product-kit","width":360,"recipe":"scope","selector":"dl.well, #reviewer-preview","animations":2,"mode":"replay"}
+{"id":"KP-010","family":"core","path":"patterns/examples/settings-preferences.html","anchor":"kp-010","via":"file","edition":"dist/product-kit","width":360,"recipe":"evidence","selector":"#digest-preview, #digest-saved","animations":2,"mode":"replay"}
+{"id":"B02","family":"blueprint","path":"blueprints/examples/productivity-workspace.html","anchor":"b02","via":"file","edition":"dist/product-kit","width":360,"recipe":"corners","selector":"#region-detail dl","animations":2,"mode":"replay"}
+{"id":"Beacon","family":"applied","path":"examples/beacon-check.html","anchor":"beacon-check","via":"file","edition":"dist/product-kit","width":360,"recipe":"power","selector":"#beacon-pack-readback, #beacon-feed-readback","animations":4,"mode":"replay"}
+{"id":"core.actions.button","family":"component","path":"components/button.html","anchor":"button-primary","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#bag-count","animations":1,"mode":"replay"}
+{"id":"core.actions.icon-button","family":"component","path":"components/button.html","anchor":"button-icon","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#pin-state","animations":1,"mode":"replay"}
+{"id":"core.actions.link","family":"component","path":"components/button.html","anchor":"link","via":"file","edition":"dist/agent-context","width":360,"recipe":"route","selector":"#link-record dd:first-of-type","animations":1,"mode":"replay"}
+{"id":"core.inputs.text-field","family":"component","path":"components/input-field.html","anchor":"input-field-text","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#bin-label","animations":1,"mode":"replay"}
+{"id":"core.inputs.field-group","family":"component","path":"components/input-field.html","anchor":"field-group","via":"file","edition":"dist/agent-context","width":360,"recipe":"corners","selector":"fieldset","animations":4,"mode":"replay"}
+{"id":"core.inputs.text-area","family":"component","path":"components/text-area.html","anchor":"text-area","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"#handoff-preview","animations":1,"mode":"replay"}
+{"id":"core.inputs.select","family":"component","path":"components/select.html","anchor":"select","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#tray-readout","animations":1,"mode":"replay"}
+{"id":"core.inputs.checkbox","family":"component","path":"components/checkbox.html","anchor":"checkbox","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#packed","animations":1,"mode":"replay"}
+{"id":"core.inputs.radio-group","family":"component","path":"components/radio-group.html","anchor":"radio-group","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#delivery-channel","animations":1,"mode":"replay"}
+{"id":"core.inputs.switch","family":"component","path":"components/switch.html","anchor":"switch","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"#units-readout","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-item","family":"component","path":"components/navigation.html","anchor":"navigation-item","via":"file","edition":"dist/agent-context","width":360,"recipe":"route","selector":"[aria-current=location] strong","animations":1,"mode":"replay"}
+{"id":"core.navigation.navigation-list","family":"component","path":"components/navigation.html","anchor":"navigation-list","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"nav ul","animations":1,"mode":"replay"}
+{"id":"core.navigation.breadcrumb","family":"component","path":"components/navigation.html","anchor":"breadcrumb-study","via":"file","edition":"dist/agent-context","width":360,"recipe":"route","selector":"li[aria-current=page]","animations":1,"mode":"replay"}
+{"id":"core.navigation.pagination","family":"component","path":"components/navigation.html","anchor":"pagination","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"#archive-apr, #archive-may","animations":2,"mode":"replay"}
+{"id":"core.navigation.tabs","family":"component","path":"components/tabs.html","anchor":"tabs","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"[role=tabpanel]:not([hidden])","animations":1,"mode":"replay"}
+{"id":"core.surfaces.surface","family":"component","path":"components/card.html","anchor":"surface","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"aside.surface","animations":1,"mode":"replay"}
+{"id":"core.surfaces.card","family":"component","path":"components/card.html","anchor":"card-elevated","via":"file","edition":"dist/agent-context","width":360,"recipe":"corners","selector":"article.card","animations":4,"mode":"replay"}
+{"id":"core.surfaces.panel","family":"component","path":"components/card.html","anchor":"panel","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"aside.panel","animations":1,"mode":"replay"}
+{"id":"core.feedback.alert","family":"component","path":"components/feedback.html","anchor":"alert","via":"file","edition":"dist/agent-context","width":360,"recipe":"scope","selector":".alert","animations":1,"mode":"replay"}
+{"id":"core.feedback.toast","family":"component","path":"components/feedback.html","anchor":"toast","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"#tag-receipt","animations":1,"mode":"replay"}
+{"id":"core.feedback.badge","family":"component","path":"components/feedback.html","anchor":"badge","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":".badge","animations":3,"mode":"replay"}
+{"id":"core.feedback.spinner","family":"component","path":"components/feedback.html","anchor":"spinner","via":"file","edition":"dist/agent-context","width":360,"recipe":"spin","selector":".spinner","animations":1,"mode":"replay"}
+{"id":"core.feedback.progress-bar","family":"component","path":"components/feedback.html","anchor":"progress-bar","via":"file","edition":"dist/agent-context","width":360,"recipe":"count","selector":"#packet-count","animations":1,"mode":"replay"}
+{"id":"core.feedback.skeleton","family":"component","path":"components/feedback.html","anchor":"skeleton","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":".placeholder-record","animations":2,"mode":"replay"}
+{"id":"core.feedback.empty-state","family":"component","path":"components/feedback.html","anchor":"empty-state","via":"file","edition":"dist/agent-context","width":360,"recipe":"corners","selector":"article","animations":4,"mode":"replay"}
+{"id":"core.overlays.dialog","family":"component","path":"components/dialog.html","anchor":"dialog","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"#local-label","animations":1,"mode":"replay"}
+{"id":"core.overlays.drawer","family":"component","path":"components/drawer.html","anchor":"drawer","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"article.well","animations":1,"mode":"replay"}
+{"id":"core.overlays.popover","family":"component","path":"components/popover.html","anchor":"popover","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":".readout","animations":1,"mode":"replay"}
+{"id":"core.overlays.tooltip","family":"component","path":"components/tooltip.html","anchor":"tooltip","via":"file","edition":"dist/agent-context","width":360,"recipe":"baseline","selector":"time","animations":1,"mode":"replay"}
+{"id":"core.overlays.menu","family":"component","path":"components/menu.html","anchor":"menu","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"[data-title]","animations":1,"mode":"replay"}
+{"id":"core.data-display.list","family":"component","path":"components/data-display.html","anchor":"list","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"ul.well","animations":1,"mode":"replay"}
+{"id":"core.data-display.list-item","family":"component","path":"components/data-display.html","anchor":"list-item","via":"file","edition":"dist/agent-context","width":360,"recipe":"route","selector":".row-pairs li","animations":2,"mode":"replay"}
+{"id":"core.data-display.table","family":"component","path":"components/data-display.html","anchor":"table","via":"file","edition":"dist/agent-context","width":360,"recipe":"edge","selector":"thead th:nth-child(2), tbody td:nth-child(2)","animations":4,"mode":"replay"}
+{"id":"core.data-display.metric","family":"component","path":"components/data-display.html","anchor":"metric","via":"file","edition":"dist/agent-context","width":360,"recipe":"count","selector":".readout","animations":2,"mode":"replay"}
+{"id":"core.typography.text","family":"component","path":"components/typography.html","anchor":"typography-body","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.typography.heading","family":"component","path":"components/typography.html","anchor":"typography-display","via":"file","edition":"dist/agent-context","width":360,"recipe":"baseline","selector":"h3.headline, h4, h5","animations":3,"mode":"replay"}
+{"id":"core.typography.code","family":"component","path":"components/typography.html","anchor":"code","via":"file","edition":"dist/agent-context","width":360,"recipe":"edge","selector":"pre.well","animations":1,"mode":"replay"}
+{"id":"core.layout.stack","family":"component","path":"components/layout.html","anchor":"stack","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":".stack.well","animations":1,"mode":"replay"}
+{"id":"core.layout.inline","family":"component","path":"components/layout.html","anchor":"inline","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":".inline.well","animations":1,"mode":"replay"}
+{"id":"core.layout.grid","family":"component","path":"components/layout.html","anchor":"grid","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":".grid article","animations":3,"mode":"replay"}
+{"id":"core.layout.container","family":"component","path":"components/layout.html","anchor":"container","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":".reading-column","animations":1,"mode":"replay"}
+{"id":"core.layout.split","family":"component","path":"components/layout.html","anchor":"split","via":"file","edition":"dist/agent-context","width":360,"recipe":"corners","selector":"article.well, aside.well","animations":4,"mode":"replay"}
+{"id":"core.utilities.icon","family":"component","path":"components/utilities.html","anchor":"icon","via":"file","edition":"dist/agent-context","width":360,"recipe":"baseline","selector":".icon-comparison p span","animations":2,"mode":"replay"}
+{"id":"core.utilities.divider","family":"component","path":"components/utilities.html","anchor":"divider","via":"file","edition":"dist/agent-context","width":360,"recipe":"edge","selector":"hr","animations":1,"mode":"replay"}
+{"id":"core.utilities.visually-hidden","family":"component","path":"components/utilities.html","anchor":"visually-hidden","via":"file","edition":"dist/agent-context","width":360,"recipe":"readout","selector":"li a","animations":2,"mode":"replay"}
+{"id":"core.content.avatar","family":"component","path":"components/content.html","anchor":"avatar","via":"file","edition":"dist/agent-context","width":360,"recipe":"corners","selector":".people li","animations":4,"mode":"replay"}
+{"id":"core.content.content-header","family":"component","path":"components/content.html","anchor":"content-header","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"header.heading-tools","animations":1,"mode":"replay"}
+{"id":"core.workspace.application-shell","family":"component","path":"components/application-shell.html","anchor":"application-shell","via":"file","edition":"dist/agent-context","width":360,"recipe":"rail","selector":"nav, #shell-inbox, #shell-notes","animations":3,"mode":"replay"}
+{"id":"KP-001","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-001","via":"file","edition":"dist/agent-context","width":360,"recipe":"scope","selector":"#guide-access-state","animations":1,"mode":"replay"}
+{"id":"KP-002","family":"core","path":"patterns/examples/identity-onboarding.html","anchor":"kp-002","via":"file","edition":"dist/agent-context","width":360,"recipe":"evidence","selector":"#first-reading","animations":1,"mode":"replay"}
+{"id":"KP-003","family":"core","path":"patterns/examples/search-discovery.html","anchor":"stations","via":"file","edition":"dist/agent-context","width":360,"recipe":"count","selector":"#route-count","animations":1,"mode":"replay"}
+{"id":"KP-004","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-004","via":"file","edition":"dist/agent-context","width":360,"recipe":"scope","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-005","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-005","via":"file","edition":"dist/agent-context","width":360,"recipe":"boundary","selector":"dl.well","animations":1,"mode":"replay"}
+{"id":"KP-006","family":"core","path":"patterns/examples/creation-editing.html","anchor":"kp-006","via":"file","edition":"dist/agent-context","width":360,"recipe":"evidence","selector":".study--aside ol li:first-child, #saved","animations":2,"mode":"replay"}
+{"id":"KP-007","family":"core","path":"patterns/examples/resource-management.html","anchor":"kp-007","via":"file","edition":"dist/agent-context","width":360,"recipe":"route","selector":"#brief-count, li:not([hidden]) > [data-record-link][aria-current], #brief-prompt:not([hidden])","animations":2,"mode":"replay"}
+{"id":"KP-008","family":"core","path":"patterns/examples/dashboard-overview.html","anchor":"kp-008","via":"file","edition":"dist/agent-context","width":360,"recipe":"count","selector":"#desk-readings","animations":1,"mode":"replay"}
+{"id":"KP-009","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-009","via":"file","edition":"dist/agent-context","width":360,"recipe":"scope","selector":"#saved-draft, #draft-location","animations":2,"mode":"replay"}
+{"id":"KP-011","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-011","via":"file","edition":"dist/agent-context","width":360,"recipe":"evidence","selector":"article.well h3, #draft-feedback","animations":2,"mode":"replay"}
+{"id":"KP-012","family":"core","path":"patterns/examples/trust-recovery.html","anchor":"kp-012","via":"file","edition":"dist/agent-context","width":360,"recipe":"scope","selector":"dl.well, #reviewer-preview","animations":2,"mode":"replay"}
+{"id":"KP-010","family":"core","path":"patterns/examples/settings-preferences.html","anchor":"kp-010","via":"file","edition":"dist/agent-context","width":360,"recipe":"evidence","selector":"#digest-preview, #digest-saved","animations":2,"mode":"replay"}
+{"id":"core.typography.heading","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KP-003","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"B02","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KDPV-02","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KIAP-10","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KSS-02","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Beacon","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Ridge","width":360,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"core.typography.heading","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KP-003","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"B02","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KDPV-02","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KIAP-10","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KSS-02","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Beacon","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Ridge","width":768,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"core.typography.heading","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KP-003","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"B02","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KDPV-02","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KIAP-10","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"KSS-02","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Beacon","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"Ridge","width":1440,"via":"http","mode":"trusted Tab/Enter/mouse/Space/Escape, restart, natural finish"}
+{"id":"core.typography.heading","width":360,"via":"http","mode":"script disabled"}
+{"id":"KP-003","width":360,"via":"http","mode":"script disabled"}
+{"id":"B02","width":360,"via":"http","mode":"script disabled"}
+{"id":"KDPV-02","width":360,"via":"http","mode":"script disabled"}
+{"id":"KIAP-10","width":360,"via":"http","mode":"script disabled"}
+{"id":"KSS-02","width":360,"via":"http","mode":"script disabled"}
+{"id":"Beacon","width":360,"via":"http","mode":"script disabled"}
+{"id":"Ridge","width":360,"via":"http","mode":"script disabled"}

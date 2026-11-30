@@ -1,0 +1,61 @@
+{
+  "id": "browser.catalog-motion",
+  "check": "Catalog replay, static highlight, and native input",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools Protocol",
+    "version": "1.3"
+  },
+  "environment": {
+    "os": "win32 10.0.26300",
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": "360, 768, 1440 × 900 CSS px; DPR 1",
+    "appearance": "Specimen defaults and forced colors",
+    "density": "standard"
+  },
+  "target": "108 canonical catalog owners and both offline editions",
+  "command": "node tools/tests/catalog_motion_browser.mjs \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" \"C:\\Users\\angua\\AppData\\Local\\Temp\\opencode\\kdl-catalog-motion-clean-489c29c\\validation\\evidence\\catalog-motion\\run-02\"",
+  "artifacts": [
+    "validation/evidence/catalog-motion/run-02/per-id.jsonl",
+    "validation/evidence/catalog-motion/run-02/KP-003-360-mid.png",
+    "validation/evidence/catalog-motion/run-02/B02-768-mid.png",
+    "validation/evidence/catalog-motion/run-02/Ridge-1440-mid.png",
+    "validation/evidence/catalog-motion/run-02/core.typography.heading-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/core.typography.heading-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/core.typography.heading-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/KP-003-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/KP-003-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/KP-003-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/B02-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/B02-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/B02-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/KDPV-02-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/KDPV-02-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/KDPV-02-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/KIAP-10-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/KIAP-10-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/KIAP-10-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/KSS-02-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/KSS-02-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/KSS-02-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/Beacon-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/Beacon-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/Beacon-subject-62.png",
+    "validation/evidence/catalog-motion/run-02/Ridge-subject-0.png",
+    "validation/evidence/catalog-motion/run-02/Ridge-subject-16.png",
+    "validation/evidence/catalog-motion/run-02/Ridge-subject-62.png"
+  ],
+  "findings": [
+    "108 file replays; 108 reduced-motion and 108 forced-colors static highlights over loopback HTTP.",
+    "62 Product Kit and 60 Agent Context replays over file URLs.",
+    "Trusted Tab, Enter, Space, Escape and mouse input, restart and natural finish on eight specimens at three widths.",
+    "Eight script-disabled baselines; live reduced and forced preferences, interruption and page lifecycle cleanup.",
+    "Eight sets of three raw subject crops changed while the cue advanced; no console errors or nonlocal page requests.",
+    "Elapsed 85.15 seconds."
+  ],
+  "limitations": [
+    "Chrome only. No manual assistive-technology, visual-approval or signature-recognition attestation."
+  ],
+  "timestamp": "2026-11-30T10:28:14.348Z"
+}

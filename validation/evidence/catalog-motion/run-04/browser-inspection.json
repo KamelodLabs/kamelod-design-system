@@ -1,0 +1,51 @@
+{
+  "id": "browser.catalog-motion",
+  "check": "Specimen state transitions, study anchors, keyboard, no-JS, theme and density",
+  "result": "Passed",
+  "method": "automated-browser",
+  "tool": {
+    "name": "Chrome DevTools Protocol",
+    "version": "1.3"
+  },
+  "environment": {
+    "os": "win32 10.0.26300",
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": "360, 768 × 900 CSS px; DPR 1",
+    "appearance": "Specimen defaults, dark, amoled, forced colors",
+    "density": "standard, compact, comfortable"
+  },
+  "target": "108 canonical catalog owners, both offline editions and 16 blueprint/extension pages",
+  "command": "node tools/tests/catalog_motion_browser.mjs \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" \"C:\\code\\kamelod-design-system-2.0.0-dev.1\\kamelod-design-system\\validation\\evidence\\catalog-motion\\run-04\"",
+  "artifacts": [
+    "validation/evidence/catalog-motion/run-04/per-id.jsonl",
+    "validation/evidence/catalog-motion/run-04/KP-003-360-state.png",
+    "validation/evidence/catalog-motion/run-04/B06-768-state.png",
+    "validation/evidence/catalog-motion/run-04/dialog-360-open.png",
+    "validation/evidence/catalog-motion/run-04/spinner-360-loading.png",
+    "validation/evidence/catalog-motion/run-04/KSS-02-768-study.png",
+    "validation/evidence/catalog-motion/run-04/typography-768-study.png",
+    "validation/evidence/catalog-motion/run-04/dialog-close-360-open.png",
+    "validation/evidence/catalog-motion/run-04/dialog-close-360-closing.png",
+    "validation/evidence/catalog-motion/run-04/popover-close-360-open.png",
+    "validation/evidence/catalog-motion/run-04/popover-close-360-closing.png",
+    "validation/evidence/catalog-motion/run-04/dialog-close-1440-open.png",
+    "validation/evidence/catalog-motion/run-04/dialog-close-1440-closing.png",
+    "validation/evidence/catalog-motion/run-04/popover-close-1440-open.png",
+    "validation/evidence/catalog-motion/run-04/popover-close-1440-closing.png",
+    "validation/evidence/catalog-motion/run-04/B06-768-dark-compact.png",
+    "validation/evidence/catalog-motion/run-04/KDPV-768-amoled.png"
+  ],
+  "findings": [
+    "108 catalog controls exercised: interactive specimens changed their own state; static references and signatures used a catalog-only study.",
+    "108 reduced-motion and 108 forced-colors passes kept the product state change or the static study visible.",
+    "62 Product Kit and 60 Agent Context controls exercised over file URLs.",
+    "Trusted Tab/Enter/Escape keyboard activation, no-JS static values, and light/dark/amoled plus standard/compact/comfortable themes on 16 pages.",
+    "Dialog and popover open/close frames differ at 360 and 1440; reduced and forced modes close immediately.",
+    "Evidence frames show changed counts, cart results, an open dialog, a running spinner, signature geometry and themed pages; no console errors or nonlocal requests.",
+    "Elapsed 109.33 seconds."
+  ],
+  "limitations": [
+    "Chrome only. No manual assistive-technology, visual-approval or signature-recognition attestation."
+  ],
+  "timestamp": "2026-11-30T13:50:44.040Z"
+}
