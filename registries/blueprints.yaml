@@ -34,33 +34,40 @@ blueprints:
   contract: blueprints/specifications/b06.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/commerce-platform.html
 - id: B07
   name: Content & Publishing
   contract: blueprints/specifications/b07.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/content-publishing.html
 - id: B08
   name: Developer Platform
   contract: blueprints/specifications/b08.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/developer-platform.html
 - id: B09
   name: Financial Experience
   contract: blueprints/specifications/b09.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/financial-experience.html
 - id: B10
   name: Health & Wellness Experience
   contract: blueprints/specifications/b10.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/health-wellness.html
 - id: B11
   name: Learning Experience
   contract: blueprints/specifications/b11.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/learning-experience.html
 - id: B12
   name: Service & Automation Platform
   contract: blueprints/specifications/b12.yaml
   availability: available
   maturity: candidate
+  specimen: blueprints/examples/service-automation.html

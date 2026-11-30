@@ -1,19 +1,47 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shift handoff · Enterprise Operations · KDL</title><link rel="stylesheet" href="../../examples/shared/reference.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="page-header"><span class="brand">KAMELOD / B03</span><a href="../../examples/index.html#gallery-4">Gallery</a></header>
-<main id="main"><h1>Shift handoff</h1><p>Enterprise Operations · Local shift ledger</p><section class="specimen"><h2>Receiving desk</h2><p>Transfer the open intake to the incoming shift. The current assignment stays in place until you permit the change.</p>
-<table><caption>Open assignment</caption><thead><tr><th scope="col">Station</th><th scope="col">Shift owner</th></tr></thead><tbody><tr><th scope="row">North pier</th><td id="owner">Day desk</td></tr></tbody></table>
-<button id="start">Prepare handoff</button><form id="handoff" hidden><h3>Transfer North pier</h3><label>Incoming shift owner <input id="incoming" name="owner" required pattern=".*\S.*" title="Enter a shift owner, not just spaces." maxlength="64"></label><p>Permit replaces the owner in this local ledger. Deny keeps the existing assignment.</p><button>Permit transfer</button> <button type="button" id="deny">Deny transfer</button></form><p role="status" id="receipt"></p></section></main>
-<script>
-const editor = document.querySelector('#handoff'), trigger = document.querySelector('#start'), incoming = editor.elements.owner;
-trigger.onclick = () => { trigger.hidden = true; editor.hidden = false; incoming.focus(); };
-function finish(message) {
-  editor.reset(); editor.hidden = true; trigger.hidden = false; trigger.focus();
-  document.querySelector('#receipt').textContent = message;
-}
-editor.onsubmit = event => {
-  event.preventDefault(); const next = incoming.value.trim();
-  document.querySelector('#owner').textContent = next;
-  finish(`North pier transferred to ${next}.`);
-};
-document.querySelector('#deny').onclick = () => finish('Transfer denied. The assignment is unchanged.');
-</script></body></html>
+<!doctype html>
+<html lang="en" data-theme="light" data-density="standard">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shift handoff · Enterprise Operations · KDL</title>
+  <link rel="stylesheet" href="../../examples/shared/reference.css">
+  <script defer src="../../examples/shared/catalog-motion.js" data-kdl-motion="B03 | b03 | revision-checked-handoff | blueprint | boundary | #ledger thead | Handoff ledger keys | The station, owner and revision identify the record that must be reviewed before transfer."></script>
+  <style>#ledger { table-layout: fixed; } #ledger th, #ledger td { overflow-wrap: anywhere; }</style>
+  <script defer src="../../examples/shared/reference.js"></script>
+  <script defer src="handoff.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="page-header"><span class="brand">KAMELOD / B03</span><a href="../../examples/index.html#gallery-4">Gallery</a>
+  <div class="controls"><label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label><label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label></div>
+</header>
+<main id="main"><h1>Shift handoff</h1>
+  <p class="notice">Local fixture · No outside writes. Completed transfers and their receipts are kept in this browser tab across reloads.</p>
+  <div id="b03" data-study="B03" data-fixture="revision-checked-handoff" data-kdl-trigger="#start" class="study study--rail">
+  <aside><nav data-region="navigation" aria-label="Handoff destinations"><p><a id="station-find" href="../../patterns/examples/search-discovery.html#stations" referrerpolicy="same-origin">Find a station brief</a></p><p><a href="#ledger">Jump to shift ledger</a></p></nav><section data-region="context"><h2>Decision order</h2><ol><li>Match the station and current owner in the ledger.</li><li>Review the proposed owner against the current revision.</li><li>Read back the receipt for that work item.</li></ol></section></aside>
+  <section class="specimen" id="receiving"><h2>Receiving desk</h2>
+    <p>Review the current and proposed owner before permitting a transfer. Denying leaves the ledger unchanged.</p>
+    <div class="sample">
+      <table id="ledger" data-region="tables"><caption>Shift ledger</caption><thead><tr><th scope="col">Station / work</th><th scope="col">Owner</th><th scope="col">Revision</th></tr></thead><tbody>
+        <tr data-work="NP-04"><th scope="row">North pier<br>NP-04</th><td>Day desk</td><td>1</td></tr>
+        <tr data-work="EI-12"><th scope="row">East inlet<br>EI-12</th><td>Intake desk</td><td>1</td></tr>
+      </tbody></table>
+      <p role="status" id="handoff-status"></p>
+      <section class="stack" id="workbench" data-region="tasks" aria-label="Prepare a transfer" hidden>
+        <label for="work">Work item</label><select id="work"><option value="NP-04">NP-04 · North pier</option><option value="EI-12">EI-12 · East inlet</option></select>
+        <form id="handoff" class="stack" novalidate>
+          <label for="incoming">Incoming shift owner</label>
+          <input id="incoming" name="owner" required maxlength="64" autocomplete="off" aria-describedby="handoff-status">
+          <div class="inline"><button class="primary" id="start">Review transfer</button><button type="button" id="desk-edit">Record desk check</button></div>
+          <small>Recording a desk check advances the current revision without changing the owner. A pending review must then be checked again.</small>
+        </form>
+        <fieldset id="transfer-review" hidden><legend>Review owner change</legend>
+          <p id="transfer-diff"></p>
+          <div class="inline"><button type="button" class="primary" id="permit">Permit transfer</button><button type="button" id="deny">Deny transfer</button></div>
+        </fieldset>
+        <section id="receipt" aria-labelledby="receipt-heading" hidden><h3 id="receipt-heading" tabindex="-1">Verified receipt</h3><p id="receipt-body"></p></section>
+      </section>
+      <noscript><p>The starting ledger is shown here. Transfers require JavaScript and browser session storage.</p></noscript>
+    </div>
+  </section>
+  </div>
+  <p><a id="station-return" href="../../patterns/examples/search-discovery.html#stations" referrerpolicy="same-origin" hidden>Return to station brief</a></p>
+</main></body></html>
