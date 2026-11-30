@@ -1,0 +1,38 @@
+/* Optional cues for the registered Button and Switch specimens. */
+.specimen .tactile-press, .specimen .tactile-switch { touch-action: manipulation; }
+.specimen .tactile-switch { position: relative; align-self: start; cursor: pointer; }
+.tactile-switch input.visually-hidden { inline-size: 1px; block-size: 1px; }
+.tactile-switch .switch-track {
+  display: flex;
+  align-items: center;
+  flex: none;
+  inline-size: 2.75rem;
+  block-size: 1.5rem;
+  padding-inline: .1875rem;
+  border: 1px solid var(--ink);
+  border-radius: 1rem;
+}
+.tactile-switch .switch-track::before {
+  content: "";
+  inline-size: 1rem;
+  block-size: 1rem;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.tactile-switch input:checked + .switch-track { background: var(--action); }
+.tactile-switch input:checked + .switch-track::before { background: var(--on-action); transform: translateX(1.25rem); }
+.tactile-switch:dir(rtl) input:checked + .switch-track::before { transform: translateX(-1.25rem); }
+.tactile-switch input:focus-visible + .switch-track { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .specimen .tactile-press { transition: transform var(--kdl-semantic-motion-press) var(--kdl-primitive-easing-enter); }
+  .specimen .tactile-press:active:enabled { transform: scale(.98); }
+  .tactile-switch .switch-track::before { transition: transform var(--kdl-semantic-motion-state) var(--kdl-primitive-easing-enter); }
+}
+@media (forced-colors: active) {
+  .tactile-switch .switch-track { forced-color-adjust: none; border-color: ButtonText; background: ButtonFace; }
+  .tactile-switch .switch-track::before { background: ButtonText; }
+  .tactile-switch input:checked + .switch-track { background: Highlight; border-color: Highlight; }
+  .tactile-switch input:checked + .switch-track::before { background: HighlightText; }
+  .tactile-switch input:focus-visible + .switch-track { outline-color: Highlight; }
+}
