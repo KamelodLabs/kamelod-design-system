@@ -1,0 +1,106 @@
+.ridge-page h1 { margin-block: .15em .2em; font-size: clamp(2.25rem, 6vw, 4.5rem); }
+.ridge-page .page-header { padding-block: .875rem; }
+.ridge-page .page-header a { display: inline-flex; align-items: center; }
+.ridge-page :is(.page-header a, select, button) { min-block-size: max(44px, var(--control)); touch-action: manipulation; }
+.ridge-label { color: var(--secondary); font: .8125rem/1.5 var(--kdl-identity-font-technical); letter-spacing: .06em; text-transform: uppercase; }
+.ridge-page main > .ridge-label { margin: 0; }
+.ridge-intro { max-inline-size: 61ch; margin: 0 0 1.5rem; }
+.ridge-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  background: var(--surface);
+  border: 1px solid var(--decorative);
+  border-radius: var(--kdl-semantic-radius-container);
+  --ridge-steel: color-mix(in srgb, var(--surface) 68%, var(--secondary));
+  --ridge-edge: color-mix(in srgb, var(--ink) 53%, var(--surface));
+}
+.ridge-plate, .ridge-console { padding: max(var(--inset), clamp(.875rem, 2.65vw, 1.75rem)); }
+.ridge-plate {
+  margin: 0;
+  border-inline-end: 1px solid var(--decorative);
+  border-start-start-radius: inherit;
+  border-end-start-radius: inherit;
+  background: color-mix(in srgb, var(--canvas) 94%, var(--focus));
+  display: grid;
+  align-content: center;
+  gap: .75rem;
+}
+.ridge-plate figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+.ridge-stage { touch-action: pan-y pinch-zoom; }
+.ridge-stage svg { display: block; inline-size: 100%; block-size: auto; }
+.ridge-stage [data-pane] { user-select: none; }
+.ridge-console h2, .ridge-readout h3 { margin: 0; }
+.ridge-settings { margin-block-start: 1rem; }
+.ridge-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ridge-actions button { min-inline-size: 44px; }
+.ridge-actions button[aria-disabled="true"] { cursor: default; }
+.ridge-actions button:not(.primary):not([aria-disabled="true"]):hover { border-color: var(--focus); }
+.ridge-static { display: flex; align-items: center; gap: .5rem; min-block-size: 44px; inline-size: fit-content; margin-block-start: .5rem; touch-action: manipulation; }
+.ridge-static input { accent-color: var(--action); inline-size: 1.125rem; block-size: 1.125rem; margin: 0; }
+.ridge-readout { margin-block-start: 1.25rem; padding-block-start: .875rem; border-block-start: 1px solid var(--decorative); }
+.ridge-readout p { margin: .5rem 0 0; padding-inline-start: .75rem; border-inline-start: 3px solid var(--focus); }
+.ridge-caption, .ridge-notes, .ridge-gesture, #ridge-motion-note { color: var(--secondary); font-size: .875rem; }
+.ridge-caption { margin: 0; }
+#ridge-motion-note { margin: 0 0 1rem; }
+.ridge-gesture { margin: .625rem 0 0; }
+
+.ridge-outline { stroke: var(--ridge-edge); stroke-width: 1; }
+.ridge-shadow-ink { stop-color: var(--ink); }
+.ridge-top { fill: color-mix(in srgb, var(--surface) 81%, var(--focus)); }
+.ridge-face { fill: var(--ridge-steel); }
+.ridge-bed { fill: color-mix(in srgb, var(--canvas) 82%, var(--secondary)); }
+.ridge-side { fill: color-mix(in srgb, var(--surface) 46%, var(--secondary)); }
+.ridge-well, .ridge-witness { fill: color-mix(in srgb, var(--surface) 27%, var(--border)); }
+.ridge-seam { fill: none; }
+.ridge-engraving { font: 8px var(--kdl-identity-font-technical); fill: var(--ink); stroke: none; }
+.ridge-sky-top { stop-color: color-mix(in srgb, var(--surface) 81%, var(--focus)); }
+.ridge-sky-bottom { stop-color: color-mix(in srgb, var(--surface) 55%, var(--focus)); }
+.ridge-far { fill: color-mix(in srgb, var(--surface) 62%, var(--focus)); }
+.ridge-fold { fill: color-mix(in srgb, var(--surface) 48%, var(--secondary)); }
+.ridge-mid { fill: color-mix(in srgb, var(--surface) 49%, var(--focus)); }
+.ridge-near { fill: color-mix(in srgb, var(--canvas) 56%, var(--ink)); }
+.ridge-lamp { fill: var(--kdl-semantic-color-feedback-warning-foreground); }
+.ridge-glass-ink { stop-color: color-mix(in srgb, var(--surface) 80%, var(--secondary)); }
+.ridge-blade { fill: var(--surface); }
+.ridge-slide { transform-box: fill-box; }
+.ridge-panel[data-left="clear"] [data-slide="left"] { transform: translateX(-165px); }
+.ridge-panel[data-right="clear"] [data-slide="right"] { transform: translateX(165px); }
+.ridge-panel[data-left="clear"] [data-witness="left"],
+.ridge-panel[data-right="clear"] [data-witness="right"] { fill: var(--focus); }
+.ridge-weather { opacity: 0; }
+.ridge-cloud { fill: color-mix(in srgb, var(--surface) 76%, var(--ink)); transform-box: fill-box; }
+.ridge-rain { transform-box: fill-box; }
+.ridge-rain-ink { fill: color-mix(in srgb, var(--surface) 65%, var(--focus)); opacity: .8; }
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .ridge-panel:not([data-static-view]) .ridge-slide {
+    transition: transform var(--kdl-semantic-motion-complex) cubic-bezier(.3, 0, .18, 1);
+  }
+  /* The paused state keeps the same animations and playhead, including during the fade-in. */
+  .ridge-panel:not([data-static-view]):is([data-ambience="playing"], [data-ambience="paused"]) .ridge-weather {
+    animation: ridge-weather-in var(--kdl-semantic-motion-narrative) ease-out both;
+  }
+  .ridge-panel:not([data-static-view]):is([data-ambience="playing"], [data-ambience="paused"]) .ridge-cloud {
+    animation: ridge-drift 9s ease-in-out infinite alternate;
+  }
+  .ridge-panel:not([data-static-view]):is([data-ambience="playing"], [data-ambience="paused"]) .ridge-rain {
+    animation: ridge-rain var(--kdl-semantic-motion-narrative) linear infinite;
+  }
+  .ridge-panel:not([data-static-view])[data-ambience="paused"] :is(.ridge-weather, .ridge-cloud, .ridge-rain) {
+    animation-play-state: paused;
+  }
+}
+@keyframes ridge-weather-in { to { opacity: .72; } }
+@keyframes ridge-drift { from { transform: translateX(-14px); } to { transform: translateX(36px); } }
+@keyframes ridge-rain { to { transform: translateY(48px); } }
+
+@media (max-width: 47rem) {
+  .ridge-panel { grid-template-columns: minmax(0, 1fr); }
+  .ridge-plate { border-inline-end: 0; border-block-end: 1px solid var(--decorative); border-start-end-radius: inherit; border-end-start-radius: 0; }
+}
+@media (forced-colors: active) {
+  .ridge-panel { grid-template-columns: minmax(0, 1fr); }
+  .ridge-plate, .ridge-settings .ridge-gesture { display: none; }
+  .ridge-panel, .ridge-readout, .ridge-readout p { border-color: CanvasText; }
+  .ridge-page .primary { border-color: ButtonText; }
+  .ridge-page :focus-visible { outline-color: Highlight; }
+}

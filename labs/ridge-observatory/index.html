@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-density="standard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An opt-in KDL motion lab with a fictional ridge viewer and two independently cleared panes.">
+  <title>Ridge Observatory · KDL 2.0</title>
+  <link rel="stylesheet" href="../../examples/shared/reference.css">
+  <link rel="stylesheet" href="ridge.css">
+  <script defer src="../../examples/shared/catalog-motion.js" data-kdl-motion="Ridge | ridge-observatory | independent-optical-panes | applied | optics | #ridge-left-readback, #ridge-right-readback | Optical pane readbacks | The left and right readouts reflect their own panes. This control starts the opt-in ambience; it does not change a pane."></script>
+  <script defer src="../../examples/shared/reference.js"></script>
+  <script defer src="ridge.js"></script>
+</head>
+<body class="ridge-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page-header">
+    <span class="brand">KAMELOD / KDL 2.0</span>
+    <a href="../../examples/index.html">Gallery</a>
+    <div class="controls" hidden>
+      <label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label>
+      <label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label>
+    </div>
+  </header>
+  <main id="main">
+    <p class="ridge-label">Opt-in motion lab / Field optics</p>
+    <h1>Ridge Observatory</h1>
+    <p class="ridge-intro">Clear either pane of a split ridge viewer. The scene starts still; start ambience to see cloud and rain move behind the glass.</p>
+    <section class="ridge-panel" aria-labelledby="ridge-console" data-ambience="still" data-left="veiled" data-right="veiled">
+      <figure class="ridge-plate">
+        <figcaption class="ridge-label"><span>Fig. 02</span><span>Split-pane ridge viewer</span></figcaption>
+        <!-- Figure tier · Original AI-assisted KDL illustration, repository license, candidate.
+             Concept: two independently guided wipers push the veil outward to their parking pockets,
+             exposing the same still ridgeline or the opted-in cloud and rain behind the glass.
+             Parts: two feet, four level pads, deck and four bolts, drawer fascia and handle assembly;
+             two saddles and four bolts, two uprights, two braces, two joining pads; hood, brow, two cheeks,
+             vent plate and six slots; optical back, recess walls, two panes, upper/lower guides, two side
+             pockets, center mullion, four guide retainers, four bezel screws, two blades with shoes and
+             grip ribs, two park witness marks; plus the separate ridge and distant lamp in the back plane. -->
+        <div class="ridge-stage">
+          <svg viewBox="0 0 560 360" role="img" aria-labelledby="ridge-title ridge-desc" focusable="false" stroke-linejoin="round">
+            <title id="ridge-title">Split-pane ridge viewer on a bolted bench</title>
+            <desc id="ridge-desc">Two wipers slide away from the center to reveal a distant ridge and small beacon through recessed glass.</desc>
+            <defs>
+              <radialGradient id="ridge-shadow"><stop class="ridge-shadow-ink"/><stop class="ridge-shadow-ink" offset="1" stop-opacity="0"/></radialGradient>
+              <linearGradient id="ridge-sky" x2="0" y2="1">
+                <stop class="ridge-sky-top"/><stop class="ridge-sky-bottom" offset="1"/>
+              </linearGradient>
+              <linearGradient id="ridge-fog" x2="0" y2="1">
+                <stop class="ridge-glass-ink" stop-opacity=".77"/><stop class="ridge-glass-ink" offset=".55" stop-opacity=".35"/>
+                <stop class="ridge-glass-ink" offset="1" stop-opacity=".82"/>
+              </linearGradient>
+              <clipPath id="ridge-aperture"><rect x="107" y="83" width="346" height="138"/></clipPath>
+              <clipPath id="ridge-back"><rect x="112" y="79" width="346" height="138"/></clipPath>
+              <pattern id="ridge-rain" width="28" height="48" patternUnits="userSpaceOnUse">
+                <path class="ridge-rain-ink" d="M4 1l-2 9h1l2-9z M23 22l-3 13h1l3-13z M12 40l-1 5h1l1-5z"/>
+              </pattern>
+              <g id="ridge-bolt" class="ridge-outline"><path class="ridge-side" d="M-4-3h8v6h-8z"/><path class="ridge-top" d="M-2-1h4v2h-4z"/></g>
+              <g id="ridge-slot"><path class="ridge-well" d="M0 0h13v4H0z"/><path class="ridge-top" d="M1 3h11v1H1z"/></g>
+            </defs>
+            <ellipse fill="url(#ridge-shadow)" opacity=".23" cx="282" cy="326" rx="243" ry="28"/>
+            <!-- Floor pads, skids, deck and tool drawer sit behind the viewer supports. -->
+            <g class="ridge-outline">
+              <path class="ridge-well" d="M92 319h41v14H92z M412 319h41v14h-41z M130 300h27v13h-27z M450 300h27v13h-27z"/>
+              <path class="ridge-side" d="M97 307h31v12H97z M417 307h31v12h-31z"/>
+              <path class="ridge-top" d="M65 288l40-20h421l-40 20z"/>
+              <path class="ridge-side" d="M486 288l40-20v21l-40 21z"/>
+              <path class="ridge-bed iso-edge" d="M65 288h421v22H65z"/>
+              <path class="ridge-seam iso-line" d="M65 294h421l40-20"/>
+              <path class="ridge-side" d="M190 296h162v11H190z"/>
+              <path class="ridge-well" d="M238 298h66v6h-66z"/>
+              <path class="ridge-top" d="M241 299h6v6h-6z M295 299h6v6h-6z M246 300h50v4h-50z"/>
+              <use href="#ridge-bolt" x="83" y="284"/><use href="#ridge-bolt" x="472" y="284"/>
+              <use href="#ridge-bolt" x="112" y="273"/><use href="#ridge-bolt" x="503" y="273"/>
+              <!-- Each upright lands on a saddle, braced on the deck and shimmed under the case. -->
+              <path class="ridge-side" d="M113 282l18-9h74l-18 9v5h-74z M355 282l18-9h74l-18 9v5h-74z"/>
+              <path class="ridge-top" d="M113 282l18-9h74l-18 9z M355 282l18-9h74l-18 9z"/>
+              <use href="#ridge-bolt" x="124" y="281"/><use href="#ridge-bolt" x="179" y="281"/>
+              <use href="#ridge-bolt" x="367" y="281"/><use href="#ridge-bolt" x="421" y="281"/>
+              <path class="ridge-side" d="M126 278l16-25v25z M384 278v-24l23 24z M173 252l15-8v27l-15 8z M384 252l15-8v27l-15 8z"/>
+              <path class="ridge-face" d="M142 244h31v35h-31z M353 252h31v27h-31z"/>
+              <path class="ridge-top" d="M135 241h45v9h-45z M346 251h45v8h-45z"/>
+              <!-- The face has a slight rake. Glass, tracks and moving blades share its axes. -->
+              <g transform="matrix(1 .05 0 1 0 0)">
+                <path class="ridge-side" d="M480 58l35-19v175l-35 30z"/>
+                <path class="ridge-top" d="M80 58l35-19h400l-35 19z"/>
+                <path class="ridge-face iso-edge" d="M80 58h400v186H80z"/>
+                <path class="ridge-top" d="M75 56h410v12H75z"/>
+                <path class="ridge-side" d="M75 68h12v157H75z M469 68h16v157h-16z"/>
+                <path class="ridge-seam iso-line" d="M80 234h400l35-30"/>
+                <path class="ridge-top" d="M231 227h98v13h-98z"/>
+                <text class="ridge-engraving" x="280" y="236" text-anchor="middle">RIDGE OPTICS</text>
+                <use href="#ridge-slot" x="133" y="230"/><use href="#ridge-slot" x="148" y="230"/><use href="#ridge-slot" x="163" y="230"/>
+                <use href="#ridge-slot" x="383" y="230"/><use href="#ridge-slot" x="398" y="230"/><use href="#ridge-slot" x="413" y="230"/>
+                <use href="#ridge-bolt" x="95" y="75"/><use href="#ridge-bolt" x="465" y="75"/>
+                <use href="#ridge-bolt" x="95" y="226"/><use href="#ridge-bolt" x="465" y="226"/>
+                <rect class="ridge-well" x="106" y="82" width="348" height="140"/>
+                <g clip-path="url(#ridge-aperture)" stroke="none">
+                  <!-- Recess: (+5,-4) back plane clipped by both back outline and front opening. -->
+                  <path class="ridge-side" d="M107 83l5-4v138l-5 4z"/>
+                  <path class="ridge-top" d="M107 221l5-4h346l-5 4z"/>
+                  <g clip-path="url(#ridge-back)">
+                    <rect x="112" y="79" width="346" height="138" fill="url(#ridge-sky)"/>
+                    <path class="ridge-far" d="M112 154l42-19 16 7 29-24 28 18 18-5 40 21 35-18 15 2 30-19 33 17 14-1 46 23v66H112z"/>
+                    <path class="ridge-fold" d="M199 118l28 18 18-5 40 21-33-5-15 5-18-12-9 1z M365 117l33 17 14-1 46 23-57-14-13 3z"/>
+                    <path class="ridge-mid" d="M112 169l33-9 29 7 35-10 35 17 25-8 25 10 37-27 25-9 10 7 9-2 25 20 28 5 30-5v53H112z"/>
+                    <path class="ridge-near" d="M112 198l31-12 22-6 43 14 25-1 42 12 36-4 35 8 49-12 35-17 28-2v39H112z"/>
+                    <path class="ridge-fold" d="M112 204l31-13 22-6 43 13 25-2 42 13 36-4 35 7-35-5-38 7-43-11-22 4-44-14-21 6z"/>
+                    <path class="ridge-well" d="M351 140v-13h8v13l-3 2z"/>
+                    <path class="ridge-lamp" d="M351 125h8v4h-8z"/>
+                    <g class="ridge-weather">
+                      <g class="ridge-cloud"><path d="M65 116c56 1 66-19 122-16 31 1 48 9 74 9 23 0 42-7 73-7 40 0 62 18 101 16l52-3v10c-51 0-96 8-135 1-56-9-86 3-133 0-66-5-105 13-154 6z"/></g>
+                      <g class="ridge-rain"><rect x="74" y="30" width="418" height="210" fill="url(#ridge-rain)"/></g>
+                    </g>
+                  </g>
+                  <!-- Each veil follows its blade but cannot occlude the opposite pane. -->
+                  <clipPath id="ridge-left-pane"><rect x="107" y="83" width="169" height="138"/></clipPath>
+                  <clipPath id="ridge-right-pane"><rect x="284" y="83" width="169" height="138"/></clipPath>
+                  <g clip-path="url(#ridge-left-pane)"><g class="ridge-slide" data-slide="left"><rect x="107" y="83" width="165" height="138" fill="url(#ridge-fog)"/></g></g>
+                  <g clip-path="url(#ridge-right-pane)"><g class="ridge-slide" data-slide="right"><rect x="288" y="83" width="165" height="138" fill="url(#ridge-fog)"/></g></g>
+                </g>
+                <path class="ridge-side" d="M97 83h10v138H97z M453 83h10v138h-10z M276 83h8v138h-8z"/>
+                <path class="ridge-top" d="M97 78h366v5H97z M97 221h366v5H97z"/>
+                <path class="ridge-side" d="M101 76h13v7h-13z M446 76h13v7h-13z M101 221h13v7h-13z M446 221h13v7h-13z"/>
+                 <path class="ridge-well" d="M100 84h5v135h-5z M455 84h5v135h-5z"/>
+                 <path class="ridge-top" d="M100 84h5v5h-5z M455 84h5v5h-5z M100 214h5v5h-5z M455 214h5v5h-5z"/>
+                <g class="ridge-slide" data-slide="left">
+                  <path class="ridge-blade" data-blade="left" d="M266 83h9v138h-9z"/>
+                  <path class="ridge-top" d="M267 79h7v7h-7z M267 218h7v7h-7z M267 150h7v14h-7z"/>
+                  <path class="ridge-side" d="M267 154h7v2h-7z M267 158h7v2h-7z"/>
+                </g>
+                <g class="ridge-slide" data-slide="right">
+                  <path class="ridge-blade" data-blade="right" d="M285 83h9v138h-9z"/>
+                  <path class="ridge-top" d="M286 79h7v7h-7z M286 218h7v7h-7z M286 150h7v14h-7z"/>
+                  <path class="ridge-side" d="M286 154h7v2h-7z M286 158h7v2h-7z"/>
+                </g>
+                <path class="ridge-witness" data-witness="left" d="M97 70h10v4H97z"/>
+                <path class="ridge-witness" data-witness="right" d="M453 70h10v4h-10z"/>
+                <g fill="transparent" stroke="none">
+                  <rect data-pane="left" x="107" y="83" width="169" height="138"/>
+                  <rect data-pane="right" x="284" y="83" width="169" height="138"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <p class="ridge-caption">Each blade parks at its outer rail. The center divider keeps the two panes independent.</p>
+      </figure>
+      <div class="ridge-console">
+        <h2 id="ridge-console">Viewer controls</h2>
+        <div class="ridge-settings" hidden>
+          <div class="ridge-actions">
+            <!-- COMPONENT: button-primary -->
+            <button type="button" class="primary" data-ambience-toggle aria-describedby="ridge-motion-note">Start ambience</button>
+            <!-- END COMPONENT: button-primary -->
+            <button type="button" data-reset>Reset view</button>
+          </div>
+          <label class="ridge-static"><input type="checkbox" data-static aria-describedby="ridge-motion-note"> Static view</label>
+          <p id="ridge-motion-note">Ambience pauses when the viewer leaves the screen or the tab is hidden.</p>
+          <div class="ridge-actions" role="group" aria-label="Clear panes">
+            <button type="button" data-clear="left">Clear left pane</button>
+            <button type="button" data-clear="right">Clear right pane</button>
+          </div>
+          <p class="ridge-gesture" hidden>Or swipe horizontally on either pane to clear that pane.</p>
+        </div>
+        <div class="ridge-readout">
+          <h3>Readout</h3>
+          <p role="status" aria-atomic="true">Ambience off. Left pane: veiled. Right pane: veiled.</p>
+        </div>
+        <noscript><p>The viewer is shown at rest. Enable JavaScript to clear panes or start ambience.</p></noscript>
+      </div>
+    </section>
+    <section class="study specimen" id="ridge-observatory" data-study="Ridge" data-fixture="independent-optical-panes" data-kdl-trigger="[data-ambience-toggle]" aria-labelledby="ridge-key"><h2 id="ridge-key">Read the optical panes</h2><div class="study study--split"><article class="well"><h3>Left optical pane</h3><p id="ridge-left-readback">Veiled</p></article><article class="well"><h3>Right optical pane</h3><p id="ridge-right-readback">Veiled</p></article></div><p class="ridge-notes">An illustrated scene, with no live weather, audio or equipment connection. The pane readings are independent of ambience.</p></section>
+  </main>
+</body>
+</html>

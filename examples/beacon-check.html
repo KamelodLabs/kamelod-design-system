@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-density="standard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check two fictional station settings and verify your corrections in a local KDL specimen.">
+  <title>Beacon Check · KDL 2.0</title>
+  <link rel="stylesheet" href="shared/reference.css">
+  <link rel="stylesheet" href="beacon-check.css">
+  <script defer src="shared/catalog-motion.js" data-kdl-motion="Beacon | beacon-check | independent-blocker-readback | applied | power | #beacon-pack-readback, #beacon-feed-readback | Power and feed readbacks | Each readout describes its own part at the last check. This control runs the local check."></script>
+  <script defer src="shared/reference.js"></script>
+  <script defer src="beacon-check.js"></script>
+</head>
+<body class="beacon-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page-header">
+    <span class="brand">KAMELOD / KDL 2.0</span>
+    <a href="index.html">Gallery</a>
+    <div class="controls" hidden>
+      <label>Appearance<select id="appearance"><option>light</option><option>dark</option><option>amoled</option><option>system</option></select></label>
+      <label>Density<select id="density"><option>standard</option><option>compact</option><option>comfortable</option></select></label>
+    </div>
+  </header>
+  <main id="main">
+    <p class="beacon-label">Field exercise / Station 07</p>
+    <h1>Beacon Check</h1>
+    <p class="beacon-intro">Is this fictional ridge station ready to transmit? Check its power pack and antenna feed, then fix any blockers and check again.</p>
+    <div class="beacon-panel" data-state="idle">
+      <section class="beacon-console" aria-labelledby="station-settings">
+        <h2 id="station-settings">Station settings</h2>
+        <form hidden autocomplete="off">
+          <div class="beacon-fields">
+            <label for="power">Power pack</label>
+            <select id="power" name="power">
+              <option value="charged" selected>Charged</option>
+              <option value="depleted">Depleted</option>
+            </select>
+            <label for="antenna">Antenna feed</label>
+            <select id="antenna" name="antenna">
+              <option value="seated">Seated</option>
+              <option value="disconnected" selected>Disconnected</option>
+            </select>
+          </div>
+          <!-- COMPONENT: button-primary -->
+          <button class="primary" type="submit" disabled>Run readiness check</button>
+          <!-- END COMPONENT: button-primary -->
+          <div class="beacon-readout">
+            <h3>Readout</h3>
+            <div role="status" aria-atomic="true">
+              <strong id="beacon-summary">Not checked</strong>
+              <p id="beacon-detail">Run the check to verify the current settings.</p>
+            </div>
+          </div>
+        </form>
+        <noscript><p>Enable JavaScript and reopen this page to run the local check. Readiness requires a charged pack and a seated feed.</p></noscript>
+      </section>
+      <figure class="beacon-plate">
+        <figcaption class="beacon-label"><span>Fig. 01</span><span>Ridge survey beacon</span></figcaption>
+        <!-- Figure tier · Original AI-assisted KDL illustration, repository license, candidate.
+             Concept: diagnostic inlays lead from the pack to the feed and up the mast;
+             each failed part lights locally, and only a ready result reaches the crown.
+             Parts: two skids, four pads, bed, inset deck, four bed bolts; pack shoe, shell, lid,
+             flange, hatch, two hinges, catch keeper and handle, four screws, three charge windows;
+             cabinet shoe, shell, lid, panel, two latches, four screws, six vent slots, three indicators;
+             mast saddle, four bolts, two gussets, socket, ferrule, three post sections, two clamps,
+             two clamp pins, head boot, head body, two lens bezels, two panes, crown and fin. -->
+        <svg viewBox="0 0 480 350" aria-hidden="true" focusable="false" stroke-linejoin="round">
+          <defs>
+            <pattern id="beacon-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path class="beacon-map-grid" d="M24 0H0v24" fill="none"/>
+            </pattern>
+            <radialGradient id="beacon-shadow"><stop class="beacon-shadow-ink"/><stop class="beacon-shadow-ink" offset="1" stop-opacity="0"/></radialGradient>
+            <g id="beacon-bolt"><path class="beacon-side" d="M-3-2h6v5h-6z"/><path class="beacon-trim" d="M-2-1h4v1h-4z"/></g>
+            <g id="beacon-vent"><rect class="beacon-recess" width="14" height="7"/><rect class="beacon-trim" x="1" y="5" width="12" height="1"/></g>
+          </defs>
+          <path fill="url(#beacon-grid)" d="M12 10h456v330H12z"/>
+          <ellipse fill="url(#beacon-shadow)" cx="241" cy="324" rx="198" ry="25"/>
+          <g class="beacon-solid">
+            <!-- Oblique projection. The rear edge of the deck is (+36,-18) from its front. -->
+            <path class="beacon-recess" d="M93 312h34v14H93z M348 312h34v14h-34z M127 294h20v16h-20z M382 286h20v24h-20z"/>
+            <path class="beacon-side" d="M99 300h24v12H99z M354 300h24v12h-24z"/>
+            <path class="beacon-top" d="M64 285l36-18h315l-36 18z"/>
+            <path class="beacon-side" d="M379 285l36-18v16l-36 20z"/>
+            <path class="beacon-bed iso-edge" d="M64 285h315v14l-6 4H70l-6-4z"/>
+            <path class="beacon-edge iso-line" d="M64 295h315l36-20"/>
+            <path class="beacon-trim" d="M72 283l30-14h303l-30 14z"/>
+            <use href="#beacon-bolt" x="82" y="280"/><use href="#beacon-bolt" x="368" y="280"/>
+            <use href="#beacon-bolt" x="118" y="272"/><use href="#beacon-bolt" x="394" y="272"/>
+            <!-- Power pack, extractable hatch, and latch. -->
+            <path class="beacon-side" d="M91 274h99v7H91z M194 272h151v7H194z"/>
+            <path class="beacon-side" d="M178 215l20-10v61l-20 10z"/>
+            <path class="beacon-face" d="M97 215h81v61H97z"/>
+            <path class="beacon-top" d="M94 215l22-11h84l-19 11z"/>
+            <path class="beacon-trim" d="M94 215h87v7H94z"/>
+            <path class="beacon-side" d="M103 227h68v42h-68z"/>
+            <path class="beacon-trim" d="M108 229h58v37h-58z"/>
+            <path class="beacon-side" d="M103 234h8v7h-8z M103 255h8v7h-8z M128 252h16v4h-16z M131 250h10v4h-10z"/>
+            <use href="#beacon-bolt" x="115" y="234"/><use href="#beacon-bolt" x="159" y="234"/>
+            <use href="#beacon-bolt" x="115" y="263"/><use href="#beacon-bolt" x="159" y="263"/>
+            <path class="beacon-pack-lamp" d="M119 240h11v7h-11z M133 240h11v7h-11z M147 240h11v7h-11z"/>
+            <!-- Cabinet and mast saddle. -->
+            <path class="beacon-top" d="M197 187l28-15h146l-32 15z"/>
+            <path class="beacon-side" d="M339 187l32-15v84l-32 17z"/>
+            <path class="beacon-face" d="M197 187h142v86H197z"/>
+            <path class="beacon-trim" d="M178 242h19v8h-19z"/>
+            <path class="beacon-edge iso-line" d="M197 196h142l32-16"/>
+            <path class="beacon-trim" d="M205 209h64v55h-64z"/>
+            <path class="beacon-side" d="M204 220h5v10h-5z M264 254h7v6h-7z"/>
+            <use href="#beacon-bolt" x="213" y="215"/><use href="#beacon-bolt" x="261" y="215"/>
+            <use href="#beacon-bolt" x="213" y="258"/><use href="#beacon-bolt" x="261" y="258"/>
+            <use href="#beacon-vent" x="282" y="247"/><use href="#beacon-vent" x="300" y="247"/><use href="#beacon-vent" x="318" y="247"/>
+            <use href="#beacon-vent" x="282" y="257"/><use href="#beacon-vent" x="300" y="257"/><use href="#beacon-vent" x="318" y="257"/>
+            <path class="beacon-recess" d="M224 220h6v6h-6z M234 220h6v6h-6z M244 220h6v6h-6z"/>
+            <path class="beacon-side" d="M258 184l19-10h55l-20 10v4h-54z"/>
+            <path class="beacon-top" d="M258 184l19-10h55l-20 10z"/>
+            <use href="#beacon-bolt" x="267" y="183"/><use href="#beacon-bolt" x="307" y="183"/>
+            <use href="#beacon-bolt" x="281" y="177"/><use href="#beacon-bolt" x="323" y="177"/>
+            <!-- Clamps replace short lengths of the rectilinear post. Inlays are flat, not cables. -->
+            <path class="beacon-side" d="M271 182l17-26v26z M308 182v-26l14 21z M308 63l9-5v107l-9 5z"/>
+            <path class="beacon-face" d="M288 63h20v52h-20z M288 123h20v21h-20z M288 152h20v18h-20z"/>
+            <path class="beacon-top" d="M283 115h30v8h-30z M283 144h30v8h-30z"/>
+            <use href="#beacon-bolt" x="307" y="119"/><use href="#beacon-bolt" x="307" y="148"/>
+            <path class="beacon-trim" d="M279 170h38v14h-38z"/>
+             <path class="beacon-side" d="M289 184h18v8h-18z M280 191h36v26h-36z"/>
+             <path class="beacon-trim" d="M280 191h36v2h-36z M280 215h36v2h-36z"/>
+            <path class="beacon-feed-lamp" d="M285 196h26v16h-26z"/>
+            <path class="beacon-recess" d="M293 199h10v10h-10z"/>
+            <!-- Head boot, enclosure, split lens and flat fin. -->
+            <path class="beacon-side" d="M282 65h32v9h-32z M321 44l15-8v24l-15 8z"/>
+            <path class="beacon-top" d="M275 44l15-8h46l-15 8z"/>
+            <path class="beacon-face" d="M275 44h46v24h-46z"/>
+            <path class="beacon-side" d="M280 49h16v14h-16z M300 49h16v14h-16z"/>
+            <path class="beacon-head" d="M283 52h10v8h-10z M303 52h10v8h-10z"/>
+            <path class="beacon-trim" d="M289 33h18v6h-18z M295 21h6v12h-6z"/>
+            <path class="beacon-trim" d="M209 287h54v11h-54z"/>
+            <text class="beacon-engraving" x="236" y="295" text-anchor="middle">STATION 07</text>
+          </g>
+          <g class="beacon-inlays" fill="none">
+            <path d="M119 259h32l14-13h46l11-12h32l12 12h14l18-18v-24 M298 204V74"/>
+          </g>
+          <path class="beacon-terminals" d="M116 257h6v4h-6z M294 71h8v6h-8z"/>
+          <g class="beacon-traces" fill="none">
+            <path class="beacon-trace" data-trace="power" pathLength="1" d="M197 246h-32l-14 13h-32"/>
+            <path class="beacon-trace" data-trace="feed" pathLength="1" d="M197 246h14l11-12h32l12 12h14l18-18v-24"/>
+            <path class="beacon-trace" data-trace="pack" pathLength="1" d="M119 259h32l14-13h32"/>
+            <path class="beacon-trace" data-trace="base" pathLength="1" d="M197 246h14l11-12h32l12 12h14l18-18v-24"/>
+            <path class="beacon-trace" data-trace="mast" pathLength="1" d="M298 204V74"/>
+          </g>
+          <g class="beacon-pulse" fill="none"><ellipse cx="298" cy="49" rx="54" ry="15"/></g>
+        </svg>
+        <p class="beacon-caption">The pack and antenna feed flag their own blockers. When both pass, the head lens shows ready; motion only adds a pulse. Editing either setting clears the parts’ marks and the previous result until you check again.</p>
+      </figure>
+    </div>
+    <section class="study specimen" id="beacon-check" data-study="Beacon" data-fixture="independent-blocker-readback" data-kdl-trigger="button[type=submit]" aria-labelledby="beacon-key"><h2 id="beacon-key">Read the station states</h2><div class="study study--split"><article class="well"><h3>Power pack</h3><p id="beacon-pack-readback">Not checked</p><small>Ready when charged</small></article><article class="well"><h3>Antenna feed</h3><p id="beacon-feed-readback">Not checked</p><small>Ready when seated</small></article></div><p class="beacon-notes">The check runs locally without connecting to equipment. See <a href="../patterns/examples/trust-recovery.html">Trust Recovery</a> for related patterns.</p></section>
+  </main>
+</body>
+</html>

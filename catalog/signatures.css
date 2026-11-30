@@ -1,0 +1,18 @@
+.signature-studies figure { margin: 0; }
+.signature-studies img { display: block; max-inline-size: 100%; inline-size: 9rem; block-size: 6rem; object-fit: contain; background: var(--canvas); margin-block-end: .75rem; }
+.signature-studies figcaption { padding: .65rem; background: var(--canvas); }
+.line-composition { border-block-start: 3px solid var(--action); }
+.signature-studies .cut-composition { border-inline-end: 2px solid var(--focus); border-start-end-radius: 1.5rem; padding-inline-end: 2rem; }
+.signature-studies .field-composition { background: var(--kdl-semantic-color-feedback-info-background); color: var(--kdl-semantic-color-feedback-info-foreground); display: grid; gap: .25rem; }
+.field-composition small { color: inherit; }
+.frame-composition { border: 1px solid var(--border); outline: 1px solid var(--decorative); outline-offset: 3px; }
+.vector-composition { display: flex; gap: .5em; align-items: baseline; flex-wrap: wrap; }
+.signature-studies .origin-composition { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.signature-studies .origin-composition img { inline-size: 4rem; block-size: 4rem; margin: 0; }
+.sequence-composition { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr)); gap: .65rem; margin: 0; }
+.signature-studies .sequence-composition li { margin: 0; }
+.signature-studies .index-composition { grid-template-columns: max-content 1fr; margin: 0; font-variant-numeric: tabular-nums; }
+.junction-composition { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.junction-composition strong { grid-column: 1 / -1; border-block-start: 1px solid var(--border); }
+.stack-composition { display: grid; gap: .35rem; border-inline-start: 3px double var(--border); }
+@media (forced-colors: active) { .signature-studies figcaption { border: 1px solid CanvasText; } }
