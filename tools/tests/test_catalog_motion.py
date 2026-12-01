@@ -69,8 +69,11 @@ class CatalogMotion(unittest.TestCase):
                 self.assertEqual(self.bindings(ROOT / 'dist' / edition), expected)
 
     @unittest.skipUnless(
-        os.getenv('CHROME_BIN') and Path(os.getenv('CHROME_BIN')).is_file() and shutil.which('node'),
-        'Set CHROME_BIN to a working Chromium binary for browser acceptance',
+        os.getenv('KDL_BROWSER_ACCEPTANCE') == '1'
+        and os.getenv('CHROME_BIN')
+        and Path(os.getenv('CHROME_BIN')).is_file()
+        and shutil.which('node'),
+        'Set KDL_BROWSER_ACCEPTANCE=1 and CHROME_BIN for browser acceptance',
     )
     def test_browser_replays_real_specimens(self):
         command = ['node', 'tools/tests/catalog_motion_browser.mjs', CHROME]

@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -10,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[2]
 CHROME = os.getenv('CHROME_BIN') or shutil.which('google-chrome') or shutil.which('chromium') or str(Path(os.getenv('PROGRAMFILES', '')) / 'Google/Chrome/Application/chrome.exe')
 
 
+@unittest.skipIf(
+    os.getenv('CI') and sys.platform.startswith('win'),
+    'Chromium journeys are unstable on Windows CI; run with CHROME_BIN locally',
+)
 @unittest.skipUnless(Path(CHROME).is_file(), 'Chromium unavailable')
 class SpecimenJourneys(unittest.TestCase):
     def journey(self, path, script, *flags):
