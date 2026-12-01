@@ -1,6 +1,7 @@
 """Fail closed on missing, duplicate or unshipped catalog motion bindings."""
 from collections import Counter
 import csv
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -67,7 +68,10 @@ class CatalogMotion(unittest.TestCase):
                 self.assertEqual(sum(expected.values()), 60 + len(extra))
                 self.assertEqual(self.bindings(ROOT / 'dist' / edition), expected)
 
-    @unittest.skipUnless(shutil.which('node') and Path(CHROME).is_file(), 'Local Node or Chrome unavailable')
+    @unittest.skipUnless(
+        os.getenv('CHROME_BIN') and Path(os.getenv('CHROME_BIN')).is_file() and shutil.which('node'),
+        'Set CHROME_BIN to a working Chromium binary for browser acceptance',
+    )
     def test_browser_replays_real_specimens(self):
         command = ['node', 'tools/tests/catalog_motion_browser.mjs', CHROME]
         result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding='utf8', timeout=420)
